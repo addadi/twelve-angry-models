@@ -8,7 +8,6 @@ store/*/
 !store/who-benefits.rl
 *.relate.lock
 .relate*
-judges/verdicts/**/*.prompt.md
 docs/*.html
 .venv-d3/
 models/
