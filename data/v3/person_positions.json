@@ -1,0 +1,3200 @@
+[
+ {
+  "person": "Q109727298",
+  "position": "Q55168644",
+  "start": "2020-03-01",
+  "end": null
+ },
+ {
+  "person": "Q109727298",
+  "position": "Q623268",
+  "start": "2012-08-20",
+  "end": null
+ },
+ {
+  "person": "Q109727298",
+  "position": "Q55168644",
+  "start": "2017-07-20",
+  "end": null
+ },
+ {
+  "person": "Q1730155",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1286705",
+  "position": "Q1625783",
+  "start": "2003-06-19",
+  "end": "2005-06-19"
+ },
+ {
+  "person": "Q1286705",
+  "position": "Q2916001",
+  "start": "2005-08-12",
+  "end": "2007-07-27"
+ },
+ {
+  "person": "Q107916597",
+  "position": "Q55168644",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "position": "Q484876",
+  "start": "2002-01-01",
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "position": "Q140686",
+  "start": "2008-01-01",
+  "end": "2018-11-01"
+ },
+ {
+  "person": "Q317521",
+  "position": "Q484876",
+  "start": "2008-10-01",
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "position": "Q105490190",
+  "start": "2016-07-01",
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "position": "Q484876",
+  "start": "2022-10-28",
+  "end": "2023-06-05"
+ },
+ {
+  "person": "Q317521",
+  "position": "Q7450652",
+  "start": "2025-01-20",
+  "end": "2025-05-30"
+ },
+ {
+  "person": "Q58577",
+  "position": "Q18627724",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q109596276",
+  "position": "Q55168644",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1582880",
+  "position": "Q484876",
+  "start": "2018-08-01",
+  "end": "2025-10-01"
+ },
+ {
+  "person": "Q7359066",
+  "position": "Q2824523",
+  "start": "2017-05-06",
+  "end": "2023-05-06"
+ },
+ {
+  "person": "Q7359066",
+  "position": "Q55168644",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7359066",
+  "position": "Q484876",
+  "start": "2008-01-01",
+  "end": "2021-03-31"
+ },
+ {
+  "person": "Q7359066",
+  "position": "Q2824523",
+  "start": "1997-11-05",
+  "end": "2006-04-28"
+ },
+ {
+  "person": "Q5569148",
+  "position": "Q55168644",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5569148",
+  "position": "Q55168644",
+  "start": "2007-04-27",
+  "end": "2023-04-28"
+ },
+ {
+  "person": "Q27924267",
+  "position": "Q1162163",
+  "start": "2014-07-29",
+  "end": null
+ },
+ {
+  "person": "Q27924267",
+  "position": "Q1162163",
+  "start": null,
+  "end": "2008-01-01"
+ },
+ {
+  "person": "Q27924267",
+  "position": "Q7140693",
+  "start": null,
+  "end": "2008-01-01"
+ },
+ {
+  "person": "Q27924267",
+  "position": "Q42178",
+  "start": "2008-01-01",
+  "end": "2009-01-01"
+ },
+ {
+  "person": "Q27924267",
+  "position": "Q42178",
+  "start": "2009-01-01",
+  "end": "2010-01-01"
+ },
+ {
+  "person": "Q125501609",
+  "position": "Q55168644",
+  "start": "2023-12-01",
+  "end": null
+ },
+ {
+  "person": "Q5295059",
+  "position": "Q261746",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5295059",
+  "position": "Q261746",
+  "start": "1989-05-21",
+  "end": "1993-01-20"
+ },
+ {
+  "person": "Q142183933",
+  "position": "Q484876",
+  "start": "2024-01-01",
+  "end": null
+ },
+ {
+  "person": "Q137168946",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6809043",
+  "position": "Q4809065",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q2891993",
+  "position": "Q96377978",
+  "start": "1862-01-10",
+  "end": "1863-12-10"
+ },
+ {
+  "person": "Q5234268",
+  "position": "Q55168644",
+  "start": "2003-11-01",
+  "end": "2022-09-28"
+ },
+ {
+  "person": "Q6755913",
+  "position": "Q1255921",
+  "start": "2016-01-01",
+  "end": "2023-08-31"
+ },
+ {
+  "person": "Q21551443",
+  "position": "Q484876",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q4079744",
+  "position": "Q55168644",
+  "start": "1993-06-11",
+  "end": "2026-01-01"
+ },
+ {
+  "person": "Q4079744",
+  "position": "Q30461",
+  "start": "2026-09-18",
+  "end": null
+ },
+ {
+  "person": "Q5080690",
+  "position": "Q212071",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6548659",
+  "position": "Q21294917",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6548659",
+  "position": "Q21294917",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q14927550",
+  "position": "Q2824523",
+  "start": "2014-09-29",
+  "end": "2026-10-02"
+ },
+ {
+  "person": "Q5961301",
+  "position": "Q1255921",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7348126",
+  "position": "Q3492068",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7348126",
+  "position": "Q2297543",
+  "start": "2014-05-01",
+  "end": "2017-07-14"
+ },
+ {
+  "person": "Q7647752",
+  "position": "Q55168644",
+  "start": "2007-05-05",
+  "end": null
+ },
+ {
+  "person": "Q7647752",
+  "position": "Q55168644",
+  "start": "2004-10-01",
+  "end": null
+ },
+ {
+  "person": "Q344930",
+  "position": "Q16147601",
+  "start": "1989-01-09",
+  "end": "1997-01-13"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q7444369",
+  "start": "1986-12-01",
+  "end": "1989-01-09"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q4416090",
+  "start": "1999-01-03",
+  "end": "2001-01-03"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q4416090",
+  "start": "2001-01-03",
+  "end": "2003-01-03"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q4416090",
+  "start": "2003-01-03",
+  "end": "2005-01-03"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q4416090",
+  "start": "2005-01-03",
+  "end": "2007-01-03"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q4416090",
+  "start": "2007-01-03",
+  "end": "2009-01-03"
+ },
+ {
+  "person": "Q344930",
+  "position": "Q4416090",
+  "start": "2009-01-03",
+  "end": "2011-01-03"
+ },
+ {
+  "person": "Q47498857",
+  "position": "Q30461",
+  "start": "1994-01-01",
+  "end": "1998-01-01"
+ },
+ {
+  "person": "Q47498857",
+  "position": "Q1048210",
+  "start": "1986-12-15",
+  "end": "1990-12-20"
+ },
+ {
+  "person": "Q96770",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q56528601",
+  "position": "Q55168644",
+  "start": "2023-03-20",
+  "end": null
+ },
+ {
+  "person": "Q59306324",
+  "position": "Q484876",
+  "start": "2019-01-01",
+  "end": "2023-06-30"
+ },
+ {
+  "person": "Q59306324",
+  "position": "Q55168644",
+  "start": "2023-04-14",
+  "end": null
+ },
+ {
+  "person": "Q92759",
+  "position": "Q5287861",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q92759",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q92759",
+  "position": "Q484876",
+  "start": "1977-01-01",
+  "end": "2014-01-01"
+ },
+ {
+  "person": "Q92759",
+  "position": "Q2824523",
+  "start": "2018-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q516550",
+  "position": "Q484876",
+  "start": "2001-01-01",
+  "end": "2018-02-01"
+ },
+ {
+  "person": "Q516550",
+  "position": "Q55168644",
+  "start": "2020-05-02",
+  "end": null
+ },
+ {
+  "person": "Q516550",
+  "position": "Q55168644",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q140686",
+  "start": "2019-10-24",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q1255921",
+  "start": "2019-11-28",
+  "end": "2026-06-09"
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q1255921",
+  "start": "2021-11-11",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q140686",
+  "start": "2019-08-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q55168644",
+  "start": "2021-03-31",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q55168644",
+  "start": "2025-05-15",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q2824523",
+  "start": "2025-05-22",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q55168644",
+  "start": "2024-12-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q2824523",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q42178",
+  "start": "2023-04-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q484876",
+  "start": "2010-05-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q484876",
+  "start": "2014-12-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q140686",
+  "start": "2011-08-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "position": "Q140686",
+  "start": "2020-04-01",
+  "end": null
+ },
+ {
+  "person": "Q267902",
+  "position": "Q1625783",
+  "start": "2007-11-09",
+  "end": "2009-09-09"
+ },
+ {
+  "person": "Q267902",
+  "position": "Q735015",
+  "start": "2017-01-20",
+  "end": "2019-01-01"
+ },
+ {
+  "person": "Q267902",
+  "position": "Q11247470",
+  "start": "2010-08-11",
+  "end": "2013-03-22"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q735015",
+  "start": "2011-07-01",
+  "end": "2013-02-27"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q786242",
+  "start": "1994-07-17",
+  "end": "1997-01-20"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q27656",
+  "start": "2009-02-13",
+  "end": "2011-06-30"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1993-01-05",
+  "end": "1993-01-22"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1991-01-03",
+  "end": "1993-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1977-01-03",
+  "end": "1979-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1979-01-03",
+  "end": "1981-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1981-01-03",
+  "end": "1983-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1983-01-03",
+  "end": "1985-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1985-01-03",
+  "end": "1987-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1987-01-03",
+  "end": "1989-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q13218630",
+  "start": "1989-01-03",
+  "end": "1991-01-03"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q16300323",
+  "start": "1993-01-21",
+  "end": "1994-07-17"
+ },
+ {
+  "person": "Q244631",
+  "position": "Q2518691",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q98119240",
+  "position": "Q55168644",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q114351258",
+  "position": "Q55168644",
+  "start": "2021-10-20",
+  "end": null
+ },
+ {
+  "person": "Q7183940",
+  "position": "Q2841904",
+  "start": "1997-08-01",
+  "end": "2001-02-28"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q13218630",
+  "start": "1977-01-03",
+  "end": "1981-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q11699",
+  "start": "1989-01-20",
+  "end": "1993-01-20"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q4416090",
+  "start": "1981-01-03",
+  "end": "1983-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q4416090",
+  "start": "1983-01-03",
+  "end": "1985-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q4416090",
+  "start": "1985-01-03",
+  "end": "1987-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q4416090",
+  "start": "1987-01-03",
+  "end": "1989-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q13218630",
+  "start": "1977-01-03",
+  "end": "1979-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q13218630",
+  "start": "1979-01-03",
+  "end": "1981-01-03"
+ },
+ {
+  "person": "Q49214",
+  "position": "Q15686806",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6490609",
+  "position": "Q55168644",
+  "start": "2023-01-01",
+  "end": null
+ },
+ {
+  "person": "Q382109",
+  "position": "Q887010",
+  "start": "1862-01-10",
+  "end": "1863-12-10"
+ },
+ {
+  "person": "Q382109",
+  "position": "Q4416090",
+  "start": "1885-03-04",
+  "end": "1887-03-04"
+ },
+ {
+  "person": "Q382109",
+  "position": "Q4416090",
+  "start": "1887-03-04",
+  "end": "1889-03-04"
+ },
+ {
+  "person": "Q382109",
+  "position": "Q4416090",
+  "start": "1889-03-04",
+  "end": "1891-03-04"
+ },
+ {
+  "person": "Q382109",
+  "position": "Q4416090",
+  "start": "1891-03-04",
+  "end": "1893-03-04"
+ },
+ {
+  "person": "Q382109",
+  "position": "Q4416090",
+  "start": "1893-03-04",
+  "end": "1893-06-21"
+ },
+ {
+  "person": "Q124988745",
+  "position": "Q55168644",
+  "start": "2022-04-30",
+  "end": null
+ },
+ {
+  "person": "Q3617636",
+  "position": "Q55168644",
+  "start": "2005-01-01",
+  "end": "2023-10-31"
+ },
+ {
+  "person": "Q16185302",
+  "position": "Q55168644",
+  "start": "2004-01-01",
+  "end": "2023-06-25"
+ },
+ {
+  "person": "Q20151",
+  "position": "Q329455",
+  "start": "1981-01-01",
+  "end": null
+ },
+ {
+  "person": "Q321125",
+  "position": "Q1255921",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q18630871",
+  "position": "Q484876",
+  "start": "2011-05-01",
+  "end": "2020-05-01"
+ },
+ {
+  "person": "Q18630871",
+  "position": "Q55168644",
+  "start": "2021-02-02",
+  "end": null
+ },
+ {
+  "person": "Q6768923",
+  "position": "Q7241336",
+  "start": "2002-01-01",
+  "end": "2004-01-01"
+ },
+ {
+  "person": "Q6768923",
+  "position": "Q100824067",
+  "start": "1998-01-01",
+  "end": "2001-01-01"
+ },
+ {
+  "person": "Q6768923",
+  "position": "Q140686",
+  "start": "1993-01-01",
+  "end": "2001-01-01"
+ },
+ {
+  "person": "Q109767256",
+  "position": "Q484876",
+  "start": "2024-08-08",
+  "end": null
+ },
+ {
+  "person": "Q7365155",
+  "position": "Q55168644",
+  "start": "1997-08-05",
+  "end": null
+ },
+ {
+  "person": "Q3503829",
+  "position": "Q484876",
+  "start": "2015-08-10",
+  "end": null
+ },
+ {
+  "person": "Q3503829",
+  "position": "Q484876",
+  "start": "2019-12-03",
+  "end": null
+ },
+ {
+  "person": "Q879247",
+  "position": "Q4479442",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q879247",
+  "position": "Q778274",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1380459",
+  "position": "Q55168644",
+  "start": "1999-01-01",
+  "end": null
+ },
+ {
+  "person": "Q98202187",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3525537",
+  "position": "Q55168644",
+  "start": "2003-05-08",
+  "end": "2022-02-14"
+ },
+ {
+  "person": "Q705525",
+  "position": "Q55168644",
+  "start": "2005-04-01",
+  "end": "2022-05-25"
+ },
+ {
+  "person": "Q705525",
+  "position": "Q55168644",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q381670",
+  "position": "Q735015",
+  "start": "2013-02-27",
+  "end": "2015-02-17"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q599151",
+  "start": "1981-01-01",
+  "end": "1982-01-01"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q381670",
+  "position": "Q4416090",
+  "start": "1997-01-03",
+  "end": "1999-01-03"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q4416090",
+  "start": "1999-01-03",
+  "end": "2001-01-03"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q4416090",
+  "start": "2001-01-03",
+  "end": "2003-01-03"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q4416090",
+  "start": "2003-01-03",
+  "end": "2005-01-03"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q4416090",
+  "start": "2005-01-03",
+  "end": "2007-01-03"
+ },
+ {
+  "person": "Q381670",
+  "position": "Q4416090",
+  "start": "2007-01-03",
+  "end": "2009-01-03"
+ },
+ {
+  "person": "Q2997321",
+  "position": "Q1072415",
+  "start": "2015-09-18",
+  "end": "2019-08-22"
+ },
+ {
+  "person": "Q608387",
+  "position": "Q1255921",
+  "start": "1968-12-01",
+  "end": "1970-06-25"
+ },
+ {
+  "person": "Q608387",
+  "position": "Q136502904",
+  "start": "1961-01-01",
+  "end": "1968-01-01"
+ },
+ {
+  "person": "Q1360488",
+  "position": "Q5280575",
+  "start": "2005-08-01",
+  "end": null
+ },
+ {
+  "person": "Q41812531",
+  "position": "Q484876",
+  "start": "2021-07-01",
+  "end": null
+ },
+ {
+  "person": "Q449689",
+  "position": "Q4215834",
+  "start": "2003-02-03",
+  "end": "2006-06-28"
+ },
+ {
+  "person": "Q7324628",
+  "position": "Q1434880",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11614",
+  "position": "Q55168644",
+  "start": "2012-01-01",
+  "end": "2019-06-19"
+ },
+ {
+  "person": "Q1239543",
+  "position": "Q484876",
+  "start": "2012-07-01",
+  "end": "2015-01-28"
+ },
+ {
+  "person": "Q1239543",
+  "position": "Q55168644",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7150455",
+  "position": "Q1255921",
+  "start": "1980-07-01",
+  "end": "1990-10-15"
+ },
+ {
+  "person": "Q125501853",
+  "position": "Q484876",
+  "start": "2015-05-01",
+  "end": "2021-05-01"
+ },
+ {
+  "person": "Q125501853",
+  "position": "Q55168644",
+  "start": "2021-08-01",
+  "end": null
+ },
+ {
+  "person": "Q114619133",
+  "position": "Q55168644",
+  "start": "2016-06-30",
+  "end": null
+ },
+ {
+  "person": "Q6962779",
+  "position": "Q55168644",
+  "start": "2020-03-01",
+  "end": null
+ },
+ {
+  "person": "Q7647504",
+  "position": "Q55168644",
+  "start": "2021-10-20",
+  "end": null
+ },
+ {
+  "person": "Q125501684",
+  "position": "Q55168644",
+  "start": "2013-01-24",
+  "end": null
+ },
+ {
+  "person": "Q17712328",
+  "position": "Q18952564",
+  "start": "2017-10-19",
+  "end": null
+ },
+ {
+  "person": "Q17712328",
+  "position": "Q6866372",
+  "start": "2017-09-28",
+  "end": "2019-05-07"
+ },
+ {
+  "person": "Q17712328",
+  "position": "Q60740144",
+  "start": "2014-10-09",
+  "end": "2017-02-16"
+ },
+ {
+  "person": "Q17712328",
+  "position": "Q108574731",
+  "start": "2017-09-29",
+  "end": "2019-05-07"
+ },
+ {
+  "person": "Q11995476",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11995476",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11995476",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q229032",
+  "position": "Q4791244",
+  "start": "1999-01-04",
+  "end": "2003-01-06"
+ },
+ {
+  "person": "Q229032",
+  "position": "Q642859",
+  "start": "2009-01-21",
+  "end": "2013-09-06"
+ },
+ {
+  "person": "Q229032",
+  "position": "Q29514606",
+  "start": "2003-01-06",
+  "end": "2009-01-21"
+ },
+ {
+  "person": "Q33158035",
+  "position": "Q140686",
+  "start": "2018-02-19",
+  "end": "2019-04-10"
+ },
+ {
+  "person": "Q33158035",
+  "position": "Q484876",
+  "start": "2013-01-01",
+  "end": "2018-04-01"
+ },
+ {
+  "person": "Q33158035",
+  "position": "Q484876",
+  "start": "2019-04-10",
+  "end": null
+ },
+ {
+  "person": "Q33158035",
+  "position": "Q140686",
+  "start": "2021-07-08",
+  "end": null
+ },
+ {
+  "person": "Q33158035",
+  "position": "Q1255921",
+  "start": "2023-06-01",
+  "end": null
+ },
+ {
+  "person": "Q1571715",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q19757636",
+  "position": "Q1255921",
+  "start": "2023-01-01",
+  "end": null
+ },
+ {
+  "person": "Q19757636",
+  "position": "Q2114175",
+  "start": "2014-07-01",
+  "end": "2022-12-01"
+ },
+ {
+  "person": "Q75692161",
+  "position": "Q5096837",
+  "start": null,
+  "end": "2020-03-01"
+ },
+ {
+  "person": "Q75692161",
+  "position": "Q484876",
+  "start": "2020-04-01",
+  "end": null
+ },
+ {
+  "person": "Q376800",
+  "position": "Q1364289",
+  "start": "1994-03-17",
+  "end": "1997-05-01"
+ },
+ {
+  "person": "Q376800",
+  "position": "Q5531814",
+  "start": "1993-05-05",
+  "end": "1994-03-17"
+ },
+ {
+  "person": "Q104626485",
+  "position": "Q2824523",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q104626485",
+  "position": "Q55168644",
+  "start": "2007-01-01",
+  "end": null
+ },
+ {
+  "person": "Q125323210",
+  "position": "Q55168644",
+  "start": "2013-08-20",
+  "end": null
+ },
+ {
+  "person": "Q16064714",
+  "position": "Q484876",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q20205127",
+  "position": "Q484876",
+  "start": "2015-07-01",
+  "end": "2019-12-23"
+ },
+ {
+  "person": "Q92854",
+  "position": "Q30461",
+  "start": "2000-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q92854",
+  "position": "Q2114175",
+  "start": "1999-01-01",
+  "end": "2000-01-01"
+ },
+ {
+  "person": "Q92854",
+  "position": "Q140686",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q92854",
+  "position": "Q1162163",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q92854",
+  "position": "Q55168644",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6282969",
+  "position": "Q1763459",
+  "start": "2015-10-01",
+  "end": "2019-09-30"
+ },
+ {
+  "person": "Q6282969",
+  "position": "Q1115074",
+  "start": "2014-10-17",
+  "end": "2015-09-24"
+ },
+ {
+  "person": "Q6282969",
+  "position": "Q2655568",
+  "start": "2010-10-23",
+  "end": "2012-12-15"
+ },
+ {
+  "person": "Q7794757",
+  "position": "Q18342769",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q114819850",
+  "position": "Q55168644",
+  "start": "2014-05-09",
+  "end": null
+ },
+ {
+  "person": "Q5214356",
+  "position": "Q484876",
+  "start": "2025-10-01",
+  "end": null
+ },
+ {
+  "person": "Q3022894",
+  "position": "Q140686",
+  "start": "2013-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q125501563",
+  "position": "Q55168644",
+  "start": "2015-07-26",
+  "end": null
+ },
+ {
+  "person": "Q6176439",
+  "position": "Q5531811",
+  "start": "1998-10-15",
+  "end": "2001-01-20"
+ },
+ {
+  "person": "Q6176439",
+  "position": "Q5531814",
+  "start": "2009-02-10",
+  "end": "2012-12-31"
+ },
+ {
+  "person": "Q6176439",
+  "position": "Q642859",
+  "start": "2013-12-23",
+  "end": "2017-01-20"
+ },
+ {
+  "person": "Q1556700",
+  "position": "Q1162163",
+  "start": "2007-01-01",
+  "end": "2012-01-01"
+ },
+ {
+  "person": "Q1556700",
+  "position": "Q428322",
+  "start": "1989-01-01",
+  "end": "1992-01-01"
+ },
+ {
+  "person": "Q1556700",
+  "position": "Q428322",
+  "start": "1992-01-01",
+  "end": "1996-01-01"
+ },
+ {
+  "person": "Q1556700",
+  "position": "Q65939186",
+  "start": "1996-01-01",
+  "end": "2006-01-01"
+ },
+ {
+  "person": "Q1556700",
+  "position": "Q15818143",
+  "start": "2014-01-01",
+  "end": "2021-01-01"
+ },
+ {
+  "person": "Q7377714",
+  "position": "Q2297543",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7377714",
+  "position": "Q2297543",
+  "start": "2000-03-31",
+  "end": "2001-03-01"
+ },
+ {
+  "person": "Q125501541",
+  "position": "Q55168644",
+  "start": "2022-03-01",
+  "end": null
+ },
+ {
+  "person": "Q52824679",
+  "position": "Q484876",
+  "start": "2021-06-01",
+  "end": null
+ },
+ {
+  "person": "Q3018737",
+  "position": "Q2824523",
+  "start": "2009-05-07",
+  "end": null
+ },
+ {
+  "person": "Q3292000",
+  "position": "Q140686",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3218882",
+  "position": "Q484876",
+  "start": "1988-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3218882",
+  "position": "Q1255921",
+  "start": "2025-08-15",
+  "end": null
+ },
+ {
+  "person": "Q132533440",
+  "position": "Q623268",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q235523",
+  "position": "Q20113740",
+  "start": "2007-10-10",
+  "end": "2008-04-10"
+ },
+ {
+  "person": "Q235523",
+  "position": "Q20113740",
+  "start": "2017-04-10",
+  "end": "2017-06-02"
+ },
+ {
+  "person": "Q235523",
+  "position": "Q3667787",
+  "start": "2009-10-01",
+  "end": "2012-07-01"
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q21294917",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q21294917",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q21294917",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q21294917",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q61961268",
+  "start": "1997-01-25",
+  "end": "2003-07-31"
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q19840113",
+  "start": "2003-08-01",
+  "end": "2011-05-20"
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q5261072",
+  "start": "2009-04-01",
+  "end": "2019-04-30"
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q5137493",
+  "start": "2011-05-21",
+  "end": null
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q11393870",
+  "start": "2011-05-21",
+  "end": "2015-09-30"
+ },
+ {
+  "person": "Q3518218",
+  "position": "Q20983917",
+  "start": "2019-05-01",
+  "end": null
+ },
+ {
+  "person": "Q20749485",
+  "position": "Q5280571",
+  "start": "2015-01-23",
+  "end": "2017-10-03"
+ },
+ {
+  "person": "Q7812320",
+  "position": "Q55168644",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7812320",
+  "position": "Q484876",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7436228",
+  "position": "Q55168644",
+  "start": "2014-06-09",
+  "end": null
+ },
+ {
+  "person": "Q7436228",
+  "position": "Q55168644",
+  "start": "2006-02-09",
+  "end": "2016-05-05"
+ },
+ {
+  "person": "Q12328723",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12328723",
+  "position": "Q2534525",
+  "start": "2004-11-04",
+  "end": "2007-12-14"
+ },
+ {
+  "person": "Q5558291",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5558291",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3591380",
+  "position": "Q1255921",
+  "start": "2017-05-01",
+  "end": "2020-09-01"
+ },
+ {
+  "person": "Q3591380",
+  "position": "Q1255921",
+  "start": "2017-06-08",
+  "end": "2021-07-08"
+ },
+ {
+  "person": "Q3591380",
+  "position": "Q1255921",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3591380",
+  "position": "Q428322",
+  "start": "2013-01-09",
+  "end": null
+ },
+ {
+  "person": "Q3591380",
+  "position": "Q428322",
+  "start": "2025-01-09",
+  "end": null
+ },
+ {
+  "person": "Q52922",
+  "position": "Q1749063",
+  "start": "2006-10-06",
+  "end": "2014-10-03"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q470446",
+  "start": "1995-12-14",
+  "end": "1997-06-18"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q687075",
+  "start": "1991-10-04",
+  "end": "1994-10-07"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q1553195",
+  "start": "1986-01-01",
+  "end": "1999-01-01"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q140686",
+  "start": "1973-01-01",
+  "end": "1974-01-01"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1979-10-01",
+  "end": "1979-11-04"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1981-10-06",
+  "end": "1982-10-04"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1982-10-04",
+  "end": "1985-09-30"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1985-09-30",
+  "end": "1988-10-03"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1988-10-03",
+  "end": "1991-09-30"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1991-09-30",
+  "end": "1991-10-04"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1994-10-08",
+  "end": "1998-10-05"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "1998-10-05",
+  "end": "1999-09-13"
+ },
+ {
+  "person": "Q52922",
+  "position": "Q10655178",
+  "start": "2000-07-01",
+  "end": "2001-09-18"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q140686",
+  "start": "2012-06-01",
+  "end": "2014-09-19"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q531471",
+  "start": "2007-06-28",
+  "end": "2010-05-11"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q3858507",
+  "start": "2006-05-05",
+  "end": "2007-06-27"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q111784",
+  "start": "2003-06-13",
+  "end": "2006-05-05"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q3246797",
+  "start": "2002-05-29",
+  "end": "2006-05-05"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q7444357",
+  "start": "1998-07-27",
+  "end": "2002-05-29"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q5096927",
+  "start": "1997-05-03",
+  "end": "1998-07-27"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q16324556",
+  "start": "1996-07-25",
+  "end": "1997-05-03"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q28841847",
+  "start": "1997-01-01",
+  "end": null
+ },
+ {
+  "person": "Q296639",
+  "position": "Q35494253",
+  "start": "2010-05-06",
+  "end": "2015-03-30"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q35647955",
+  "start": "2005-05-05",
+  "end": "2010-04-12"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q35921591",
+  "start": "2001-06-07",
+  "end": "2005-04-11"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q36634044",
+  "start": "1997-05-01",
+  "end": "2001-05-14"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q27037814",
+  "start": "2006-05-05",
+  "end": "2007-06-27"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q18952564",
+  "start": "2015-12-01",
+  "end": "2020-07-28"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q41582627",
+  "start": "1992-04-09",
+  "end": "1997-04-08"
+ },
+ {
+  "person": "Q296639",
+  "position": "Q41582624",
+  "start": "1987-06-11",
+  "end": "1992-03-16"
+ },
+ {
+  "person": "Q381610",
+  "position": "Q940135",
+  "start": "1998-11-16",
+  "end": "2001-01-20"
+ },
+ {
+  "person": "Q1557228",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q109666471",
+  "position": "Q55168644",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "position": "Q2824523",
+  "start": "2015-02-05",
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "position": "Q2824523",
+  "start": "2003-06-12",
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "position": "Q2824523",
+  "start": "1997-03-10",
+  "end": "2005-08-18"
+ },
+ {
+  "person": "Q6768777",
+  "position": "Q5152820",
+  "start": "2002-11-14",
+  "end": "2004-03-25"
+ },
+ {
+  "person": "Q6768777",
+  "position": "Q55168644",
+  "start": "2013-10-15",
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "position": "Q140686",
+  "start": "2017-04-25",
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "position": "Q140686",
+  "start": "2014-04-08",
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "position": "Q140686",
+  "start": "2017-04-25",
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q109561606",
+  "position": "Q1255921",
+  "start": "2008-12-01",
+  "end": "2013-03-01"
+ },
+ {
+  "person": "Q16745344",
+  "position": "Q484876",
+  "start": "2013-05-16",
+  "end": "2016-02-01"
+ },
+ {
+  "person": "Q16745344",
+  "position": "Q484876",
+  "start": "2017-10-01",
+  "end": null
+ },
+ {
+  "person": "Q3498872",
+  "position": "Q55168644",
+  "start": "2009-12-22",
+  "end": null
+ },
+ {
+  "person": "Q3498872",
+  "position": "Q55168644",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1347130",
+  "position": "Q484876",
+  "start": "1987-01-01",
+  "end": "2017-01-01"
+ },
+ {
+  "person": "Q1347130",
+  "position": "Q30461",
+  "start": "2010-01-01",
+  "end": "2012-01-01"
+ },
+ {
+  "person": "Q5921230",
+  "position": "Q1255921",
+  "start": "1966-07-01",
+  "end": "1971-06-30"
+ },
+ {
+  "person": "Q4970379",
+  "position": "Q484876",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q4970379",
+  "position": "Q55168644",
+  "start": "2020-12-07",
+  "end": null
+ },
+ {
+  "person": "Q1680807",
+  "position": "Q484876",
+  "start": "2005-06-01",
+  "end": "2015-07-01"
+ },
+ {
+  "person": "Q114840869",
+  "position": "Q55168644",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q113636437",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q93592590",
+  "position": "Q55168644",
+  "start": "2012-05-15",
+  "end": null
+ },
+ {
+  "person": "Q93592590",
+  "position": "Q55168644",
+  "start": "2017-01-17",
+  "end": null
+ },
+ {
+  "person": "Q6813152",
+  "position": "Q55168644",
+  "start": "2018-03-21",
+  "end": null
+ },
+ {
+  "person": "Q7364540",
+  "position": "Q55168644",
+  "start": "2011-06-14",
+  "end": "2022-04-28"
+ },
+ {
+  "person": "Q7364540",
+  "position": "Q55168644",
+  "start": "2002-09-27",
+  "end": "2011-04-08"
+ },
+ {
+  "person": "Q7364540",
+  "position": "Q484876",
+  "start": "2006-02-14",
+  "end": "2010-11-29"
+ },
+ {
+  "person": "Q2341286",
+  "position": "Q1255921",
+  "start": "1862-04-08",
+  "end": "1870-05-17"
+ },
+ {
+  "person": "Q16193601",
+  "position": "Q484876",
+  "start": "2012-04-26",
+  "end": "2022-01-03"
+ },
+ {
+  "person": "Q16193601",
+  "position": "Q55168644",
+  "start": "2022-07-19",
+  "end": null
+ },
+ {
+  "person": "Q1399113",
+  "position": "Q18627832",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1399113",
+  "position": "Q22703996",
+  "start": "1959-01-01",
+  "end": "1962-01-01"
+ },
+ {
+  "person": "Q12988436",
+  "position": "Q55168644",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3532722",
+  "position": "Q55168644",
+  "start": "2018-01-09",
+  "end": null
+ },
+ {
+  "person": "Q65464",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q15866",
+  "position": "Q1072417",
+  "start": "1961-06-30",
+  "end": "1965-01-31"
+ },
+ {
+  "person": "Q15866",
+  "position": "Q2521897",
+  "start": "1950-05-02",
+  "end": "1961-06-30"
+ },
+ {
+  "person": "Q95307",
+  "position": "Q484876",
+  "start": "2012-01-01",
+  "end": "2019-01-01"
+ },
+ {
+  "person": "Q92747",
+  "position": "Q484876",
+  "start": "2001-03-01",
+  "end": "2011-04-01"
+ },
+ {
+  "person": "Q92747",
+  "position": "Q55168644",
+  "start": "2001-03-01",
+  "end": "2019-06-19"
+ },
+ {
+  "person": "Q16104584",
+  "position": "Q30461",
+  "start": "1999-01-01",
+  "end": "2001-01-01"
+ },
+ {
+  "person": "Q16104584",
+  "position": "Q1255921",
+  "start": "1992-01-01",
+  "end": "1994-01-01"
+ },
+ {
+  "person": "Q16104584",
+  "position": "Q1255921",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16104584",
+  "position": "Q1255921",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7966092",
+  "position": "Q55168644",
+  "start": "1988-01-01",
+  "end": "2021-09-25"
+ },
+ {
+  "person": "Q6210988",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6210988",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6210988",
+  "position": "Q140686",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q348874",
+  "position": "Q115538592",
+  "start": "2006-09-05",
+  "end": "2014-07-01"
+ },
+ {
+  "person": "Q348874",
+  "position": "Q55168644",
+  "start": "2014-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q2635773",
+  "position": "Q18390053",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1557944",
+  "position": "Q623279",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1557944",
+  "position": "Q1255921",
+  "start": "2008-01-01",
+  "end": null
+ },
+ {
+  "person": "Q92764",
+  "position": "Q55168644",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q60330177",
+  "position": "Q55168644",
+  "start": "2018-12-27",
+  "end": null
+ },
+ {
+  "person": "Q554320",
+  "position": "Q1501800",
+  "start": null,
+  "end": "2005-01-01"
+ },
+ {
+  "person": "Q554320",
+  "position": "Q140686",
+  "start": null,
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q4934",
+  "position": "Q484876",
+  "start": "2011-04-04",
+  "end": "2015-08-01"
+ },
+ {
+  "person": "Q4934",
+  "position": "Q484876",
+  "start": "2000-01-01",
+  "end": "2001-01-01"
+ },
+ {
+  "person": "Q4934",
+  "position": "Q484876",
+  "start": "2015-08-01",
+  "end": "2019-12-01"
+ },
+ {
+  "person": "Q4934",
+  "position": "Q55168644",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6140775",
+  "position": "Q484876",
+  "start": "2010-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16204576",
+  "position": "Q1255921",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16204576",
+  "position": "Q623279",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3938696",
+  "position": "Q108128155",
+  "start": "2021-02-13",
+  "end": "2022-10-22"
+ },
+ {
+  "person": "Q47168572",
+  "position": "Q55168644",
+  "start": "2018-01-09",
+  "end": null
+ },
+ {
+  "person": "Q47168572",
+  "position": "Q484876",
+  "start": "2026-01-01",
+  "end": null
+ },
+ {
+  "person": "Q125501753",
+  "position": "Q55168644",
+  "start": "2013-09-01",
+  "end": null
+ },
+ {
+  "person": "Q113558297",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113558297",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113558297",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113558297",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q14538344",
+  "position": "Q484876",
+  "start": "2013-07-01",
+  "end": "2019-01-01"
+ },
+ {
+  "person": "Q14538344",
+  "position": "Q55168644",
+  "start": "2024-01-16",
+  "end": null
+ },
+ {
+  "person": "Q14538344",
+  "position": "Q55168644",
+  "start": "2019-12-05",
+  "end": null
+ },
+ {
+  "person": "Q16727786",
+  "position": "Q484876",
+  "start": "2020-01-01",
+  "end": "2024-08-07"
+ },
+ {
+  "person": "Q7148734",
+  "position": "Q2824523",
+  "start": "2001-12-21",
+  "end": "2013-01-01"
+ },
+ {
+  "person": "Q7148734",
+  "position": "Q484876",
+  "start": "2013-01-01",
+  "end": "2018-01-01"
+ },
+ {
+  "person": "Q7148734",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q125334626",
+  "position": "Q55168644",
+  "start": "2018-04-12",
+  "end": null
+ },
+ {
+  "person": "Q1159888",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1159888",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q109596529",
+  "position": "Q55168644",
+  "start": "2014-01-03",
+  "end": null
+ },
+ {
+  "person": "Q217167",
+  "position": "Q850168",
+  "start": "1964-11-02",
+  "end": "1975-03-25"
+ },
+ {
+  "person": "Q217167",
+  "position": "Q22689140",
+  "start": "1930-12-19",
+  "end": "1960-12-22"
+ },
+ {
+  "person": "Q217167",
+  "position": "Q22689140",
+  "start": "1962-03-16",
+  "end": "1975-03-25"
+ },
+ {
+  "person": "Q217167",
+  "position": "Q1153839",
+  "start": "1964-11-02",
+  "end": "1975-03-25"
+ },
+ {
+  "person": "Q217167",
+  "position": "Q60197575",
+  "start": "1958-07-28",
+  "end": "1960-08-30"
+ },
+ {
+  "person": "Q217167",
+  "position": "Q12251224",
+  "start": "1953-11-09",
+  "end": "1964-11-02"
+ },
+ {
+  "person": "Q985719",
+  "position": "Q1255921",
+  "start": "2004-12-06",
+  "end": "2012-07-02"
+ },
+ {
+  "person": "Q264913",
+  "position": "Q623268",
+  "start": "2001-01-01",
+  "end": "2006-01-01"
+ },
+ {
+  "person": "Q264913",
+  "position": "Q484876",
+  "start": "2006-01-01",
+  "end": "2018-01-01"
+ },
+ {
+  "person": "Q47213",
+  "position": "Q484876",
+  "start": "1971-01-01",
+  "end": "2026-01-01"
+ },
+ {
+  "person": "Q47213",
+  "position": "Q140686",
+  "start": "1971-01-01",
+  "end": "2026-01-01"
+ },
+ {
+  "person": "Q466772",
+  "position": "Q428322",
+  "start": "2001-01-01",
+  "end": "2012-01-01"
+ },
+ {
+  "person": "Q466772",
+  "position": "Q55168644",
+  "start": "2007-11-27",
+  "end": null
+ },
+ {
+  "person": "Q1445487",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q22354",
+  "position": "Q5260999",
+  "start": "2004-01-01",
+  "end": "2009-01-01"
+ },
+ {
+  "person": "Q22354",
+  "position": "Q7008094",
+  "start": "2004-06-15",
+  "end": "2009-07-17"
+ },
+ {
+  "person": "Q22354",
+  "position": "Q4416090",
+  "start": "2011-01-03",
+  "end": "2013-01-03"
+ },
+ {
+  "person": "Q22354",
+  "position": "Q4416090",
+  "start": "2013-01-03",
+  "end": "2015-01-03"
+ },
+ {
+  "person": "Q22354",
+  "position": "Q4416090",
+  "start": "2015-01-03",
+  "end": "2017-01-03"
+ },
+ {
+  "person": "Q22354",
+  "position": "Q5589687",
+  "start": "2025-01-09",
+  "end": null
+ },
+ {
+  "person": "Q312556",
+  "position": "Q484876",
+  "start": "1996-05-01",
+  "end": "2021-07-05"
+ },
+ {
+  "person": "Q312556",
+  "position": "Q2534525",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q2133926",
+  "position": "Q723682",
+  "start": "1911-01-01",
+  "end": "1916-01-01"
+ },
+ {
+  "person": "Q2133926",
+  "position": "Q61061",
+  "start": "1916-01-01",
+  "end": "1943-01-01"
+ },
+ {
+  "person": "Q2133926",
+  "position": "Q2287650",
+  "start": "1929-03-05",
+  "end": "1933-03-04"
+ },
+ {
+  "person": "Q2133926",
+  "position": "Q104253535",
+  "start": "1923-01-01",
+  "end": "1924-01-01"
+ },
+ {
+  "person": "Q65515703",
+  "position": "Q484876",
+  "start": "2019-09-01",
+  "end": null
+ },
+ {
+  "person": "Q65515703",
+  "position": "Q55168644",
+  "start": "2019-09-01",
+  "end": null
+ },
+ {
+  "person": "Q65515703",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3564338",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3564338",
+  "position": "Q1255921",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3564338",
+  "position": "Q1255921",
+  "start": "2011-01-01",
+  "end": "2014-01-01"
+ },
+ {
+  "person": "Q109620300",
+  "position": "Q55168644",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2958994",
+  "position": "Q1255921",
+  "start": "2005-01-01",
+  "end": "2009-01-01"
+ },
+ {
+  "person": "Q2958994",
+  "position": "Q428322",
+  "start": "2000-04-04",
+  "end": "2013-01-09"
+ },
+ {
+  "person": "Q2958994",
+  "position": "Q428322",
+  "start": "2018-01-01",
+  "end": "2025-01-08"
+ },
+ {
+  "person": "Q741648",
+  "position": "Q2003296",
+  "start": "2005-02-07",
+  "end": "2009-01-20"
+ },
+ {
+  "person": "Q124988340",
+  "position": "Q55168644",
+  "start": "2022-12-19",
+  "end": null
+ },
+ {
+  "person": "Q38458474",
+  "position": "Q1255921",
+  "start": null,
+  "end": "2024-01-01"
+ },
+ {
+  "person": "Q38458474",
+  "position": "Q484876",
+  "start": "2017-01-01",
+  "end": "2024-01-01"
+ },
+ {
+  "person": "Q69181",
+  "position": "Q17850767",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q19289251",
+  "position": "Q55168644",
+  "start": "2020-03-04",
+  "end": null
+ },
+ {
+  "person": "Q361460",
+  "position": "Q1540336",
+  "start": "2007-01-09",
+  "end": "2015-01-13"
+ },
+ {
+  "person": "Q361460",
+  "position": "Q21361754",
+  "start": "1983-01-03",
+  "end": "2003-01-03"
+ },
+ {
+  "person": "Q450628",
+  "position": "Q623268",
+  "start": "2005-11-01",
+  "end": "2008-09-01"
+ },
+ {
+  "person": "Q450628",
+  "position": "Q806798",
+  "start": "1986-01-01",
+  "end": null
+ },
+ {
+  "person": "Q450628",
+  "position": "Q1255921",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q450628",
+  "position": "Q1569495",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q450628",
+  "position": "Q16033672",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q729661",
+  "position": "Q1255921",
+  "start": "1971-07-01",
+  "end": "1980-06-30"
+ },
+ {
+  "person": "Q6399442",
+  "position": "Q98934272",
+  "start": "2015-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q6399442",
+  "position": "Q105644424",
+  "start": "2016-05-07",
+  "end": "2019-08-01"
+ },
+ {
+  "person": "Q6399442",
+  "position": "Q110983168",
+  "start": "2019-08-01",
+  "end": "2019-09-08"
+ },
+ {
+  "person": "Q6399442",
+  "position": "Q112917802",
+  "start": "2020-02-25",
+  "end": "2026-02-12"
+ },
+ {
+  "person": "Q1872576",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q125501805",
+  "position": "Q55168644",
+  "start": "2013-09-01",
+  "end": null
+ },
+ {
+  "person": "Q4911038",
+  "position": "Q484876",
+  "start": "2016-01-01",
+  "end": "2021-01-01"
+ },
+ {
+  "person": "Q2745626",
+  "position": "Q484876",
+  "start": "2000-01-01",
+  "end": "2007-01-01"
+ },
+ {
+  "person": "Q7612522",
+  "position": "Q2297543",
+  "start": "2025-03-17",
+  "end": null
+ },
+ {
+  "person": "Q6832018",
+  "position": "Q55168644",
+  "start": "2003-01-01",
+  "end": "2024-05-14"
+ },
+ {
+  "person": "Q15834173",
+  "position": "Q484876",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q15834173",
+  "position": "Q55168644",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q15834173",
+  "position": "Q55168644",
+  "start": "2024-01-31",
+  "end": null
+ },
+ {
+  "person": "Q1240022",
+  "position": "Q5152820",
+  "start": "1977-04-04",
+  "end": "1979-06-30"
+ },
+ {
+  "person": "Q1240022",
+  "position": "Q1255921",
+  "start": "1980-08-01",
+  "end": "1992-09-01"
+ },
+ {
+  "person": "Q1240022",
+  "position": "Q2114175",
+  "start": "1979-01-01",
+  "end": "1980-01-01"
+ },
+ {
+  "person": "Q49971",
+  "position": "Q1572123",
+  "start": "1981-01-01",
+  "end": null
+ },
+ {
+  "person": "Q49971",
+  "position": "Q42178",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q49971",
+  "position": "Q484876",
+  "start": "2012-10-01",
+  "end": "2020-04-01"
+ },
+ {
+  "person": "Q49971",
+  "position": "Q2824523",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q49971",
+  "position": "Q2824523",
+  "start": "2006-01-01",
+  "end": "2009-01-01"
+ },
+ {
+  "person": "Q49971",
+  "position": "Q428322",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q49971",
+  "position": "Q55168644",
+  "start": "2020-05-19",
+  "end": null
+ },
+ {
+  "person": "Q1332719",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7666585",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5489555",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5489555",
+  "position": "Q2824523",
+  "start": "1994-01-01",
+  "end": "1999-01-01"
+ },
+ {
+  "person": "Q520123",
+  "position": "Q484876",
+  "start": "2003-09-01",
+  "end": null
+ },
+ {
+  "person": "Q520123",
+  "position": "Q55168644",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q520123",
+  "position": "Q55168644",
+  "start": "2016-07-13",
+  "end": null
+ },
+ {
+  "person": "Q3068171",
+  "position": "Q106090755",
+  "start": "1997-08-01",
+  "end": "2000-12-07"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q428322",
+  "start": "2016-02-19",
+  "end": "2023-02-13"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q428322",
+  "start": "1997-02-01",
+  "end": "2000-01-01"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q1501800",
+  "start": "2001-09-01",
+  "end": "2004-02-01"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q428322",
+  "start": "2004-02-01",
+  "end": "2005-10-01"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q1501800",
+  "start": "2006-01-09",
+  "end": "2009-02-01"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q428322",
+  "start": "2009-02-01",
+  "end": "2010-11-30"
+ },
+ {
+  "person": "Q3106470",
+  "position": "Q55168644",
+  "start": "2012-04-27",
+  "end": null
+ },
+ {
+  "person": "Q107933095",
+  "position": "Q55168644",
+  "start": "2013-05-04",
+  "end": null
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59641266",
+  "start": "1951-06-17",
+  "end": "1955-12-01"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q104178721",
+  "start": "1957-04-07",
+  "end": "1959-04-26"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1958-12-09",
+  "end": "1962-10-09"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q1255921",
+  "start": "1945-01-01",
+  "end": "1947-01-01"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1981-07-02",
+  "end": "1986-04-01"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1978-04-03",
+  "end": "1981-05-22"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1973-04-02",
+  "end": "1978-04-02"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1968-07-11",
+  "end": "1973-04-01"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1967-04-03",
+  "end": "1968-05-30"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1962-12-06",
+  "end": "1967-04-02"
+ },
+ {
+  "person": "Q160802",
+  "position": "Q59490094",
+  "start": "1986-04-02",
+  "end": "1986-04-18"
+ },
+ {
+  "person": "Q12329016",
+  "position": "Q2824523",
+  "start": "2014-04-11",
+  "end": null
+ },
+ {
+  "person": "Q12329016",
+  "position": "Q2824523",
+  "start": "2003-03-25",
+  "end": "2008-03-31"
+ },
+ {
+  "person": "Q12329016",
+  "position": "Q2824523",
+  "start": "2005-04-18",
+  "end": "2007-11-05"
+ },
+ {
+  "person": "Q32159211",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q83636",
+  "position": "Q484876",
+  "start": "2004-11-01",
+  "end": null
+ },
+ {
+  "person": "Q28715686",
+  "position": "Q60197575",
+  "start": "2016-11-01",
+  "end": null
+ },
+ {
+  "person": "Q5933144",
+  "position": "Q60220957",
+  "start": "1904-01-01",
+  "end": "1905-01-01"
+ },
+ {
+  "person": "Q29514930",
+  "position": "Q55168644",
+  "start": "2022-07-14",
+  "end": null
+ },
+ {
+  "person": "Q918630",
+  "position": "Q55168644",
+  "start": "1997-01-01",
+  "end": "2023-11-28"
+ },
+ {
+  "person": "Q918630",
+  "position": "Q55168644",
+  "start": "1978-01-01",
+  "end": "2023-11-28"
+ },
+ {
+  "person": "Q3894357",
+  "position": "Q73511048",
+  "start": "2007-05-29",
+  "end": "2017-06-25"
+ },
+ {
+  "person": "Q484265",
+  "position": "Q212071",
+  "start": "1911-01-01",
+  "end": "1914-01-01"
+ },
+ {
+  "person": "Q912811",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q912811",
+  "position": "Q61061",
+  "start": "2024-01-01",
+  "end": null
+ },
+ {
+  "person": "Q912811",
+  "position": "Q67378402",
+  "start": "2010-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q6892571",
+  "position": "Q12251224",
+  "start": "2017-06-21",
+  "end": null
+ },
+ {
+  "person": "Q6892571",
+  "position": "Q25556795",
+  "start": "2015-01-23",
+  "end": "2022-09-27"
+ },
+ {
+  "person": "Q6892571",
+  "position": "Q1153839",
+  "start": "2022-09-27",
+  "end": null
+ },
+ {
+  "person": "Q6892571",
+  "position": "Q19810880",
+  "start": "2015-04-29",
+  "end": "2017-06-21"
+ },
+ {
+  "person": "Q556539",
+  "position": "Q140686",
+  "start": "2005-01-01",
+  "end": "2012-06-01"
+ },
+ {
+  "person": "Q556539",
+  "position": "Q428322",
+  "start": "2012-12-20",
+  "end": "2014-11-26"
+ },
+ {
+  "person": "Q556539",
+  "position": "Q428322",
+  "start": "2012-03-01",
+  "end": "2012-06-01"
+ },
+ {
+  "person": "Q556539",
+  "position": "Q428322",
+  "start": "2014-11-26",
+  "end": "2022-09-29"
+ },
+ {
+  "person": "Q16213515",
+  "position": "Q127752887",
+  "start": "2014-09-01",
+  "end": "2023-08-31"
+ },
+ {
+  "person": "Q18636831",
+  "position": "Q484876",
+  "start": "2014-11-27",
+  "end": "2014-12-23"
+ },
+ {
+  "person": "Q18636831",
+  "position": "Q6501749",
+  "start": "2010-01-01",
+  "end": "2013-03-01"
+ },
+ {
+  "person": "Q18636831",
+  "position": "Q6501749",
+  "start": "2013-03-01",
+  "end": "2014-11-27"
+ },
+ {
+  "person": "Q5342212",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q61972716",
+  "position": "Q484876",
+  "start": "2022-09-26",
+  "end": null
+ },
+ {
+  "person": "Q716505",
+  "position": "Q55168644",
+  "start": "2015-10-30",
+  "end": null
+ },
+ {
+  "person": "Q716505",
+  "position": "Q484876",
+  "start": "2003-01-01",
+  "end": "2008-01-01"
+ },
+ {
+  "person": "Q27735066",
+  "position": "Q484876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q455666",
+  "position": "Q484876",
+  "start": "2004-01-01",
+  "end": "2021-10-01"
+ },
+ {
+  "person": "Q455666",
+  "position": "Q267936",
+  "start": "2002-05-01",
+  "end": "2004-01-01"
+ },
+ {
+  "person": "Q981270",
+  "position": "Q62272574",
+  "start": "1995-06-24",
+  "end": "2009-06-08"
+ },
+ {
+  "person": "Q981270",
+  "position": "Q59239951",
+  "start": "1986-03-21",
+  "end": "1995-06-23"
+ },
+ {
+  "person": "Q981270",
+  "position": "Q14828018",
+  "start": "2004-10-01",
+  "end": "2017-10-01"
+ },
+ {
+  "person": "Q981270",
+  "position": "Q3780304",
+  "start": "1988-10-07",
+  "end": "2004-10-01"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q3847454",
+  "start": "1714-09-07",
+  "end": "1724-01-15"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q3847454",
+  "start": "1724-09-06",
+  "end": "1746-07-09"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q58631963",
+  "start": "1700-11-16",
+  "end": "1706-06-29"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q58005590",
+  "start": "1700-11-16",
+  "end": "1714-09-07"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q111703559",
+  "start": "1714-09-07",
+  "end": "1724-01-15"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q111703559",
+  "start": "1724-09-06",
+  "end": "1746-07-09"
+ },
+ {
+  "person": "Q170467",
+  "position": "Q21095876",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q170467",
+  "position": "Q58006791",
+  "start": "1700-11-16",
+  "end": "1713-07-01"
+ },
+ {
+  "person": "Q6128328",
+  "position": "Q2916001",
+  "start": "2011-08-04",
+  "end": "2015-07-31"
+ },
+ {
+  "person": "Q107972944",
+  "position": "Q55168644",
+  "start": "2018-02-13",
+  "end": null
+ },
+ {
+  "person": "Q107972944",
+  "position": "Q484876",
+  "start": "2008-01-01",
+  "end": "2017-01-01"
+ },
+ {
+  "person": "Q922169",
+  "position": "Q484876",
+  "start": "2005-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2161181",
+  "position": "Q967737",
+  "start": "1997-02-14",
+  "end": "2001-01-20"
+ },
+ {
+  "person": "Q7177564",
+  "position": "Q1568142",
+  "start": "2010-01-01",
+  "end": "2014-01-01"
+ },
+ {
+  "person": "Q18744665",
+  "position": "Q2534525",
+  "start": "2019-12-01",
+  "end": null
+ },
+ {
+  "person": "Q18744665",
+  "position": "Q428322",
+  "start": "2014-12-23",
+  "end": null
+ },
+ {
+  "person": "Q375202",
+  "position": "Q20113740",
+  "start": "2006-07-06",
+  "end": "2007-04-06"
+ },
+ {
+  "person": "Q4273363",
+  "position": "Q55168644",
+  "start": "2019-12-09",
+  "end": null
+ },
+ {
+  "person": "Q6397725",
+  "position": "Q2666591",
+  "start": "2026-05-22",
+  "end": null
+ },
+ {
+  "person": "Q81810283",
+  "position": "Q55168644",
+  "start": "2019-08-25",
+  "end": null
+ },
+ {
+  "person": "Q469483",
+  "position": "Q967737",
+  "start": "2006-10-17",
+  "end": "2009-01-20"
+ },
+ {
+  "person": "Q53568191",
+  "position": "Q140686",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q53568191",
+  "position": "Q1255921",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q53568191",
+  "position": "Q484876",
+  "start": "2012-02-01",
+  "end": "2020-03-01"
+ },
+ {
+  "person": "Q53568191",
+  "position": "Q62063127",
+  "start": "2020-03-01",
+  "end": null
+ }
+]

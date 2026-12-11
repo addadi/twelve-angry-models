@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/fetch.log
+# development directory store (rebuilt with `make load`); the shipped artifact is store/who-benefits.rl
+store/who-benefits/
+store/*/
+!store/who-benefits.rl
+*.relate.lock
+.relate*
+judges/verdicts/**/*.prompt.md
+docs/*.html
+.venv-d3/
+models/
+data/v3/raw/

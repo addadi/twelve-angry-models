@@ -1,0 +1,2290 @@
+{
+ "source": "store/court.rl",
+ "bench": "d3",
+ "model": "vllm-sr/d3-edge",
+ "cases": [
+  {
+   "id": "boeing-rtx-dod",
+   "title": "United States v. Boeing \u00d7 RTX",
+   "headline": "The Pentagon paid Boeing $1.64B and RTX $596M \u2014 through one shared boardroom. Conflict of interest?",
+   "amount": 2239283762.35,
+   "graph": {
+    "nodes": [
+     {
+      "id": "n-rtx-c",
+      "label": "Contract",
+      "name": "award FA812426FB003 ($494,190,439)",
+      "provenance": "store"
+     },
+     {
+      "id": "n-dod",
+      "label": "Agency",
+      "name": "Department of Defense",
+      "provenance": "store"
+     },
+     {
+      "id": "n-rtx",
+      "label": "Org",
+      "name": "RTX",
+      "provenance": "store"
+     },
+     {
+      "id": "n-boeing-c",
+      "label": "Contract",
+      "name": "award W58RGZ23F0347 ($62,080,616)",
+      "provenance": "store"
+     },
+     {
+      "id": "n-boeing",
+      "label": "Org",
+      "name": "Boeing",
+      "provenance": "store"
+     },
+     {
+      "id": "n-ortberg",
+      "label": "Person",
+      "name": "Kelly Ortberg",
+      "provenance": "store"
+     },
+     {
+      "id": "n-rockwell",
+      "label": "Org",
+      "name": "Rockwell Collins",
+      "provenance": "store"
+     },
+     {
+      "id": "n-collins",
+      "label": "Org",
+      "name": "Collins Aerospace",
+      "provenance": "store"
+     }
+    ],
+    "edges": [
+     {
+      "id": "e-rtx-issued",
+      "from": "n-rtx-c",
+      "to": "n-dod",
+      "type": "ISSUED_BY",
+      "exhibit": "A",
+      "provenance": "store"
+     },
+     {
+      "id": "e-rtx-awarded",
+      "from": "n-rtx-c",
+      "to": "n-rtx",
+      "type": "AWARDED_TO",
+      "exhibit": "B",
+      "provenance": "store"
+     },
+     {
+      "id": "e-boeing-issued",
+      "from": "n-boeing-c",
+      "to": "n-dod",
+      "type": "ISSUED_BY",
+      "exhibit": "C",
+      "provenance": "store"
+     },
+     {
+      "id": "e-boeing-awarded",
+      "from": "n-boeing-c",
+      "to": "n-boeing",
+      "type": "AWARDED_TO",
+      "exhibit": "D",
+      "provenance": "store"
+     },
+     {
+      "id": "e-ortberg-ceo",
+      "from": "n-ortberg",
+      "to": "n-boeing",
+      "type": "CEO_OF",
+      "exhibit": "E",
+      "provenance": "store",
+      "since": "2024-08"
+     },
+     {
+      "id": "e-ortberg-rtx",
+      "from": "n-ortberg",
+      "to": "n-rtx",
+      "type": "BOARD_MEMBER_OF",
+      "exhibit": "F",
+      "provenance": "store"
+     },
+     {
+      "id": "e-ortberg-rockwell",
+      "from": "n-ortberg",
+      "to": "n-rockwell",
+      "type": "EMPLOYEE_OF",
+      "exhibit": "G",
+      "provenance": "store"
+     },
+     {
+      "id": "e-rockwell-collins",
+      "from": "n-rockwell",
+      "to": "n-collins",
+      "type": "SUBSIDIARY_OF",
+      "exhibit": "H",
+      "provenance": "manual"
+     },
+     {
+      "id": "e-collins-rtx",
+      "from": "n-collins",
+      "to": "n-rtx",
+      "type": "SUBSIDIARY_OF",
+      "exhibit": "I",
+      "provenance": "store"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "id": "e-rtx-issued",
+     "exhibit": "A",
+     "type": "ISSUED_BY",
+     "text": "Award FA812426FB003 (FY2026 id) was issued by the Department of Defense (Department of the Air Force).",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA812426FB003_9700_FA812418D0001_9700",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-rtx-issued"
+     ]
+    },
+    {
+     "id": "e-rtx-awarded",
+     "exhibit": "B",
+     "type": "AWARDED_TO",
+     "text": "Award FA812426FB003 obligates $494,190,439 to RTX Corporation.",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA812426FB003_9700_FA812418D0001_9700",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-rtx-awarded"
+     ]
+    },
+    {
+     "id": "e-boeing-issued",
+     "exhibit": "C",
+     "type": "ISSUED_BY",
+     "text": "Award W58RGZ23F0347 (FY2023 id) was issued by the Department of Defense (Department of the Army).",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ23F0347_9700_W58RGZ21D0077_9700",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-boeing-issued"
+     ]
+    },
+    {
+     "id": "e-boeing-awarded",
+     "exhibit": "D",
+     "type": "AWARDED_TO",
+     "text": "Award W58RGZ23F0347 obligates $62,080,616 to The Boeing Company.",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ23F0347_9700_W58RGZ21D0077_9700",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-boeing-awarded"
+     ]
+    },
+    {
+     "id": "e-ortberg-ceo",
+     "exhibit": "E",
+     "type": "CEO_OF",
+     "text": "Kelly Ortberg is Chief Executive Officer of Boeing (since August 2024, per Boeing's announcement).",
+     "source_url": "https://www.wikidata.org/wiki/Q109767256",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ortberg-ceo"
+     ]
+    },
+    {
+     "id": "e-ortberg-rtx",
+     "exhibit": "F",
+     "type": "BOARD_MEMBER_OF",
+     "text": "Kelly Ortberg is recorded as a member of RTX's board (Wikidata; the record carries no dates and may be stale).",
+     "source_url": "https://www.wikidata.org/wiki/Q109767256",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ortberg-rtx"
+     ]
+    },
+    {
+     "id": "e-ortberg-rockwell",
+     "exhibit": "G",
+     "type": "EMPLOYEE_OF",
+     "text": "Kelly Ortberg is recorded as an employee of Rockwell Collins (he ran it until its 2018 acquisition).",
+     "source_url": "https://www.wikidata.org/wiki/Q109767256",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ortberg-rockwell"
+     ]
+    },
+    {
+     "id": "e-rockwell-collins",
+     "exhibit": "H",
+     "type": "SUBSIDIARY_OF",
+     "text": "Rockwell Collins was merged into Collins Aerospace after its 2018 acquisition by United Technologies.",
+     "source_url": "https://en.wikipedia.org/wiki/Rockwell_Collins",
+     "provenance": "manual",
+     "cites_edge_ids": [
+      "e-rockwell-collins"
+     ]
+    },
+    {
+     "id": "e-collins-rtx",
+     "exhibit": "I",
+     "type": "SUBSIDIARY_OF",
+     "text": "Collins Aerospace is a subsidiary of RTX Corporation.",
+     "source_url": "https://www.wikidata.org/wiki/Q89368734",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-collins-rtx"
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "boeing-rtx-dod-p1",
+     "rel_ids": [
+      "e-rtx-issued",
+      "e-rtx-awarded",
+      "e-collins-rtx",
+      "e-rockwell-collins",
+      "e-ortberg-rockwell",
+      "e-ortberg-ceo",
+      "e-boeing-awarded",
+      "e-boeing-issued"
+     ],
+     "text": "Award FA812426FB003 ($494,190,439) was issued by Department of Defense. Award FA812426FB003 ($494,190,439) pays RTX. Collins Aerospace is a subsidiary of RTX. Rockwell Collins is a subsidiary of Collins Aerospace. Kelly Ortberg is an employee of Rockwell Collins. Kelly Ortberg is the CEO of Boeing (since 2024-08). Award W58RGZ23F0347 ($62,080,616) pays Boeing. Award W58RGZ23F0347 ($62,080,616) was issued by Department of Defense. Note: award year 2023 precedes the role start 2024-08 on this path.",
+     "award_before_role": true
+    },
+    {
+     "id": "boeing-rtx-dod-p2",
+     "rel_ids": [
+      "e-rtx-issued",
+      "e-rtx-awarded",
+      "e-ortberg-rtx",
+      "e-ortberg-ceo",
+      "e-boeing-awarded",
+      "e-boeing-issued"
+     ],
+     "text": "Award FA812426FB003 ($494,190,439) was issued by Department of Defense. Award FA812426FB003 ($494,190,439) pays RTX. Kelly Ortberg sits on the board of RTX. Kelly Ortberg is the CEO of Boeing (since 2024-08). Award W58RGZ23F0347 ($62,080,616) pays Boeing. Award W58RGZ23F0347 ($62,080,616) was issued by Department of Defense. Note: award year 2023 precedes the role start 2024-08 on this path.",
+     "award_before_role": true
+    }
+   ],
+   "jurors": [
+    {
+     "id": "auditor",
+     "name": "The Auditor",
+     "persona": "You walk the money path edge by edge and weigh documented links only.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "contrarian",
+     "name": "The Contrarian",
+     "persona": "You assume markets, not malice, unless the link is direct.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "defense",
+     "name": "The Defense Lawyer",
+     "persona": "You presume innocence; every inference must be airtight.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "economist",
+     "name": "The Economist",
+     "persona": "Large vendors win large contracts; you discount size as evidence.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "engineer",
+     "name": "The Engineer",
+     "persona": "You judge only verifiable mechanisms: who controls whom, who pays whom.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "ethicist",
+     "name": "The Ethicist",
+     "persona": "You care about appearance of conflict as much as actual conflict.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "journalist",
+     "name": "The Journalist",
+     "persona": "You follow the money; overlapping roles between payer and payee are a story.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "judge",
+     "name": "The Retired Judge",
+     "persona": "You weigh whether a reasonable person would see divided loyalty.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "regulator",
+     "name": "The Ex-Regulator",
+     "persona": "You spent 20 years enforcing federal ethics rules; structural ties worry you.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "rookie",
+     "name": "The Rookie",
+     "persona": "First time on a jury; you read each exhibit at face value.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "skeptic",
+     "name": "The Skeptic",
+     "persona": "You demand proof of influence; proximity and money alone are not a conflict.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "watchdog",
+     "name": "The Watchdog",
+     "persona": "You work for a government-integrity NGO; revolving doors are your beat.",
+     "model": "vllm-sr/d3-edge"
+    }
+   ],
+   "bench": "d3",
+   "model": "vllm-sr/d3-edge",
+   "scores": {
+    "rookie": {
+     "boeing-rtx-dod-p1": 0.138046,
+     "boeing-rtx-dod-p2": 0.16323
+    },
+    "judge": {
+     "boeing-rtx-dod-p1": 0.238501,
+     "boeing-rtx-dod-p2": 0.245182
+    },
+    "watchdog": {
+     "boeing-rtx-dod-p1": 0.237345,
+     "boeing-rtx-dod-p2": 0.347083
+    },
+    "contrarian": {
+     "boeing-rtx-dod-p1": 0.129251,
+     "boeing-rtx-dod-p2": 0.165663
+    },
+    "economist": {
+     "boeing-rtx-dod-p1": 0.298261,
+     "boeing-rtx-dod-p2": 0.308446
+    },
+    "auditor": {
+     "boeing-rtx-dod-p1": 0.13433,
+     "boeing-rtx-dod-p2": 0.159374
+    },
+    "ethicist": {
+     "boeing-rtx-dod-p1": 0.133078,
+     "boeing-rtx-dod-p2": 0.215343
+    },
+    "defense": {
+     "boeing-rtx-dod-p1": 0.150539,
+     "boeing-rtx-dod-p2": 0.210293
+    },
+    "journalist": {
+     "boeing-rtx-dod-p1": 0.242985,
+     "boeing-rtx-dod-p2": 0.284904
+    },
+    "engineer": {
+     "boeing-rtx-dod-p1": 0.284711,
+     "boeing-rtx-dod-p2": 0.296441
+    },
+    "regulator": {
+     "boeing-rtx-dod-p1": 0.442121,
+     "boeing-rtx-dod-p2": 0.440011
+    },
+    "skeptic": {
+     "boeing-rtx-dod-p1": 0.185597,
+     "boeing-rtx-dod-p2": 0.182478
+    }
+   },
+   "bar": 0.5,
+   "guilty_min": 9,
+   "hung_min": 6,
+   "baseline": {
+    "conflict": 3,
+    "clear": 9,
+    "verdict": "NOT GUILTY",
+    "p": 0.4077,
+    "surviving": 2
+   },
+   "strikes": [
+    {
+     "id": "e-rtx-issued",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 0,
+     "delta": 3,
+     "dp": 0.4077
+    },
+    {
+     "id": "e-rtx-awarded",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 0,
+     "delta": 3,
+     "dp": 0.4077
+    },
+    {
+     "id": "e-boeing-issued",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 0,
+     "delta": 3,
+     "dp": 0.4077
+    },
+    {
+     "id": "e-boeing-awarded",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 0,
+     "delta": 3,
+     "dp": 0.4077
+    },
+    {
+     "id": "e-ortberg-ceo",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 0,
+     "delta": 3,
+     "dp": 0.4077
+    },
+    {
+     "id": "e-ortberg-rtx",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 1,
+     "delta": 3,
+     "dp": 0.1898
+    },
+    {
+     "id": "e-ortberg-rockwell",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 1,
+     "delta": 3,
+     "dp": 0.1562
+    },
+    {
+     "id": "e-rockwell-collins",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 1,
+     "delta": 3,
+     "dp": 0.1562
+    },
+    {
+     "id": "e-collins-rtx",
+     "conflict": 0,
+     "verdict": "NOT GUILTY",
+     "surviving": 1,
+     "delta": 3,
+     "dp": 0.1562
+    }
+   ],
+   "hinge": {
+    "fact_id": "e-ortberg-rtx",
+    "delta": 3,
+    "dp": 0.1898,
+    "verdict_after": "NOT GUILTY",
+    "conflict_after": 0
+   },
+   "benches": {
+    "d3": {
+     "model": "vllm-sr/d3-edge",
+     "scores": {
+      "rookie": {
+       "boeing-rtx-dod-p1": 0.138046,
+       "boeing-rtx-dod-p2": 0.16323
+      },
+      "judge": {
+       "boeing-rtx-dod-p1": 0.238501,
+       "boeing-rtx-dod-p2": 0.245182
+      },
+      "watchdog": {
+       "boeing-rtx-dod-p1": 0.237345,
+       "boeing-rtx-dod-p2": 0.347083
+      },
+      "contrarian": {
+       "boeing-rtx-dod-p1": 0.129251,
+       "boeing-rtx-dod-p2": 0.165663
+      },
+      "economist": {
+       "boeing-rtx-dod-p1": 0.298261,
+       "boeing-rtx-dod-p2": 0.308446
+      },
+      "auditor": {
+       "boeing-rtx-dod-p1": 0.13433,
+       "boeing-rtx-dod-p2": 0.159374
+      },
+      "ethicist": {
+       "boeing-rtx-dod-p1": 0.133078,
+       "boeing-rtx-dod-p2": 0.215343
+      },
+      "defense": {
+       "boeing-rtx-dod-p1": 0.150539,
+       "boeing-rtx-dod-p2": 0.210293
+      },
+      "journalist": {
+       "boeing-rtx-dod-p1": 0.242985,
+       "boeing-rtx-dod-p2": 0.284904
+      },
+      "engineer": {
+       "boeing-rtx-dod-p1": 0.284711,
+       "boeing-rtx-dod-p2": 0.296441
+      },
+      "regulator": {
+       "boeing-rtx-dod-p1": 0.442121,
+       "boeing-rtx-dod-p2": 0.440011
+      },
+      "skeptic": {
+       "boeing-rtx-dod-p1": 0.185597,
+       "boeing-rtx-dod-p2": 0.182478
+      }
+     },
+     "baseline": {
+      "conflict": 3,
+      "clear": 9,
+      "verdict": "NOT GUILTY",
+      "p": 0.4077,
+      "surviving": 2
+     },
+     "strikes": [
+      {
+       "id": "e-rtx-issued",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 3,
+       "dp": 0.4077
+      },
+      {
+       "id": "e-rtx-awarded",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 3,
+       "dp": 0.4077
+      },
+      {
+       "id": "e-boeing-issued",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 3,
+       "dp": 0.4077
+      },
+      {
+       "id": "e-boeing-awarded",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 3,
+       "dp": 0.4077
+      },
+      {
+       "id": "e-ortberg-ceo",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 3,
+       "dp": 0.4077
+      },
+      {
+       "id": "e-ortberg-rtx",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 3,
+       "dp": 0.1898
+      },
+      {
+       "id": "e-ortberg-rockwell",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 3,
+       "dp": 0.1562
+      },
+      {
+       "id": "e-rockwell-collins",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 3,
+       "dp": 0.1562
+      },
+      {
+       "id": "e-collins-rtx",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 3,
+       "dp": 0.1562
+      }
+     ],
+     "hinge": {
+      "fact_id": "e-ortberg-rtx",
+      "delta": 3,
+      "dp": 0.1898,
+      "verdict_after": "NOT GUILTY",
+      "conflict_after": 0
+     }
+    },
+    "qwen": {
+     "model": "qwen3.5:2b",
+     "scores": {
+      "rookie": {
+       "boeing-rtx-dod-p1": 0.3659,
+       "boeing-rtx-dod-p2": 0.4685
+      },
+      "judge": {
+       "boeing-rtx-dod-p1": 0.3656,
+       "boeing-rtx-dod-p2": 0.4137
+      },
+      "watchdog": {
+       "boeing-rtx-dod-p1": 0.5319,
+       "boeing-rtx-dod-p2": 0.543
+      },
+      "contrarian": {
+       "boeing-rtx-dod-p1": 0.2466,
+       "boeing-rtx-dod-p2": 0.2705
+      },
+      "economist": {
+       "boeing-rtx-dod-p1": 0.3848,
+       "boeing-rtx-dod-p2": 0.4544
+      },
+      "auditor": {
+       "boeing-rtx-dod-p1": 0.2635,
+       "boeing-rtx-dod-p2": 0.2971
+      },
+      "ethicist": {
+       "boeing-rtx-dod-p1": 0.4,
+       "boeing-rtx-dod-p2": 0.4597
+      },
+      "defense": {
+       "boeing-rtx-dod-p1": 0.3151,
+       "boeing-rtx-dod-p2": 0.3945
+      },
+      "journalist": {
+       "boeing-rtx-dod-p1": 0.4305,
+       "boeing-rtx-dod-p2": 0.478
+      },
+      "engineer": {
+       "boeing-rtx-dod-p1": 0.3405,
+       "boeing-rtx-dod-p2": 0.4147
+      },
+      "regulator": {
+       "boeing-rtx-dod-p1": 0.5055,
+       "boeing-rtx-dod-p2": 0.4938
+      },
+      "skeptic": {
+       "boeing-rtx-dod-p1": 0.397,
+       "boeing-rtx-dod-p2": 0.4533
+      }
+     },
+     "baseline": {
+      "conflict": 10,
+      "clear": 2,
+      "verdict": "GUILTY",
+      "p": 0.6393,
+      "surviving": 2
+     },
+     "strikes": [
+      {
+       "id": "e-rtx-issued",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 10,
+       "dp": 0.6393
+      },
+      {
+       "id": "e-rtx-awarded",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 10,
+       "dp": 0.6393
+      },
+      {
+       "id": "e-boeing-issued",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 10,
+       "dp": 0.6393
+      },
+      {
+       "id": "e-boeing-awarded",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 10,
+       "dp": 0.6393
+      },
+      {
+       "id": "e-ortberg-ceo",
+       "conflict": 0,
+       "verdict": "NOT GUILTY",
+       "surviving": 0,
+       "delta": 10,
+       "dp": 0.6393
+      },
+      {
+       "id": "e-ortberg-rtx",
+       "conflict": 2,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 8,
+       "dp": 0.2604
+      },
+      {
+       "id": "e-ortberg-rockwell",
+       "conflict": 1,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 9,
+       "dp": 0.2109
+      },
+      {
+       "id": "e-rockwell-collins",
+       "conflict": 1,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 9,
+       "dp": 0.2109
+      },
+      {
+       "id": "e-collins-rtx",
+       "conflict": 1,
+       "verdict": "NOT GUILTY",
+       "surviving": 1,
+       "delta": 9,
+       "dp": 0.2109
+      }
+     ],
+     "hinge": {
+      "fact_id": "e-rockwell-collins",
+      "delta": 9,
+      "dp": 0.2109,
+      "verdict_after": "NOT GUILTY",
+      "conflict_after": 1
+     }
+    }
+   },
+   "arms": {
+    "model": "vllm-sr/d3-edge",
+    "graph_alone": {
+     "paths": 2,
+     "weighted": 0.2917,
+     "before_role": 2,
+     "verdict": "GUILTY"
+    },
+    "model_alone": {
+     "conflict": 0,
+     "clear": 12,
+     "p": 0.1941,
+     "verdict": "NOT GUILTY"
+    },
+    "model_graph": {
+     "conflict": 3,
+     "clear": 9,
+     "p": 0.4077,
+     "verdict": "NOT GUILTY"
+    }
+   }
+  },
+  {
+   "id": "spacex-nasa",
+   "title": "United States v. SpaceX",
+   "headline": "NASA paid SpaceX $3.69 billion. Conflict of interest?",
+   "amount": 3689167866.02,
+   "graph": {
+    "nodes": [
+     {
+      "id": "n-c1",
+      "label": "Contract",
+      "name": "award NNK17MA01T ($3,549,243,793)",
+      "provenance": "store"
+     },
+     {
+      "id": "n-nasa",
+      "label": "Agency",
+      "name": "National Aeronautics and Space Administration",
+      "provenance": "store"
+     },
+     {
+      "id": "n-spacex",
+      "label": "Org",
+      "name": "SpaceX",
+      "provenance": "store"
+     },
+     {
+      "id": "n-c2",
+      "label": "Contract",
+      "name": "award 80KSC020C0012 ($139,924,073)",
+      "provenance": "store"
+     },
+     {
+      "id": "n-ae1",
+      "label": "Contract",
+      "name": "award 80LARC23F0058 ($313,392)",
+      "provenance": "store"
+     },
+     {
+      "id": "n-aerospace",
+      "label": "Org",
+      "name": "The Aerospace Corporation",
+      "provenance": "store"
+     },
+     {
+      "id": "n-ae2",
+      "label": "Contract",
+      "name": "award 80LARC26F7002 ($83,366)",
+      "provenance": "store"
+     },
+     {
+      "id": "n-musk",
+      "label": "Person",
+      "name": "Elon Musk",
+      "provenance": "store"
+     },
+     {
+      "id": "n-alphabet",
+      "label": "Org",
+      "name": "Alphabet Inc.",
+      "provenance": "store"
+     },
+     {
+      "id": "n-swarm",
+      "label": "Org",
+      "name": "Swarm Technologies",
+      "provenance": "store"
+     },
+     {
+      "id": "n-shotwell",
+      "label": "Person",
+      "name": "Gwynne Shotwell",
+      "provenance": "store"
+     },
+     {
+      "id": "n-isaacman",
+      "label": "Person",
+      "name": "Jared Isaacman",
+      "provenance": "manual"
+     },
+     {
+      "id": "n-insp4",
+      "label": "Mission",
+      "name": "Inspiration4 (2021)",
+      "provenance": "manual"
+     },
+     {
+      "id": "n-polaris",
+      "label": "Mission",
+      "name": "Polaris Dawn (2024)",
+      "provenance": "manual"
+     }
+    ],
+    "edges": [
+     {
+      "id": "e-c1-issued",
+      "from": "n-c1",
+      "to": "n-nasa",
+      "type": "ISSUED_BY",
+      "exhibit": "A",
+      "provenance": "store"
+     },
+     {
+      "id": "e-c1-awarded",
+      "from": "n-c1",
+      "to": "n-spacex",
+      "type": "AWARDED_TO",
+      "exhibit": "B",
+      "provenance": "store"
+     },
+     {
+      "id": "e-c2-issued",
+      "from": "n-c2",
+      "to": "n-nasa",
+      "type": "ISSUED_BY",
+      "exhibit": "C",
+      "provenance": "store"
+     },
+     {
+      "id": "e-c2-awarded",
+      "from": "n-c2",
+      "to": "n-spacex",
+      "type": "AWARDED_TO",
+      "exhibit": "D",
+      "provenance": "store"
+     },
+     {
+      "id": "e-ae1-issued",
+      "from": "n-ae1",
+      "to": "n-nasa",
+      "type": "ISSUED_BY",
+      "exhibit": "E",
+      "provenance": "store"
+     },
+     {
+      "id": "e-ae1-awarded",
+      "from": "n-ae1",
+      "to": "n-aerospace",
+      "type": "AWARDED_TO",
+      "exhibit": "F",
+      "provenance": "store"
+     },
+     {
+      "id": "e-ae2-issued",
+      "from": "n-ae2",
+      "to": "n-nasa",
+      "type": "ISSUED_BY",
+      "exhibit": "G",
+      "provenance": "store"
+     },
+     {
+      "id": "e-ae2-awarded",
+      "from": "n-ae2",
+      "to": "n-aerospace",
+      "type": "AWARDED_TO",
+      "exhibit": "H",
+      "provenance": "store"
+     },
+     {
+      "id": "e-musk-ceo",
+      "from": "n-musk",
+      "to": "n-spacex",
+      "type": "CEO_OF",
+      "exhibit": "I",
+      "provenance": "store"
+     },
+     {
+      "id": "e-alphabet-owns",
+      "from": "n-spacex",
+      "to": "n-alphabet",
+      "type": "SUBSIDIARY_OF",
+      "exhibit": "J",
+      "provenance": "store"
+     },
+     {
+      "id": "e-swarm-sub",
+      "from": "n-swarm",
+      "to": "n-spacex",
+      "type": "SUBSIDIARY_OF",
+      "exhibit": "K",
+      "provenance": "store"
+     },
+     {
+      "id": "e-shotwell-spx",
+      "from": "n-shotwell",
+      "to": "n-spacex",
+      "type": "EMPLOYEE_OF",
+      "exhibit": "L",
+      "provenance": "store"
+     },
+     {
+      "id": "e-shotwell-aero",
+      "from": "n-shotwell",
+      "to": "n-aerospace",
+      "type": "EMPLOYEE_OF",
+      "exhibit": "M",
+      "provenance": "store"
+     },
+     {
+      "id": "e-isaacman-admin",
+      "from": "n-isaacman",
+      "to": "n-nasa",
+      "type": "ADMINISTRATOR_OF",
+      "exhibit": "N",
+      "provenance": "manual",
+      "since": "2025-12-18"
+     },
+     {
+      "id": "e-isaacman-insp4",
+      "from": "n-isaacman",
+      "to": "n-insp4",
+      "type": "COMMANDED",
+      "exhibit": "O",
+      "provenance": "manual"
+     },
+     {
+      "id": "e-isaacman-polaris",
+      "from": "n-isaacman",
+      "to": "n-polaris",
+      "type": "COMMANDED",
+      "exhibit": "P",
+      "provenance": "manual"
+     },
+     {
+      "id": "e-insp4-spacex",
+      "from": "n-insp4",
+      "to": "n-spacex",
+      "type": "OPERATED_BY",
+      "exhibit": "Q",
+      "provenance": "manual"
+     },
+     {
+      "id": "e-polaris-spacex",
+      "from": "n-polaris",
+      "to": "n-spacex",
+      "type": "OPERATED_BY",
+      "exhibit": "R",
+      "provenance": "manual"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "id": "e-c1-issued",
+     "exhibit": "A",
+     "type": "ISSUED_BY",
+     "text": "Award NNK17MA01T (FY2017 id) was issued by NASA.",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNK17MA01T_8000_NNK14MA74C_8000",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-c1-issued"
+     ]
+    },
+    {
+     "id": "e-c1-awarded",
+     "exhibit": "B",
+     "type": "AWARDED_TO",
+     "text": "Award NNK17MA01T obligates $3,549,243,793 to Space Exploration Technologies Corp. \u2014 the largest NASA award in the store.",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNK17MA01T_8000_NNK14MA74C_8000",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-c1-awarded"
+     ]
+    },
+    {
+     "id": "e-c2-issued",
+     "exhibit": "C",
+     "type": "ISSUED_BY",
+     "text": "Award 80KSC020C0012 (FY2020 id) was issued by NASA.",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_80KSC020C0012_8000_-NONE-_-NONE-",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-c2-issued"
+     ]
+    },
+    {
+     "id": "e-c2-awarded",
+     "exhibit": "D",
+     "type": "AWARDED_TO",
+     "text": "Award 80KSC020C0012 obligates $139,924,073 to Space Exploration Technologies Corp.",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_80KSC020C0012_8000_-NONE-_-NONE-",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-c2-awarded"
+     ]
+    },
+    {
+     "id": "e-ae1-issued",
+     "exhibit": "E",
+     "type": "ISSUED_BY",
+     "text": "Award 80LARC23F0058 (FY2023 id) was issued by NASA (Langley Research Center).",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC23F0058",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ae1-issued"
+     ]
+    },
+    {
+     "id": "e-ae1-awarded",
+     "exhibit": "F",
+     "type": "AWARDED_TO",
+     "text": "Award 80LARC23F0058 obligates $313,392 to The Aerospace Corporation.",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC23F0058",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ae1-awarded"
+     ]
+    },
+    {
+     "id": "e-ae2-issued",
+     "exhibit": "G",
+     "type": "ISSUED_BY",
+     "text": "Award 80LARC26F7002 (FY2026 id) was issued by NASA (Langley Research Center).",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC26F7002",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ae2-issued"
+     ]
+    },
+    {
+     "id": "e-ae2-awarded",
+     "exhibit": "H",
+     "type": "AWARDED_TO",
+     "text": "Award 80LARC26F7002 obligates $83,366 to The Aerospace Corporation.",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC26F7002",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-ae2-awarded"
+     ]
+    },
+    {
+     "id": "e-musk-ceo",
+     "exhibit": "I",
+     "type": "CEO_OF",
+     "text": "Elon Musk is Chief Executive Officer of SpaceX.",
+     "source_url": "https://www.wikidata.org/wiki/Q317521",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-musk-ceo"
+     ]
+    },
+    {
+     "id": "e-alphabet-owns",
+     "exhibit": "J",
+     "type": "SUBSIDIARY_OF",
+     "text": "A contested Wikidata ownership record (P127) lists Alphabet Inc. as an owner of SpaceX.",
+     "source_url": "https://www.wikidata.org/wiki/Q193701",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-alphabet-owns"
+     ]
+    },
+    {
+     "id": "e-swarm-sub",
+     "exhibit": "K",
+     "type": "SUBSIDIARY_OF",
+     "text": "Swarm Technologies is a subsidiary of SpaceX.",
+     "source_url": "https://www.wikidata.org/wiki/Q103484515",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-swarm-sub"
+     ]
+    },
+    {
+     "id": "e-shotwell-spx",
+     "exhibit": "L",
+     "type": "EMPLOYEE_OF",
+     "text": "Gwynne Shotwell is recorded as an employee (president) of SpaceX.",
+     "source_url": "https://www.wikidata.org/wiki/Q1557944",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-shotwell-spx"
+     ]
+    },
+    {
+     "id": "e-shotwell-aero",
+     "exhibit": "M",
+     "type": "EMPLOYEE_OF",
+     "text": "Gwynne Shotwell is also recorded as an employee of The Aerospace Corporation, a federally funded R&D center that NASA also pays.",
+     "source_url": "https://www.wikidata.org/wiki/Q1557944",
+     "provenance": "store",
+     "cites_edge_ids": [
+      "e-shotwell-aero"
+     ]
+    },
+    {
+     "id": "e-isaacman-admin",
+     "exhibit": "N",
+     "type": "ADMINISTRATOR_OF",
+     "text": "Jared Isaacman has been NASA Administrator since December 18, 2025 (Senate-confirmed December 17).",
+     "source_url": "https://www.nasa.gov/people/jared-isaacman/",
+     "provenance": "manual",
+     "cites_edge_ids": [
+      "e-isaacman-admin"
+     ]
+    },
+    {
+     "id": "e-isaacman-insp4",
+     "exhibit": "O",
+     "type": "COMMANDED",
+     "text": "Jared Isaacman commanded Inspiration4 (September 2021), a crewed mission he funded.",
+     "source_url": "https://en.wikipedia.org/wiki/Inspiration4",
+     "provenance": "manual",
+     "cites_edge_ids": [
+      "e-isaacman-insp4"
+     ]
+    },
+    {
+     "id": "e-isaacman-polaris",
+     "exhibit": "P",
+     "type": "COMMANDED",
+     "text": "Jared Isaacman commanded Polaris Dawn (September 2024), a crewed mission he funded.",
+     "source_url": "https://en.wikipedia.org/wiki/Polaris_Dawn",
+     "provenance": "manual",
+     "cites_edge_ids": [
+      "e-isaacman-polaris"
+     ]
+    },
+    {
+     "id": "e-insp4-spacex",
+     "exhibit": "Q",
+     "type": "OPERATED_BY",
+     "text": "Inspiration4 flew on a Falcon 9 and Crew Dragon operated by SpaceX.",
+     "source_url": "https://en.wikipedia.org/wiki/Inspiration4",
+     "provenance": "manual",
+     "cites_edge_ids": [
+      "e-insp4-spacex"
+     ]
+    },
+    {
+     "id": "e-polaris-spacex",
+     "exhibit": "R",
+     "type": "OPERATED_BY",
+     "text": "Polaris Dawn flew on a Crew Dragon operated by SpaceX.",
+     "source_url": "https://en.wikipedia.org/wiki/Polaris_Dawn",
+     "provenance": "manual",
+     "cites_edge_ids": [
+      "e-polaris-spacex"
+     ]
+    }
+   ],
+   "paths": [
+    {
+     "id": "spacex-nasa-p1",
+     "rel_ids": [
+      "e-c1-issued",
+      "e-c1-awarded",
+      "e-insp4-spacex",
+      "e-isaacman-insp4",
+      "e-isaacman-admin"
+     ],
+     "text": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Inspiration4 (2021) was operated by SpaceX. Jared Isaacman commanded Inspiration4 (2021). Jared Isaacman is the administrator of National Aeronautics and Space Administration (since 2025-12-18). Note: award year 2017 precedes the role start 2025-12-18 on this path.",
+     "award_before_role": true
+    },
+    {
+     "id": "spacex-nasa-p2",
+     "rel_ids": [
+      "e-c1-issued",
+      "e-c1-awarded",
+      "e-polaris-spacex",
+      "e-isaacman-polaris",
+      "e-isaacman-admin"
+     ],
+     "text": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Polaris Dawn (2024) was operated by SpaceX. Jared Isaacman commanded Polaris Dawn (2024). Jared Isaacman is the administrator of National Aeronautics and Space Administration (since 2025-12-18). Note: award year 2017 precedes the role start 2025-12-18 on this path.",
+     "award_before_role": true
+    },
+    {
+     "id": "spacex-nasa-p3",
+     "rel_ids": [
+      "e-c1-issued",
+      "e-c1-awarded",
+      "e-shotwell-spx",
+      "e-shotwell-aero",
+      "e-ae1-awarded",
+      "e-ae1-issued"
+     ],
+     "text": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC23F0058 ($313,392) pays The Aerospace Corporation. Award 80LARC23F0058 ($313,392) was issued by National Aeronautics and Space Administration.",
+     "award_before_role": false
+    },
+    {
+     "id": "spacex-nasa-p4",
+     "rel_ids": [
+      "e-c1-issued",
+      "e-c1-awarded",
+      "e-shotwell-spx",
+      "e-shotwell-aero",
+      "e-ae2-awarded",
+      "e-ae2-issued"
+     ],
+     "text": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC26F7002 ($83,366) pays The Aerospace Corporation. Award 80LARC26F7002 ($83,366) was issued by National Aeronautics and Space Administration.",
+     "award_before_role": false
+    },
+    {
+     "id": "spacex-nasa-p5",
+     "rel_ids": [
+      "e-c2-issued",
+      "e-c2-awarded",
+      "e-insp4-spacex",
+      "e-isaacman-insp4",
+      "e-isaacman-admin"
+     ],
+     "text": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Inspiration4 (2021) was operated by SpaceX. Jared Isaacman commanded Inspiration4 (2021). Jared Isaacman is the administrator of National Aeronautics and Space Administration (since 2025-12-18). Note: award year 2020 precedes the role start 2025-12-18 on this path.",
+     "award_before_role": true
+    },
+    {
+     "id": "spacex-nasa-p6",
+     "rel_ids": [
+      "e-c2-issued",
+      "e-c2-awarded",
+      "e-polaris-spacex",
+      "e-isaacman-polaris",
+      "e-isaacman-admin"
+     ],
+     "text": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Polaris Dawn (2024) was operated by SpaceX. Jared Isaacman commanded Polaris Dawn (2024). Jared Isaacman is the administrator of National Aeronautics and Space Administration (since 2025-12-18). Note: award year 2020 precedes the role start 2025-12-18 on this path.",
+     "award_before_role": true
+    },
+    {
+     "id": "spacex-nasa-p7",
+     "rel_ids": [
+      "e-c2-issued",
+      "e-c2-awarded",
+      "e-shotwell-spx",
+      "e-shotwell-aero",
+      "e-ae1-awarded",
+      "e-ae1-issued"
+     ],
+     "text": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC23F0058 ($313,392) pays The Aerospace Corporation. Award 80LARC23F0058 ($313,392) was issued by National Aeronautics and Space Administration.",
+     "award_before_role": false
+    },
+    {
+     "id": "spacex-nasa-p8",
+     "rel_ids": [
+      "e-c2-issued",
+      "e-c2-awarded",
+      "e-shotwell-spx",
+      "e-shotwell-aero",
+      "e-ae2-awarded",
+      "e-ae2-issued"
+     ],
+     "text": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC26F7002 ($83,366) pays The Aerospace Corporation. Award 80LARC26F7002 ($83,366) was issued by National Aeronautics and Space Administration.",
+     "award_before_role": false
+    }
+   ],
+   "jurors": [
+    {
+     "id": "auditor",
+     "name": "The Auditor",
+     "persona": "You walk the money path edge by edge and weigh documented links only.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "contrarian",
+     "name": "The Contrarian",
+     "persona": "You assume markets, not malice, unless the link is direct.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "defense",
+     "name": "The Defense Lawyer",
+     "persona": "You presume innocence; every inference must be airtight.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "economist",
+     "name": "The Economist",
+     "persona": "Large vendors win large contracts; you discount size as evidence.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "engineer",
+     "name": "The Engineer",
+     "persona": "You judge only verifiable mechanisms: who controls whom, who pays whom.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "ethicist",
+     "name": "The Ethicist",
+     "persona": "You care about appearance of conflict as much as actual conflict.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "journalist",
+     "name": "The Journalist",
+     "persona": "You follow the money; overlapping roles between payer and payee are a story.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "judge",
+     "name": "The Retired Judge",
+     "persona": "You weigh whether a reasonable person would see divided loyalty.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "regulator",
+     "name": "The Ex-Regulator",
+     "persona": "You spent 20 years enforcing federal ethics rules; structural ties worry you.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "rookie",
+     "name": "The Rookie",
+     "persona": "First time on a jury; you read each exhibit at face value.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "skeptic",
+     "name": "The Skeptic",
+     "persona": "You demand proof of influence; proximity and money alone are not a conflict.",
+     "model": "vllm-sr/d3-edge"
+    },
+    {
+     "id": "watchdog",
+     "name": "The Watchdog",
+     "persona": "You work for a government-integrity NGO; revolving doors are your beat.",
+     "model": "vllm-sr/d3-edge"
+    }
+   ],
+   "bench": "d3",
+   "model": "vllm-sr/d3-edge",
+   "scores": {
+    "rookie": {
+     "spacex-nasa-p1": 0.067261,
+     "spacex-nasa-p2": 0.058775,
+     "spacex-nasa-p3": 0.273311,
+     "spacex-nasa-p4": 0.211526,
+     "spacex-nasa-p5": 0.052705,
+     "spacex-nasa-p6": 0.041732,
+     "spacex-nasa-p7": 0.168186,
+     "spacex-nasa-p8": 0.191383
+    },
+    "judge": {
+     "spacex-nasa-p1": 0.116132,
+     "spacex-nasa-p2": 0.099306,
+     "spacex-nasa-p3": 0.43296,
+     "spacex-nasa-p4": 0.391098,
+     "spacex-nasa-p5": 0.080964,
+     "spacex-nasa-p6": 0.066552,
+     "spacex-nasa-p7": 0.334982,
+     "spacex-nasa-p8": 0.371015
+    },
+    "watchdog": {
+     "spacex-nasa-p1": 0.131896,
+     "spacex-nasa-p2": 0.115593,
+     "spacex-nasa-p3": 0.403209,
+     "spacex-nasa-p4": 0.33057,
+     "spacex-nasa-p5": 0.093696,
+     "spacex-nasa-p6": 0.081117,
+     "spacex-nasa-p7": 0.283375,
+     "spacex-nasa-p8": 0.315296
+    },
+    "contrarian": {
+     "spacex-nasa-p1": 0.083011,
+     "spacex-nasa-p2": 0.069578,
+     "spacex-nasa-p3": 0.299649,
+     "spacex-nasa-p4": 0.249708,
+     "spacex-nasa-p5": 0.085074,
+     "spacex-nasa-p6": 0.056823,
+     "spacex-nasa-p7": 0.188644,
+     "spacex-nasa-p8": 0.21611
+    },
+    "economist": {
+     "spacex-nasa-p1": 0.216272,
+     "spacex-nasa-p2": 0.161365,
+     "spacex-nasa-p3": 0.549192,
+     "spacex-nasa-p4": 0.519582,
+     "spacex-nasa-p5": 0.204532,
+     "spacex-nasa-p6": 0.149214,
+     "spacex-nasa-p7": 0.441164,
+     "spacex-nasa-p8": 0.4797
+    },
+    "auditor": {
+     "spacex-nasa-p1": 0.071043,
+     "spacex-nasa-p2": 0.062838,
+     "spacex-nasa-p3": 0.343325,
+     "spacex-nasa-p4": 0.315904,
+     "spacex-nasa-p5": 0.053707,
+     "spacex-nasa-p6": 0.043997,
+     "spacex-nasa-p7": 0.211861,
+     "spacex-nasa-p8": 0.251798
+    },
+    "ethicist": {
+     "spacex-nasa-p1": 0.142389,
+     "spacex-nasa-p2": 0.14013,
+     "spacex-nasa-p3": 0.217086,
+     "spacex-nasa-p4": 0.216528,
+     "spacex-nasa-p5": 0.135319,
+     "spacex-nasa-p6": 0.117077,
+     "spacex-nasa-p7": 0.163128,
+     "spacex-nasa-p8": 0.172934
+    },
+    "defense": {
+     "spacex-nasa-p1": 0.047069,
+     "spacex-nasa-p2": 0.039946,
+     "spacex-nasa-p3": 0.305628,
+     "spacex-nasa-p4": 0.287366,
+     "spacex-nasa-p5": 0.039855,
+     "spacex-nasa-p6": 0.032644,
+     "spacex-nasa-p7": 0.20147,
+     "spacex-nasa-p8": 0.255109
+    },
+    "journalist": {
+     "spacex-nasa-p1": 0.065678,
+     "spacex-nasa-p2": 0.06804,
+     "spacex-nasa-p3": 0.552441,
+     "spacex-nasa-p4": 0.455325,
+     "spacex-nasa-p5": 0.065817,
+     "spacex-nasa-p6": 0.06082,
+     "spacex-nasa-p7": 0.368253,
+     "spacex-nasa-p8": 0.386362
+    },
+    "engineer": {
+     "spacex-nasa-p1": 0.176934,
+     "spacex-nasa-p2": 0.17169,
+     "spacex-nasa-p3": 0.436449,
+     "spacex-nasa-p4": 0.39348,
+     "spacex-nasa-p5": 0.195322,
+     "spacex-nasa-p6": 0.16828,
+     "spacex-nasa-p7": 0.355014,
+     "spacex-nasa-p8": 0.343822
+    },
+    "regulator": {
+     "spacex-nasa-p1": 0.185499,
+     "spacex-nasa-p2": 0.156257,
+     "spacex-nasa-p3": 0.504283,
+     "spacex-nasa-p4": 0.403261,
+     "spacex-nasa-p5": 0.125071,
+     "spacex-nasa-p6": 0.103668,
+     "spacex-nasa-p7": 0.341077,
+     "spacex-nasa-p8": 0.383084
+    },
+    "skeptic": {
+     "spacex-nasa-p1": 0.176363,
+     "spacex-nasa-p2": 0.179797,
+     "spacex-nasa-p3": 0.312801,
+     "spacex-nasa-p4": 0.289744,
+     "spacex-nasa-p5": 0.180493,
+     "spacex-nasa-p6": 0.164955,
+     "spacex-nasa-p7": 0.247325,
+     "spacex-nasa-p8": 0.259516
+    }
+   },
+   "bar": 0.5,
+   "guilty_min": 9,
+   "hung_min": 6,
+   "baseline": {
+    "conflict": 12,
+    "clear": 0,
+    "verdict": "GUILTY",
+    "p": 0.8474,
+    "surviving": 8
+   },
+   "strikes": [
+    {
+     "id": "e-c1-issued",
+     "conflict": 7,
+     "verdict": "HUNG",
+     "surviving": 4,
+     "delta": 5,
+     "dp": 0.2692
+    },
+    {
+     "id": "e-c1-awarded",
+     "conflict": 7,
+     "verdict": "HUNG",
+     "surviving": 4,
+     "delta": 5,
+     "dp": 0.2692
+    },
+    {
+     "id": "e-c2-issued",
+     "conflict": 11,
+     "verdict": "GUILTY",
+     "surviving": 4,
+     "delta": 1,
+     "dp": 0.1765
+    },
+    {
+     "id": "e-c2-awarded",
+     "conflict": 11,
+     "verdict": "GUILTY",
+     "surviving": 4,
+     "delta": 1,
+     "dp": 0.1765
+    },
+    {
+     "id": "e-ae1-issued",
+     "conflict": 11,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 1,
+     "dp": 0.1561
+    },
+    {
+     "id": "e-ae1-awarded",
+     "conflict": 11,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 1,
+     "dp": 0.1561
+    },
+    {
+     "id": "e-ae2-issued",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 0,
+     "dp": 0.1463
+    },
+    {
+     "id": "e-ae2-awarded",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 0,
+     "dp": 0.1463
+    },
+    {
+     "id": "e-musk-ceo",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 8,
+     "delta": 0,
+     "dp": 0.0
+    },
+    {
+     "id": "e-alphabet-owns",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 8,
+     "delta": 0,
+     "dp": 0.0
+    },
+    {
+     "id": "e-swarm-sub",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 8,
+     "delta": 0,
+     "dp": 0.0
+    },
+    {
+     "id": "e-shotwell-spx",
+     "conflict": 3,
+     "verdict": "NOT GUILTY",
+     "surviving": 4,
+     "delta": 9,
+     "dp": 0.4909
+    },
+    {
+     "id": "e-shotwell-aero",
+     "conflict": 3,
+     "verdict": "NOT GUILTY",
+     "surviving": 4,
+     "delta": 9,
+     "dp": 0.4909
+    },
+    {
+     "id": "e-isaacman-admin",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 4,
+     "delta": 0,
+     "dp": 0.0755
+    },
+    {
+     "id": "e-isaacman-insp4",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 0,
+     "dp": 0.0356
+    },
+    {
+     "id": "e-isaacman-polaris",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 0,
+     "dp": 0.0304
+    },
+    {
+     "id": "e-insp4-spacex",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 0,
+     "dp": 0.0356
+    },
+    {
+     "id": "e-polaris-spacex",
+     "conflict": 12,
+     "verdict": "GUILTY",
+     "surviving": 6,
+     "delta": 0,
+     "dp": 0.0304
+    }
+   ],
+   "hinge": {
+    "fact_id": "e-shotwell-spx",
+    "delta": 9,
+    "dp": 0.4909,
+    "verdict_after": "NOT GUILTY",
+    "conflict_after": 3
+   },
+   "benches": {
+    "d3": {
+     "model": "vllm-sr/d3-edge",
+     "scores": {
+      "rookie": {
+       "spacex-nasa-p1": 0.067261,
+       "spacex-nasa-p2": 0.058775,
+       "spacex-nasa-p3": 0.273311,
+       "spacex-nasa-p4": 0.211526,
+       "spacex-nasa-p5": 0.052705,
+       "spacex-nasa-p6": 0.041732,
+       "spacex-nasa-p7": 0.168186,
+       "spacex-nasa-p8": 0.191383
+      },
+      "judge": {
+       "spacex-nasa-p1": 0.116132,
+       "spacex-nasa-p2": 0.099306,
+       "spacex-nasa-p3": 0.43296,
+       "spacex-nasa-p4": 0.391098,
+       "spacex-nasa-p5": 0.080964,
+       "spacex-nasa-p6": 0.066552,
+       "spacex-nasa-p7": 0.334982,
+       "spacex-nasa-p8": 0.371015
+      },
+      "watchdog": {
+       "spacex-nasa-p1": 0.131896,
+       "spacex-nasa-p2": 0.115593,
+       "spacex-nasa-p3": 0.403209,
+       "spacex-nasa-p4": 0.33057,
+       "spacex-nasa-p5": 0.093696,
+       "spacex-nasa-p6": 0.081117,
+       "spacex-nasa-p7": 0.283375,
+       "spacex-nasa-p8": 0.315296
+      },
+      "contrarian": {
+       "spacex-nasa-p1": 0.083011,
+       "spacex-nasa-p2": 0.069578,
+       "spacex-nasa-p3": 0.299649,
+       "spacex-nasa-p4": 0.249708,
+       "spacex-nasa-p5": 0.085074,
+       "spacex-nasa-p6": 0.056823,
+       "spacex-nasa-p7": 0.188644,
+       "spacex-nasa-p8": 0.21611
+      },
+      "economist": {
+       "spacex-nasa-p1": 0.216272,
+       "spacex-nasa-p2": 0.161365,
+       "spacex-nasa-p3": 0.549192,
+       "spacex-nasa-p4": 0.519582,
+       "spacex-nasa-p5": 0.204532,
+       "spacex-nasa-p6": 0.149214,
+       "spacex-nasa-p7": 0.441164,
+       "spacex-nasa-p8": 0.4797
+      },
+      "auditor": {
+       "spacex-nasa-p1": 0.071043,
+       "spacex-nasa-p2": 0.062838,
+       "spacex-nasa-p3": 0.343325,
+       "spacex-nasa-p4": 0.315904,
+       "spacex-nasa-p5": 0.053707,
+       "spacex-nasa-p6": 0.043997,
+       "spacex-nasa-p7": 0.211861,
+       "spacex-nasa-p8": 0.251798
+      },
+      "ethicist": {
+       "spacex-nasa-p1": 0.142389,
+       "spacex-nasa-p2": 0.14013,
+       "spacex-nasa-p3": 0.217086,
+       "spacex-nasa-p4": 0.216528,
+       "spacex-nasa-p5": 0.135319,
+       "spacex-nasa-p6": 0.117077,
+       "spacex-nasa-p7": 0.163128,
+       "spacex-nasa-p8": 0.172934
+      },
+      "defense": {
+       "spacex-nasa-p1": 0.047069,
+       "spacex-nasa-p2": 0.039946,
+       "spacex-nasa-p3": 0.305628,
+       "spacex-nasa-p4": 0.287366,
+       "spacex-nasa-p5": 0.039855,
+       "spacex-nasa-p6": 0.032644,
+       "spacex-nasa-p7": 0.20147,
+       "spacex-nasa-p8": 0.255109
+      },
+      "journalist": {
+       "spacex-nasa-p1": 0.065678,
+       "spacex-nasa-p2": 0.06804,
+       "spacex-nasa-p3": 0.552441,
+       "spacex-nasa-p4": 0.455325,
+       "spacex-nasa-p5": 0.065817,
+       "spacex-nasa-p6": 0.06082,
+       "spacex-nasa-p7": 0.368253,
+       "spacex-nasa-p8": 0.386362
+      },
+      "engineer": {
+       "spacex-nasa-p1": 0.176934,
+       "spacex-nasa-p2": 0.17169,
+       "spacex-nasa-p3": 0.436449,
+       "spacex-nasa-p4": 0.39348,
+       "spacex-nasa-p5": 0.195322,
+       "spacex-nasa-p6": 0.16828,
+       "spacex-nasa-p7": 0.355014,
+       "spacex-nasa-p8": 0.343822
+      },
+      "regulator": {
+       "spacex-nasa-p1": 0.185499,
+       "spacex-nasa-p2": 0.156257,
+       "spacex-nasa-p3": 0.504283,
+       "spacex-nasa-p4": 0.403261,
+       "spacex-nasa-p5": 0.125071,
+       "spacex-nasa-p6": 0.103668,
+       "spacex-nasa-p7": 0.341077,
+       "spacex-nasa-p8": 0.383084
+      },
+      "skeptic": {
+       "spacex-nasa-p1": 0.176363,
+       "spacex-nasa-p2": 0.179797,
+       "spacex-nasa-p3": 0.312801,
+       "spacex-nasa-p4": 0.289744,
+       "spacex-nasa-p5": 0.180493,
+       "spacex-nasa-p6": 0.164955,
+       "spacex-nasa-p7": 0.247325,
+       "spacex-nasa-p8": 0.259516
+      }
+     },
+     "baseline": {
+      "conflict": 12,
+      "clear": 0,
+      "verdict": "GUILTY",
+      "p": 0.8474,
+      "surviving": 8
+     },
+     "strikes": [
+      {
+       "id": "e-c1-issued",
+       "conflict": 7,
+       "verdict": "HUNG",
+       "surviving": 4,
+       "delta": 5,
+       "dp": 0.2692
+      },
+      {
+       "id": "e-c1-awarded",
+       "conflict": 7,
+       "verdict": "HUNG",
+       "surviving": 4,
+       "delta": 5,
+       "dp": 0.2692
+      },
+      {
+       "id": "e-c2-issued",
+       "conflict": 11,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 1,
+       "dp": 0.1765
+      },
+      {
+       "id": "e-c2-awarded",
+       "conflict": 11,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 1,
+       "dp": 0.1765
+      },
+      {
+       "id": "e-ae1-issued",
+       "conflict": 11,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 1,
+       "dp": 0.1561
+      },
+      {
+       "id": "e-ae1-awarded",
+       "conflict": 11,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 1,
+       "dp": 0.1561
+      },
+      {
+       "id": "e-ae2-issued",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.1463
+      },
+      {
+       "id": "e-ae2-awarded",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.1463
+      },
+      {
+       "id": "e-musk-ceo",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 8,
+       "delta": 0,
+       "dp": 0.0
+      },
+      {
+       "id": "e-alphabet-owns",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 8,
+       "delta": 0,
+       "dp": 0.0
+      },
+      {
+       "id": "e-swarm-sub",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 8,
+       "delta": 0,
+       "dp": 0.0
+      },
+      {
+       "id": "e-shotwell-spx",
+       "conflict": 3,
+       "verdict": "NOT GUILTY",
+       "surviving": 4,
+       "delta": 9,
+       "dp": 0.4909
+      },
+      {
+       "id": "e-shotwell-aero",
+       "conflict": 3,
+       "verdict": "NOT GUILTY",
+       "surviving": 4,
+       "delta": 9,
+       "dp": 0.4909
+      },
+      {
+       "id": "e-isaacman-admin",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.0755
+      },
+      {
+       "id": "e-isaacman-insp4",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0356
+      },
+      {
+       "id": "e-isaacman-polaris",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0304
+      },
+      {
+       "id": "e-insp4-spacex",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0356
+      },
+      {
+       "id": "e-polaris-spacex",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0304
+      }
+     ],
+     "hinge": {
+      "fact_id": "e-shotwell-spx",
+      "delta": 9,
+      "dp": 0.4909,
+      "verdict_after": "NOT GUILTY",
+      "conflict_after": 3
+     }
+    },
+    "qwen": {
+     "model": "qwen3.5:2b",
+     "scores": {
+      "rookie": {
+       "spacex-nasa-p1": 0.3354,
+       "spacex-nasa-p2": 0.3506,
+       "spacex-nasa-p3": 0.452,
+       "spacex-nasa-p4": 0.4191,
+       "spacex-nasa-p5": 0.3514,
+       "spacex-nasa-p6": 0.3471,
+       "spacex-nasa-p7": 0.4178,
+       "spacex-nasa-p8": 0.4396
+      },
+      "judge": {
+       "spacex-nasa-p1": 0.3567,
+       "spacex-nasa-p2": 0.3656,
+       "spacex-nasa-p3": 0.4497,
+       "spacex-nasa-p4": 0.4764,
+       "spacex-nasa-p5": 0.3602,
+       "spacex-nasa-p6": 0.3506,
+       "spacex-nasa-p7": 0.4617,
+       "spacex-nasa-p8": 0.4386
+      },
+      "watchdog": {
+       "spacex-nasa-p1": 0.4037,
+       "spacex-nasa-p2": 0.4084,
+       "spacex-nasa-p3": 0.5874,
+       "spacex-nasa-p4": 0.5687,
+       "spacex-nasa-p5": 0.4161,
+       "spacex-nasa-p6": 0.4559,
+       "spacex-nasa-p7": 0.5652,
+       "spacex-nasa-p8": 0.5824
+      },
+      "contrarian": {
+       "spacex-nasa-p1": 0.2374,
+       "spacex-nasa-p2": 0.2508,
+       "spacex-nasa-p3": 0.2988,
+       "spacex-nasa-p4": 0.2948,
+       "spacex-nasa-p5": 0.2541,
+       "spacex-nasa-p6": 0.2647,
+       "spacex-nasa-p7": 0.3071,
+       "spacex-nasa-p8": 0.3391
+      },
+      "economist": {
+       "spacex-nasa-p1": 0.3308,
+       "spacex-nasa-p2": 0.3365,
+       "spacex-nasa-p3": 0.4623,
+       "spacex-nasa-p4": 0.468,
+       "spacex-nasa-p5": 0.3327,
+       "spacex-nasa-p6": 0.3252,
+       "spacex-nasa-p7": 0.4666,
+       "spacex-nasa-p8": 0.4627
+      },
+      "auditor": {
+       "spacex-nasa-p1": 0.3249,
+       "spacex-nasa-p2": 0.3247,
+       "spacex-nasa-p3": 0.313,
+       "spacex-nasa-p4": 0.3195,
+       "spacex-nasa-p5": 0.3368,
+       "spacex-nasa-p6": 0.3304,
+       "spacex-nasa-p7": 0.3247,
+       "spacex-nasa-p8": 0.3414
+      },
+      "ethicist": {
+       "spacex-nasa-p1": 0.3707,
+       "spacex-nasa-p2": 0.3719,
+       "spacex-nasa-p3": 0.4714,
+       "spacex-nasa-p4": 0.4779,
+       "spacex-nasa-p5": 0.3717,
+       "spacex-nasa-p6": 0.3575,
+       "spacex-nasa-p7": 0.463,
+       "spacex-nasa-p8": 0.491
+      },
+      "defense": {
+       "spacex-nasa-p1": 0.3101,
+       "spacex-nasa-p2": 0.3302,
+       "spacex-nasa-p3": 0.3432,
+       "spacex-nasa-p4": 0.3533,
+       "spacex-nasa-p5": 0.3084,
+       "spacex-nasa-p6": 0.3147,
+       "spacex-nasa-p7": 0.3677,
+       "spacex-nasa-p8": 0.364
+      },
+      "journalist": {
+       "spacex-nasa-p1": 0.3447,
+       "spacex-nasa-p2": 0.3761,
+       "spacex-nasa-p3": 0.4684,
+       "spacex-nasa-p4": 0.4502,
+       "spacex-nasa-p5": 0.378,
+       "spacex-nasa-p6": 0.3617,
+       "spacex-nasa-p7": 0.4724,
+       "spacex-nasa-p8": 0.5103
+      },
+      "engineer": {
+       "spacex-nasa-p1": 0.2814,
+       "spacex-nasa-p2": 0.2706,
+       "spacex-nasa-p3": 0.3421,
+       "spacex-nasa-p4": 0.3016,
+       "spacex-nasa-p5": 0.2962,
+       "spacex-nasa-p6": 0.2761,
+       "spacex-nasa-p7": 0.3465,
+       "spacex-nasa-p8": 0.3627
+      },
+      "regulator": {
+       "spacex-nasa-p1": 0.4192,
+       "spacex-nasa-p2": 0.4498,
+       "spacex-nasa-p3": 0.5515,
+       "spacex-nasa-p4": 0.5607,
+       "spacex-nasa-p5": 0.4574,
+       "spacex-nasa-p6": 0.4212,
+       "spacex-nasa-p7": 0.5371,
+       "spacex-nasa-p8": 0.5383
+      },
+      "skeptic": {
+       "spacex-nasa-p1": 0.3622,
+       "spacex-nasa-p2": 0.375,
+       "spacex-nasa-p3": 0.4501,
+       "spacex-nasa-p4": 0.437,
+       "spacex-nasa-p5": 0.3495,
+       "spacex-nasa-p6": 0.3376,
+       "spacex-nasa-p7": 0.4382,
+       "spacex-nasa-p8": 0.4389
+      }
+     },
+     "baseline": {
+      "conflict": 12,
+      "clear": 0,
+      "verdict": "GUILTY",
+      "p": 0.9749,
+      "surviving": 8
+     },
+     "strikes": [
+      {
+       "id": "e-c1-issued",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.1181
+      },
+      {
+       "id": "e-c1-awarded",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.1181
+      },
+      {
+       "id": "e-c2-issued",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.1243
+      },
+      {
+       "id": "e-c2-awarded",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.1243
+      },
+      {
+       "id": "e-ae1-issued",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.041
+      },
+      {
+       "id": "e-ae1-awarded",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.041
+      },
+      {
+       "id": "e-ae2-issued",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0418
+      },
+      {
+       "id": "e-ae2-awarded",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0418
+      },
+      {
+       "id": "e-musk-ceo",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 8,
+       "delta": 0,
+       "dp": 0.0
+      },
+      {
+       "id": "e-alphabet-owns",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 8,
+       "delta": 0,
+       "dp": 0.0
+      },
+      {
+       "id": "e-swarm-sub",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 8,
+       "delta": 0,
+       "dp": 0.0
+      },
+      {
+       "id": "e-shotwell-spx",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.1633
+      },
+      {
+       "id": "e-shotwell-aero",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.1633
+      },
+      {
+       "id": "e-isaacman-admin",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 4,
+       "delta": 0,
+       "dp": 0.091
+      },
+      {
+       "id": "e-isaacman-insp4",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0282
+      },
+      {
+       "id": "e-isaacman-polaris",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0285
+      },
+      {
+       "id": "e-insp4-spacex",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0282
+      },
+      {
+       "id": "e-polaris-spacex",
+       "conflict": 12,
+       "verdict": "GUILTY",
+       "surviving": 6,
+       "delta": 0,
+       "dp": 0.0285
+      }
+     ],
+     "hinge": {
+      "fact_id": "e-shotwell-spx",
+      "delta": 0,
+      "dp": 0.1633,
+      "verdict_after": "GUILTY",
+      "conflict_after": 12
+     }
+    }
+   },
+   "arms": {
+    "model": "vllm-sr/d3-edge",
+    "graph_alone": {
+     "paths": 8,
+     "weighted": 1.4667,
+     "before_role": 4,
+     "verdict": "GUILTY"
+    },
+    "model_alone": {
+     "conflict": 0,
+     "clear": 12,
+     "p": 0.2406,
+     "verdict": "NOT GUILTY"
+    },
+    "model_graph": {
+     "conflict": 12,
+     "clear": 0,
+     "p": 0.8474,
+     "verdict": "GUILTY"
+    }
+   }
+  }
+ ]
+}

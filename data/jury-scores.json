@@ -1,0 +1,482 @@
+{
+ "qwen3.5:2b|path-v1|auditor|boeing-rtx-dod-p1|85c9a5fd": [
+  0.2635,
+  "47af9fca2e"
+ ],
+ "qwen3.5:2b|path-v1|auditor|boeing-rtx-dod-p2|f24a11f8": [
+  0.2971,
+  "0346d2d6d6"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p1|2dcde7d5": [
+  0.3249,
+  "2be62be2fa"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p2|6ffa1cea": [
+  0.3247,
+  "59390008f0"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p3|55307c22": [
+  0.313,
+  "4cf311d98a"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p4|ed00e6d1": [
+  0.3195,
+  "1b499b34e7"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p5|eaffc40b": [
+  0.3368,
+  "e9870c987b"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p6|ffb4d073": [
+  0.3304,
+  "aea4b74dd6"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p7|0604eb71": [
+  0.3247,
+  "89054b6c80"
+ ],
+ "qwen3.5:2b|path-v1|auditor|spacex-nasa-p8|e1721fb4": [
+  0.3414,
+  "d40949cbf1"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|boeing-rtx-dod-p1|85c9a5fd": [
+  0.2466,
+  "bd47287626"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|boeing-rtx-dod-p2|f24a11f8": [
+  0.2705,
+  "8d3c3bfd8b"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p1|2dcde7d5": [
+  0.2374,
+  "51082fb158"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p2|6ffa1cea": [
+  0.2508,
+  "9454708c60"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p3|55307c22": [
+  0.2988,
+  "18c276f36d"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p4|ed00e6d1": [
+  0.2948,
+  "138c88cfd7"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p5|eaffc40b": [
+  0.2541,
+  "e385cb530c"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p6|ffb4d073": [
+  0.2647,
+  "97848da104"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p7|0604eb71": [
+  0.3071,
+  "2c621c183c"
+ ],
+ "qwen3.5:2b|path-v1|contrarian|spacex-nasa-p8|e1721fb4": [
+  0.3391,
+  "0fd33d5a9d"
+ ],
+ "qwen3.5:2b|path-v1|defense|boeing-rtx-dod-p1|85c9a5fd": [
+  0.3151,
+  "96e5f3e6e0"
+ ],
+ "qwen3.5:2b|path-v1|defense|boeing-rtx-dod-p2|f24a11f8": [
+  0.3945,
+  "33316a2df1"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p1|2dcde7d5": [
+  0.3101,
+  "2e002591ac"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p2|6ffa1cea": [
+  0.3302,
+  "96de4a2a98"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p3|55307c22": [
+  0.3432,
+  "82eb89dd8d"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p4|ed00e6d1": [
+  0.3533,
+  "614198c921"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p5|eaffc40b": [
+  0.3084,
+  "892abdc833"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p6|ffb4d073": [
+  0.3147,
+  "30e50ad6a9"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p7|0604eb71": [
+  0.3677,
+  "a537d68107"
+ ],
+ "qwen3.5:2b|path-v1|defense|spacex-nasa-p8|e1721fb4": [
+  0.364,
+  "dba731e07d"
+ ],
+ "qwen3.5:2b|path-v1|economist|boeing-rtx-dod-p1|85c9a5fd": [
+  0.3848,
+  "56c587bff2"
+ ],
+ "qwen3.5:2b|path-v1|economist|boeing-rtx-dod-p2|f24a11f8": [
+  0.4544,
+  "4e3aea9a4e"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p1|2dcde7d5": [
+  0.3308,
+  "09551ef5cf"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p2|6ffa1cea": [
+  0.3365,
+  "761d5bd824"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p3|55307c22": [
+  0.4623,
+  "ff904d8cb3"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p4|ed00e6d1": [
+  0.468,
+  "f606aab4a5"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p5|eaffc40b": [
+  0.3327,
+  "1ee138aba2"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p6|ffb4d073": [
+  0.3252,
+  "efbfd7d8cd"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p7|0604eb71": [
+  0.4666,
+  "cb63c57250"
+ ],
+ "qwen3.5:2b|path-v1|economist|spacex-nasa-p8|e1721fb4": [
+  0.4627,
+  "f7f637a9f1"
+ ],
+ "qwen3.5:2b|path-v1|engineer|boeing-rtx-dod-p1|85c9a5fd": [
+  0.3405,
+  "9a4b75e0bd"
+ ],
+ "qwen3.5:2b|path-v1|engineer|boeing-rtx-dod-p2|f24a11f8": [
+  0.4147,
+  "47c09dcb23"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p1|2dcde7d5": [
+  0.2814,
+  "7de1c44da1"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p2|6ffa1cea": [
+  0.2706,
+  "f70829dadd"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p3|55307c22": [
+  0.3421,
+  "bc268bb814"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p4|ed00e6d1": [
+  0.3016,
+  "2d35a9cf60"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p5|eaffc40b": [
+  0.2962,
+  "28e5e84a71"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p6|ffb4d073": [
+  0.2761,
+  "53a4fabd4a"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p7|0604eb71": [
+  0.3465,
+  "c8c753de02"
+ ],
+ "qwen3.5:2b|path-v1|engineer|spacex-nasa-p8|e1721fb4": [
+  0.3627,
+  "062d95de91"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|boeing-rtx-dod-p1|85c9a5fd": [
+  0.4,
+  "4ad9e78e20"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|boeing-rtx-dod-p2|f24a11f8": [
+  0.4597,
+  "a54ceb6d3b"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p1|2dcde7d5": [
+  0.3707,
+  "a1cc3e6e11"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p2|6ffa1cea": [
+  0.3719,
+  "9eafcf5479"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p3|55307c22": [
+  0.4714,
+  "a703a5b0d0"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p4|ed00e6d1": [
+  0.4779,
+  "956533ff5d"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p5|eaffc40b": [
+  0.3717,
+  "20a6119312"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p6|ffb4d073": [
+  0.3575,
+  "ac082760d6"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p7|0604eb71": [
+  0.463,
+  "972a7cdb70"
+ ],
+ "qwen3.5:2b|path-v1|ethicist|spacex-nasa-p8|e1721fb4": [
+  0.491,
+  "7f9b03beee"
+ ],
+ "qwen3.5:2b|path-v1|journalist|boeing-rtx-dod-p1|85c9a5fd": [
+  0.4305,
+  "ba34e7e135"
+ ],
+ "qwen3.5:2b|path-v1|journalist|boeing-rtx-dod-p2|f24a11f8": [
+  0.478,
+  "c1eb265d2d"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p1|2dcde7d5": [
+  0.3447,
+  "6929fc7b54"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p2|6ffa1cea": [
+  0.3761,
+  "bfb511aa09"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p3|55307c22": [
+  0.4684,
+  "2cabdfe336"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p4|ed00e6d1": [
+  0.4502,
+  "6ac0fb90ba"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p5|eaffc40b": [
+  0.378,
+  "f61d1c0f6d"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p6|ffb4d073": [
+  0.3617,
+  "e7c549d044"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p7|0604eb71": [
+  0.4724,
+  "b4ee4acad1"
+ ],
+ "qwen3.5:2b|path-v1|journalist|spacex-nasa-p8|e1721fb4": [
+  0.5103,
+  "3707a6ccf9"
+ ],
+ "qwen3.5:2b|path-v1|judge|boeing-rtx-dod-p1|85c9a5fd": [
+  0.3656,
+  "fc997efe70"
+ ],
+ "qwen3.5:2b|path-v1|judge|boeing-rtx-dod-p2|f24a11f8": [
+  0.4137,
+  "4661179a83"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p1|2dcde7d5": [
+  0.3567,
+  "b17c580f3f"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p2|6ffa1cea": [
+  0.3656,
+  "e3a5b5dfaa"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p3|55307c22": [
+  0.4497,
+  "7c877a18f7"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p4|ed00e6d1": [
+  0.4764,
+  "07c7aa5667"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p5|eaffc40b": [
+  0.3602,
+  "a94159e81f"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p6|ffb4d073": [
+  0.3506,
+  "f4b51ac278"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p7|0604eb71": [
+  0.4617,
+  "b251edeab1"
+ ],
+ "qwen3.5:2b|path-v1|judge|spacex-nasa-p8|e1721fb4": [
+  0.4386,
+  "bd6baf7819"
+ ],
+ "qwen3.5:2b|path-v1|regulator|boeing-rtx-dod-p1|85c9a5fd": [
+  0.5055,
+  "ed4f35a02f"
+ ],
+ "qwen3.5:2b|path-v1|regulator|boeing-rtx-dod-p2|f24a11f8": [
+  0.4938,
+  "9f406076fd"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p1|2dcde7d5": [
+  0.4192,
+  "caba799df0"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p2|6ffa1cea": [
+  0.4498,
+  "6081c904f4"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p3|55307c22": [
+  0.5515,
+  "88e38a42e2"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p4|ed00e6d1": [
+  0.5607,
+  "3a284094e2"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p5|eaffc40b": [
+  0.4574,
+  "94a274abe6"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p6|ffb4d073": [
+  0.4212,
+  "c86104c514"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p7|0604eb71": [
+  0.5371,
+  "bc4783fdc5"
+ ],
+ "qwen3.5:2b|path-v1|regulator|spacex-nasa-p8|e1721fb4": [
+  0.5383,
+  "31125baaa1"
+ ],
+ "qwen3.5:2b|path-v1|rookie|boeing-rtx-dod-p1|85c9a5fd": [
+  0.3659,
+  "8ad1ed7196"
+ ],
+ "qwen3.5:2b|path-v1|rookie|boeing-rtx-dod-p2|f24a11f8": [
+  0.4685,
+  "8e1d78b733"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p1|2dcde7d5": [
+  0.3354,
+  "5724f06d6b"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p2|6ffa1cea": [
+  0.3506,
+  "4878a8f7f2"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p3|55307c22": [
+  0.452,
+  "c8efa683f5"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p4|ed00e6d1": [
+  0.4191,
+  "a2097c725c"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p5|eaffc40b": [
+  0.3514,
+  "af83292fa0"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p6|ffb4d073": [
+  0.3471,
+  "cc6f620a0e"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p7|0604eb71": [
+  0.4178,
+  "9cd4f248f9"
+ ],
+ "qwen3.5:2b|path-v1|rookie|spacex-nasa-p8|e1721fb4": [
+  0.4396,
+  "ffdaf5587d"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|boeing-rtx-dod-p1|85c9a5fd": [
+  0.397,
+  "19232ff6ce"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|boeing-rtx-dod-p2|f24a11f8": [
+  0.4533,
+  "c8fa4b1861"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p1|2dcde7d5": [
+  0.3622,
+  "b7450f69a2"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p2|6ffa1cea": [
+  0.375,
+  "e043ea6501"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p3|55307c22": [
+  0.4501,
+  "2e180aeffe"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p4|ed00e6d1": [
+  0.437,
+  "15cdeb0201"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p5|eaffc40b": [
+  0.3495,
+  "edbfd2dbbb"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p6|ffb4d073": [
+  0.3376,
+  "0ac3b130bf"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p7|0604eb71": [
+  0.4382,
+  "83811f7ec5"
+ ],
+ "qwen3.5:2b|path-v1|skeptic|spacex-nasa-p8|e1721fb4": [
+  0.4389,
+  "b595bf2b09"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|boeing-rtx-dod-p1|85c9a5fd": [
+  0.5319,
+  "6d54f2d180"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|boeing-rtx-dod-p2|f24a11f8": [
+  0.543,
+  "f2f6ba5730"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p1|2dcde7d5": [
+  0.4037,
+  "01becc7fe2"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p2|6ffa1cea": [
+  0.4084,
+  "6efb210284"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p3|55307c22": [
+  0.5874,
+  "3b2ea676fe"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p4|ed00e6d1": [
+  0.5687,
+  "bc08041223"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p5|eaffc40b": [
+  0.4161,
+  "6f596f2391"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p6|ffb4d073": [
+  0.4559,
+  "5c2326f891"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p7|0604eb71": [
+  0.5652,
+  "73b7bb4dc7"
+ ],
+ "qwen3.5:2b|path-v1|watchdog|spacex-nasa-p8|e1721fb4": [
+  0.5824,
+  "4faf1ece13"
+ ]
+}

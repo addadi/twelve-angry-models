@@ -1,0 +1,152 @@
+{
+ "model": "vllm-sr/d3-edge",
+ "prompt_id": "d3-v2",
+ "jurors": [
+  {
+   "id": "skeptic",
+   "persona": "You demand proof of influence; proximity and money alone are not a conflict."
+  },
+  {
+   "id": "regulator",
+   "persona": "You spent 20 years enforcing federal ethics rules; structural ties worry you."
+  },
+  {
+   "id": "engineer",
+   "persona": "You judge only verifiable mechanisms: who controls whom, who pays whom."
+  },
+  {
+   "id": "journalist",
+   "persona": "You follow the money; overlapping roles between payer and payee are a story."
+  },
+  {
+   "id": "defense",
+   "persona": "You presume innocence; every inference must be airtight."
+  },
+  {
+   "id": "ethicist",
+   "persona": "You care about appearance of conflict as much as actual conflict."
+  },
+  {
+   "id": "auditor",
+   "persona": "You walk the money path edge by edge and weigh documented links only."
+  },
+  {
+   "id": "economist",
+   "persona": "Large vendors win large contracts; you discount size as evidence."
+  },
+  {
+   "id": "contrarian",
+   "persona": "You assume markets, not malice, unless the link is direct."
+  },
+  {
+   "id": "watchdog",
+   "persona": "You work for a government-integrity NGO; revolving doors are your beat."
+  },
+  {
+   "id": "judge",
+   "persona": "You weigh whether a reasonable person would see divided loyalty."
+  },
+  {
+   "id": "rookie",
+   "persona": "First time on a jury; you read each exhibit at face value."
+  }
+ ],
+ "items": [
+  {
+   "kind": "path",
+   "id": "boeing-rtx-dod-p1",
+   "case": "boeing-rtx-dod",
+   "item": "e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|",
+   "state": "Award FA812426FB003 ($494,190,439) was issued by Department of Defense. Award FA812426FB003 ($494,190,439) pays RTX. Collins Aerospace is a subsidiary of RTX. Rockwell Collins is a subsidiary of Collins Aerospace. Kelly Ortberg is an employee of Rockwell Collins. Kelly Ortberg is the CEO of Boeing. Award W58RGZ23F0347 ($62,080,616) pays Boeing. Award W58RGZ23F0347 ($62,080,616) was issued by Department of Defense.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "boeing-rtx-dod-p2",
+   "case": "boeing-rtx-dod",
+   "item": "e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|",
+   "state": "Award FA812426FB003 ($494,190,439) was issued by Department of Defense. Award FA812426FB003 ($494,190,439) pays RTX. Kelly Ortberg sits on the board of RTX. Kelly Ortberg is the CEO of Boeing. Award W58RGZ23F0347 ($62,080,616) pays Boeing. Award W58RGZ23F0347 ($62,080,616) was issued by Department of Defense.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p1",
+   "case": "spacex-nasa",
+   "item": "e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|",
+   "state": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Inspiration4 (2021) was operated by SpaceX. Jared Isaacman commanded Inspiration4 (2021). Jared Isaacman is the administrator of National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p2",
+   "case": "spacex-nasa",
+   "item": "e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|",
+   "state": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Polaris Dawn (2024) was operated by SpaceX. Jared Isaacman commanded Polaris Dawn (2024). Jared Isaacman is the administrator of National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p3",
+   "case": "spacex-nasa",
+   "item": "e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|",
+   "state": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC23F0058 ($313,392) pays The Aerospace Corporation. Award 80LARC23F0058 ($313,392) was issued by National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p4",
+   "case": "spacex-nasa",
+   "item": "e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|",
+   "state": "Award NNK17MA01T ($3,549,243,793) was issued by National Aeronautics and Space Administration. Award NNK17MA01T ($3,549,243,793) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC26F7002 ($83,366) pays The Aerospace Corporation. Award 80LARC26F7002 ($83,366) was issued by National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p5",
+   "case": "spacex-nasa",
+   "item": "e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|",
+   "state": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Inspiration4 (2021) was operated by SpaceX. Jared Isaacman commanded Inspiration4 (2021). Jared Isaacman is the administrator of National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p6",
+   "case": "spacex-nasa",
+   "item": "e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|",
+   "state": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Polaris Dawn (2024) was operated by SpaceX. Jared Isaacman commanded Polaris Dawn (2024). Jared Isaacman is the administrator of National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p7",
+   "case": "spacex-nasa",
+   "item": "e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|",
+   "state": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC23F0058 ($313,392) pays The Aerospace Corporation. Award 80LARC23F0058 ($313,392) was issued by National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "path",
+   "id": "spacex-nasa-p8",
+   "case": "spacex-nasa",
+   "item": "e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|",
+   "state": "Award 80KSC020C0012 ($139,924,073) was issued by National Aeronautics and Space Administration. Award 80KSC020C0012 ($139,924,073) pays SpaceX. Gwynne Shotwell is an employee of SpaceX. Gwynne Shotwell is an employee of The Aerospace Corporation. Award 80LARC26F7002 ($83,366) pays The Aerospace Corporation. Award 80LARC26F7002 ($83,366) was issued by National Aeronautics and Space Administration.",
+   "question": "Does this chain of documented relationships create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "alone",
+   "id": "boeing-rtx-dod",
+   "case": "boeing-rtx-dod",
+   "item": "alone:boeing-rtx-dod",
+   "state": "Department of Defense paid Boeing and RTX. People connected to the case: Kelly Ortberg.",
+   "question": "Does this create a conflict of interest for the paying agency?"
+  },
+  {
+   "kind": "alone",
+   "id": "spacex-nasa",
+   "case": "spacex-nasa",
+   "item": "alone:spacex-nasa",
+   "state": "National Aeronautics and Space Administration paid SpaceX and The Aerospace Corporation. People connected to the case: Gwynne Shotwell, Jared Isaacman.",
+   "question": "Does this create a conflict of interest for the paying agency?"
+  }
+ ]
+}

@@ -1,0 +1,5866 @@
+[
+ {
+  "person": "Q66438345",
+  "org": "Q81230",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2021-02-03",
+  "end": null
+ },
+ {
+  "person": "Q113969",
+  "org": "Q81230",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2007-07-01",
+  "end": "2013-07-31"
+ },
+ {
+  "person": "Q96770",
+  "org": "Q81230",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2005-01-01",
+  "end": "2007-04-25"
+ },
+ {
+  "person": "Q96770",
+  "org": "Q81230",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1992-01-01",
+  "end": "2005-01-01"
+ },
+ {
+  "person": "Q65464",
+  "org": "Q81230",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2005-01-01",
+  "end": "2007-06-01"
+ },
+ {
+  "person": "Q110406",
+  "org": "Q81230",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1981-01-28",
+  "end": "1992-09-30"
+ },
+ {
+  "person": "Q77274",
+  "org": "Q81230",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1890-01-01",
+  "end": "1919-01-01"
+ },
+ {
+  "person": "Q69181",
+  "org": "Q81230",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1919-01-01",
+  "end": "1941-01-01"
+ },
+ {
+  "person": "Q58577",
+  "org": "Q81230",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q110022094",
+  "org": "Q3896512",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q922169",
+  "org": "Q192314",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109596276",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3498872",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7812320",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16185302",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2004-01-01",
+  "end": "2023-06-25"
+ },
+ {
+  "person": "Q922169",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q93592590",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-05-15",
+  "end": null
+ },
+ {
+  "person": "Q6813152",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-03-21",
+  "end": null
+ },
+ {
+  "person": "Q109596529",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-03",
+  "end": null
+ },
+ {
+  "person": "Q4970379",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-12-01",
+  "end": null
+ },
+ {
+  "person": "Q49971",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-05-19",
+  "end": null
+ },
+ {
+  "person": "Q16193601",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-07-19",
+  "end": null
+ },
+ {
+  "person": "Q56528601",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2023-03-20",
+  "end": null
+ },
+ {
+  "person": "Q14538344",
+  "org": "Q192314",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2024-01-16",
+  "end": null
+ },
+ {
+  "person": "Q6251718",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109626378",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q344930",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5075882",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109631714",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q18631669",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": "2022-07-10"
+ },
+ {
+  "person": "Q109633478",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109633793",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109633973",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109634091",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109634287",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-02-01",
+  "end": null
+ },
+ {
+  "person": "Q109634594",
+  "org": "Q458363",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-10-01",
+  "end": null
+ },
+ {
+  "person": "Q32159211",
+  "org": "Q739416",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2017-07-01",
+  "end": null
+ },
+ {
+  "person": "Q7357956",
+  "org": "Q739416",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2013-10-01",
+  "end": null
+ },
+ {
+  "person": "Q170467",
+  "org": "Q54846440",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q28925188",
+  "org": "Q813639",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q28925188",
+  "org": "Q813639",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7970006",
+  "org": "Q813639",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q473770",
+  "org": "Q1325893",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7177204",
+  "org": "Q18393282",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5569148",
+  "org": "Q7863740",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q125491129",
+  "org": "Q407744",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2014-07-01",
+  "end": null
+ },
+ {
+  "person": "Q125501541",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-03-01",
+  "end": null
+ },
+ {
+  "person": "Q125501563",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-07-26",
+  "end": null
+ },
+ {
+  "person": "Q19289251",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-03-04",
+  "end": null
+ },
+ {
+  "person": "Q125491129",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-07-01",
+  "end": null
+ },
+ {
+  "person": "Q125501609",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2023-12-01",
+  "end": null
+ },
+ {
+  "person": "Q125501684",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-24",
+  "end": null
+ },
+ {
+  "person": "Q125501753",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-09-01",
+  "end": null
+ },
+ {
+  "person": "Q125501805",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-09-01",
+  "end": null
+ },
+ {
+  "person": "Q125501853",
+  "org": "Q407744",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-08-01",
+  "end": null
+ },
+ {
+  "person": "Q5240082",
+  "org": "Q8036496",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7285954",
+  "org": "Q827927",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2021-03-01",
+  "end": "2023-05-01"
+ },
+ {
+  "person": "Q90321157",
+  "org": "Q827927",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2003-12-01",
+  "end": "2023-05-01"
+ },
+ {
+  "person": "Q142288928",
+  "org": "Q1571175",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2023-03-07",
+  "end": null
+ },
+ {
+  "person": "Q6255081",
+  "org": "Q502132",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3183318",
+  "org": "Q505275",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q108199033",
+  "org": "Q48731200",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1445487",
+  "org": "Q170416",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2011-04-01",
+  "end": "2022-10-15"
+ },
+ {
+  "person": "Q113636437",
+  "org": "Q170416",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2022-10-15",
+  "end": null
+ },
+ {
+  "person": "Q592767",
+  "org": "Q170416",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1895-01-01",
+  "end": "1939-01-01"
+ },
+ {
+  "person": "Q1453131",
+  "org": "Q170416",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1351930",
+  "org": "Q170416",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q22945057",
+  "org": "Q30281397",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6832190",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-10-15",
+  "end": null
+ },
+ {
+  "person": "Q7702240",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q52922",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2002-01-01",
+  "end": null
+ },
+ {
+  "person": "Q381610",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6390095",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q186123",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q318429",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6830706",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7159672",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1997-01-01",
+  "end": "2007-01-01"
+ },
+ {
+  "person": "Q7159672",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-11-11",
+  "end": "2021-01-01"
+ },
+ {
+  "person": "Q7159672",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-01-01",
+  "end": null
+ },
+ {
+  "person": "Q381670",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1407715",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2000-01-01",
+  "end": "2010-01-01"
+ },
+ {
+  "person": "Q1407715",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q1407715",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6213604",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q111906621",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-05-01",
+  "end": null
+ },
+ {
+  "person": "Q7299308",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7183940",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2001-01-01",
+  "end": null
+ },
+ {
+  "person": "Q53563551",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-01-01",
+  "end": null
+ },
+ {
+  "person": "Q14927550",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q229032",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-06-14",
+  "end": null
+ },
+ {
+  "person": "Q2349845",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5552967",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q111907733",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5295059",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1972-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16735177",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1976-01-01",
+  "end": null
+ },
+ {
+  "person": "Q469483",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q16499743",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q21552196",
+  "org": "Q861141",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q436102",
+  "org": "Q861141",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1240497",
+  "org": "Q861141",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q15866",
+  "org": "Q861141",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7374403",
+  "org": "Q2140315",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q211869",
+  "org": "Q461210",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q18379146",
+  "org": "Q910866",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113509474",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7294428",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-09-01",
+  "end": null
+ },
+ {
+  "person": "Q18379146",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q113509485",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-09-01",
+  "end": null
+ },
+ {
+  "person": "Q113509496",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-03-01",
+  "end": null
+ },
+ {
+  "person": "Q16213515",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-02-01",
+  "end": null
+ },
+ {
+  "person": "Q113509539",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-02-01",
+  "end": null
+ },
+ {
+  "person": "Q113509506",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1993-05-01",
+  "end": null
+ },
+ {
+  "person": "Q113509543",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-09-01",
+  "end": null
+ },
+ {
+  "person": "Q113509545",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-02-01",
+  "end": null
+ },
+ {
+  "person": "Q113509554",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2007-10-01",
+  "end": null
+ },
+ {
+  "person": "Q113509557",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-02-01",
+  "end": null
+ },
+ {
+  "person": "Q4953873",
+  "org": "Q910866",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-15",
+  "end": null
+ },
+ {
+  "person": "Q2559017",
+  "org": "Q910866",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q8011882",
+  "org": "Q466438",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q114395111",
+  "org": "Q902397",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2022-09-01",
+  "end": null
+ },
+ {
+  "person": "Q109578893",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-12-02",
+  "end": null
+ },
+ {
+  "person": "Q4977402",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109579123",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-09-01",
+  "end": null
+ },
+ {
+  "person": "Q109579212",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-07-01",
+  "end": null
+ },
+ {
+  "person": "Q109579255",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109579686",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-02-07",
+  "end": null
+ },
+ {
+  "person": "Q109579966",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": "2022-08-01"
+ },
+ {
+  "person": "Q109580335",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2007-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6962779",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-09-14",
+  "end": null
+ },
+ {
+  "person": "Q18749182",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-09-01",
+  "end": null
+ },
+ {
+  "person": "Q109586015",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-09-01",
+  "end": null
+ },
+ {
+  "person": "Q114394911",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-01",
+  "end": null
+ },
+ {
+  "person": "Q114394968",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-01",
+  "end": null
+ },
+ {
+  "person": "Q114395024",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-01",
+  "end": null
+ },
+ {
+  "person": "Q114395111",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-01",
+  "end": null
+ },
+ {
+  "person": "Q114395172",
+  "org": "Q902397",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-01",
+  "end": null
+ },
+ {
+  "person": "Q18091290",
+  "org": "Q902397",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16885627",
+  "org": "Q108443888",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": "2024-09-09"
+ },
+ {
+  "person": "Q20151",
+  "org": "Q19548352",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "org": "Q26702890",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1842293",
+  "org": "Q26702890",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11995476",
+  "org": "Q26702890",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q114819227",
+  "org": "Q1325987",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2026-10-04",
+  "end": null
+ },
+ {
+  "person": "Q6237128",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1984-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114818550",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114818700",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q361460",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114818834",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16106192",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114818980",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-01-01",
+  "end": null
+ },
+ {
+  "person": "Q107616121",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114819227",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114819469",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1988-01-01",
+  "end": null
+ },
+ {
+  "person": "Q107765444",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2024-01-01",
+  "end": null
+ },
+ {
+  "person": "Q115129580",
+  "org": "Q1325987",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2025-01-01",
+  "end": null
+ },
+ {
+  "person": "Q18117822",
+  "org": "Q1325987",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q206393",
+  "org": "Q2036530",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q321125",
+  "org": "Q1411292",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2014-10-01",
+  "end": null
+ },
+ {
+  "person": "Q28870565",
+  "org": "Q1411292",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113480218",
+  "org": "Q173476",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2022-08-01",
+  "end": null
+ },
+ {
+  "person": "Q5131954",
+  "org": "Q173476",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q95307",
+  "org": "Q2311",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2012-06-01",
+  "end": "2019-04-01"
+ },
+ {
+  "person": "Q1556700",
+  "org": "Q2311",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2006-07-01",
+  "end": "2012-05-01"
+ },
+ {
+  "person": "Q33158035",
+  "org": "Q2311",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2019-04-01",
+  "end": null
+ },
+ {
+  "person": "Q3022894",
+  "org": "Q2311",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2013-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q1572591",
+  "org": "Q2311",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2020-01-01",
+  "end": "2026-10-01"
+ },
+ {
+  "person": "Q5673253",
+  "org": "Q2311",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2026-10-01",
+  "end": null
+ },
+ {
+  "person": "Q65515703",
+  "org": "Q338825",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q65515703",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-09-01",
+  "end": null
+ },
+ {
+  "person": "Q125323210",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-08-20",
+  "end": null
+ },
+ {
+  "person": "Q15834173",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2024-01-31",
+  "end": null
+ },
+ {
+  "person": "Q59306324",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2023-04-14",
+  "end": null
+ },
+ {
+  "person": "Q520123",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-07-13",
+  "end": null
+ },
+ {
+  "person": "Q18630871",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-02-02",
+  "end": null
+ },
+ {
+  "person": "Q3106470",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-04-27",
+  "end": null
+ },
+ {
+  "person": "Q114819850",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-05-09",
+  "end": null
+ },
+ {
+  "person": "Q125334626",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-04-12",
+  "end": null
+ },
+ {
+  "person": "Q716505",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-10-30",
+  "end": null
+ },
+ {
+  "person": "Q109727298",
+  "org": "Q338825",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-07-20",
+  "end": null
+ },
+ {
+  "person": "Q41806000",
+  "org": "Q190080",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q484265",
+  "org": "Q190080",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1347130",
+  "org": "Q1537378",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1987-01-01",
+  "end": "2017-01-01"
+ },
+ {
+  "person": "Q2865328",
+  "org": "Q1537378",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3292000",
+  "org": "Q1537378",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3309275",
+  "org": "Q1537378",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q27075223",
+  "org": "Q1537378",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3068171",
+  "org": "Q1537378",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3564338",
+  "org": "Q1537378",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16104584",
+  "org": "Q1537378",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3288697",
+  "org": "Q1537378",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5605358",
+  "org": "Q634815",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2008-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16971682",
+  "org": "Q4939795",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q15544602",
+  "org": "Q163810",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-10-01",
+  "end": null
+ },
+ {
+  "person": "Q963421",
+  "org": "Q163810",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2012-04-04",
+  "end": "2024-03-27"
+ },
+ {
+  "person": "Q5581403",
+  "org": "Q163810",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2024-03-27",
+  "end": null
+ },
+ {
+  "person": "Q5921230",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1966-07-01",
+  "end": "1971-06-30"
+ },
+ {
+  "person": "Q729661",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1971-07-01",
+  "end": "1980-06-30"
+ },
+ {
+  "person": "Q7150455",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1980-07-01",
+  "end": "1990-10-15"
+ },
+ {
+  "person": "Q5080690",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1990-10-15",
+  "end": "2004-12-06"
+ },
+ {
+  "person": "Q985719",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2004-12-06",
+  "end": "2012-07-02"
+ },
+ {
+  "person": "Q5961301",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2012-01-01",
+  "end": "2023-01-01"
+ },
+ {
+  "person": "Q19757636",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2023-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2341286",
+  "org": "Q49108",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1862-01-01",
+  "end": "1870-01-01"
+ },
+ {
+  "person": "Q2341286",
+  "org": "Q49108",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q41812531",
+  "org": "Q456157",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2019-01-01",
+  "end": "2021-01-01"
+ },
+ {
+  "person": "Q47168572",
+  "org": "Q217583",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2026-01-01",
+  "end": null
+ },
+ {
+  "person": "Q47213",
+  "org": "Q217583",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q47213",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1965-05-10",
+  "end": null
+ },
+ {
+  "person": "Q47168572",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-09",
+  "end": null
+ },
+ {
+  "person": "Q4079744",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1993-06-11",
+  "end": null
+ },
+ {
+  "person": "Q3498872",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-12-22",
+  "end": null
+ },
+ {
+  "person": "Q516550",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-05-02",
+  "end": null
+ },
+ {
+  "person": "Q7647752",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2007-05-05",
+  "end": null
+ },
+ {
+  "person": "Q5234268",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-11-01",
+  "end": "2022-09-28"
+ },
+ {
+  "person": "Q107916597",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3532722",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-09",
+  "end": null
+ },
+ {
+  "person": "Q918630",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1978-01-01",
+  "end": "2023-11-28"
+ },
+ {
+  "person": "Q3525537",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-05-08",
+  "end": "2022-02-14"
+ },
+ {
+  "person": "Q7365155",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1997-08-05",
+  "end": null
+ },
+ {
+  "person": "Q7966092",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1988-01-01",
+  "end": "2021-09-25"
+ },
+ {
+  "person": "Q107933095",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-05-04",
+  "end": null
+ },
+ {
+  "person": "Q7647504",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-10-20",
+  "end": null
+ },
+ {
+  "person": "Q114351258",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-10-20",
+  "end": null
+ },
+ {
+  "person": "Q124988340",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-12-19",
+  "end": null
+ },
+ {
+  "person": "Q124988745",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-04-30",
+  "end": null
+ },
+ {
+  "person": "Q4079744",
+  "org": "Q217583",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2026-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3350645",
+  "org": "Q217583",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12316475",
+  "org": "Q861295",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "org": "Q861295",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11995476",
+  "org": "Q861295",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q48609449",
+  "org": "Q18205509",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7456478",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q48609449",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1239543",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q98119240",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q98201899",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7298890",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q98202187",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q879247",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q98202368",
+  "org": "Q18205509",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q48609449",
+  "org": "Q18205509",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q54168",
+  "org": "Q2633403",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6399442",
+  "org": "Q679322",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2009-01-01",
+  "end": "2015-01-01"
+ },
+ {
+  "person": "Q19938961",
+  "org": "Q679322",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q19938961",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q514865",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q2846612",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q83636",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6768923",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q43060576",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q28715686",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q64853380",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q64853380",
+  "org": "Q679322",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5553024",
+  "org": "Q907435",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1872576",
+  "org": "Q467752",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2011-08-01",
+  "end": "2018-08-01"
+ },
+ {
+  "person": "Q1582880",
+  "org": "Q467752",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2018-08-01",
+  "end": "2025-10-01"
+ },
+ {
+  "person": "Q5214356",
+  "org": "Q467752",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2025-10-01",
+  "end": null
+ },
+ {
+  "person": "Q1582880",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-06-01",
+  "end": null
+ },
+ {
+  "person": "Q5126682",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2006-01-01",
+  "end": null
+ },
+ {
+  "person": "Q17198710",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109620300",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-02-10",
+  "end": null
+ },
+ {
+  "person": "Q6766732",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109625577",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q64745663",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-07-01",
+  "end": null
+ },
+ {
+  "person": "Q5214356",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2161181",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21551443",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-09-01",
+  "end": null
+ },
+ {
+  "person": "Q109626132",
+  "org": "Q467752",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6440154",
+  "org": "Q11766140",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q108446108",
+  "org": "Q106239594",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2023-01-05",
+  "end": null
+ },
+ {
+  "person": "Q100309485",
+  "org": "Q1519267",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1997-01-01",
+  "end": null
+ },
+ {
+  "person": "Q12331528",
+  "org": "Q27920050",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11995476",
+  "org": "Q27920050",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12340172",
+  "org": "Q27920050",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12328723",
+  "org": "Q27920050",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "org": "Q27920050",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-04-25",
+  "end": null
+ },
+ {
+  "person": "Q4970379",
+  "org": "Q502940",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4970379",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16185302",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1987-01-01",
+  "end": "2023-01-01"
+ },
+ {
+  "person": "Q7377714",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5056036",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114899342",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q267902",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": "2017-01-01"
+ },
+ {
+  "person": "Q114899377",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114899444",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114899492",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7346235",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114840869",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7177564",
+  "org": "Q502940",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q960949",
+  "org": "Q502940",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q49006056",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2016-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q112942",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2008-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q98977",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2001-01-01",
+  "end": "2008-01-01"
+ },
+ {
+  "person": "Q1904283",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1991-01-01",
+  "end": "2001-01-01"
+ },
+ {
+  "person": "Q22915342",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1981-01-01",
+  "end": "1991-01-01"
+ },
+ {
+  "person": "Q105295968",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2021-01-01",
+  "end": "2024-09-30"
+ },
+ {
+  "person": "Q56035140",
+  "org": "Q157617",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2024-10-01",
+  "end": null
+ },
+ {
+  "person": "Q1399113",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1939-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1461682",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1929-01-01",
+  "end": "1934-01-01"
+ },
+ {
+  "person": "Q107640950",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": "2023-12-31"
+ },
+ {
+  "person": "Q107640975",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-01-15",
+  "end": "2021-01-01"
+ },
+ {
+  "person": "Q107640988",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q107641005",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": "2022-12-31"
+ },
+ {
+  "person": "Q56035140",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-11-01",
+  "end": null
+ },
+ {
+  "person": "Q49006056",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q112942",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q98977",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2001-01-01",
+  "end": "2008-01-01"
+ },
+ {
+  "person": "Q107641347",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1991-01-01",
+  "end": "2001-01-01"
+ },
+ {
+  "person": "Q107641359",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1981-01-01",
+  "end": "1991-01-01"
+ },
+ {
+  "person": "Q107641380",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1981-01-01",
+  "end": "1981-05-01"
+ },
+ {
+  "person": "Q107641410",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1976-01-01",
+  "end": "1980-01-01"
+ },
+ {
+  "person": "Q107641380",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1961-01-01",
+  "end": "1976-01-01"
+ },
+ {
+  "person": "Q107641452",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1961-01-01",
+  "end": "1973-01-01"
+ },
+ {
+  "person": "Q107641544",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1961-01-01",
+  "end": "1969-01-01"
+ },
+ {
+  "person": "Q107641561",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1958-01-01",
+  "end": "1961-01-01"
+ },
+ {
+  "person": "Q107641582",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1952-01-01",
+  "end": "1958-01-01"
+ },
+ {
+  "person": "Q107641604",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1952-01-01",
+  "end": "1958-01-01"
+ },
+ {
+  "person": "Q64589731",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1952-01-01",
+  "end": "1958-01-01"
+ },
+ {
+  "person": "Q107641697",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1934-01-01",
+  "end": "1945-01-01"
+ },
+ {
+  "person": "Q1372380",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1934-01-01",
+  "end": "1945-01-01"
+ },
+ {
+  "person": "Q107641898",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1934-01-01",
+  "end": "1945-01-01"
+ },
+ {
+  "person": "Q1461682",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1931-01-01",
+  "end": "1934-01-01"
+ },
+ {
+  "person": "Q107641918",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1926-01-01",
+  "end": "1936-01-01"
+ },
+ {
+  "person": "Q107641925",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1908-01-01",
+  "end": "1931-01-01"
+ },
+ {
+  "person": "Q107641946",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1902-01-01",
+  "end": "1926-01-01"
+ },
+ {
+  "person": "Q107641959",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1902-01-01",
+  "end": "1908-01-01"
+ },
+ {
+  "person": "Q107641969",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1891-01-01",
+  "end": "1901-01-01"
+ },
+ {
+  "person": "Q107641983",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1874-01-01",
+  "end": "1891-01-01"
+ },
+ {
+  "person": "Q107641995",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1872-01-01",
+  "end": "1874-01-01"
+ },
+ {
+  "person": "Q107642010",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1870-01-01",
+  "end": "1871-01-01"
+ },
+ {
+  "person": "Q107642027",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1870-01-01",
+  "end": "1871-01-01"
+ },
+ {
+  "person": "Q79051777",
+  "org": "Q157617",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2024-01-01",
+  "end": null
+ },
+ {
+  "person": "Q312556",
+  "org": "Q3884",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1996-05-01",
+  "end": "2021-07-05"
+ },
+ {
+  "person": "Q41812531",
+  "org": "Q3884",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2021-07-06",
+  "end": null
+ },
+ {
+  "person": "Q312556",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1994-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7148734",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1997-02-01",
+  "end": null
+ },
+ {
+  "person": "Q20685374",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2002-11-01",
+  "end": "2021-12-31"
+ },
+ {
+  "person": "Q869322",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-12-01",
+  "end": null
+ },
+ {
+  "person": "Q376800",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-02-01",
+  "end": null
+ },
+ {
+  "person": "Q1571715",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-07-01",
+  "end": null
+ },
+ {
+  "person": "Q36697638",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-02-01",
+  "end": null
+ },
+ {
+  "person": "Q1162007",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-09-01",
+  "end": null
+ },
+ {
+  "person": "Q264913",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-02-01",
+  "end": null
+ },
+ {
+  "person": "Q1360488",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-09-01",
+  "end": null
+ },
+ {
+  "person": "Q41812531",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-07-05",
+  "end": null
+ },
+ {
+  "person": "Q109497888",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-09-20",
+  "end": null
+ },
+ {
+  "person": "Q4953873",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2023-09-01",
+  "end": null
+ },
+ {
+  "person": "Q41812531",
+  "org": "Q3884",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2021-07-01",
+  "end": null
+ },
+ {
+  "person": "Q312556",
+  "org": "Q3884",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "org": "Q193701",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2002-01-01",
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1557944",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q132533440",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q104626485",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2026-01-01",
+  "end": null
+ },
+ {
+  "person": "Q111928349",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-01-01",
+  "end": null
+ },
+ {
+  "person": "Q9079904",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6702205",
+  "org": "Q193701",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-01-01",
+  "end": null
+ },
+ {
+  "person": "Q317521",
+  "org": "Q193701",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1275777",
+  "org": "Q2866046",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1337499",
+  "org": "Q667865",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q64853380",
+  "org": "Q12220298",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-09-01",
+  "end": null
+ },
+ {
+  "person": "Q6892571",
+  "org": "Q12220298",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q217167",
+  "org": "Q12220298",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1332719",
+  "org": "Q163241",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2009-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q1730155",
+  "org": "Q163241",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2008-01-01",
+  "end": "2009-01-01"
+ },
+ {
+  "person": "Q108566246",
+  "org": "Q163241",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q136529120",
+  "org": "Q163241",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q131742362",
+  "org": "Q950650",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1917-05-15",
+  "end": "1936-09-23"
+ },
+ {
+  "person": "Q131742403",
+  "org": "Q950650",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q131742421",
+  "org": "Q950650",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q8069193",
+  "org": "Q950650",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q131742454",
+  "org": "Q950650",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7965406",
+  "org": "Q2557807",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4934",
+  "org": "Q20800404",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-08-10",
+  "end": "2019-12-03"
+ },
+ {
+  "person": "Q3503829",
+  "org": "Q20800404",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2019-12-03",
+  "end": null
+ },
+ {
+  "person": "Q92764",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1380459",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1999-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7359066",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q3617636",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2005-01-01",
+  "end": "2023-10-31"
+ },
+ {
+  "person": "Q348874",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q3503829",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q92747",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2001-01-01",
+  "end": "2019-06-19"
+ },
+ {
+  "person": "Q81810283",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-04-25",
+  "end": null
+ },
+ {
+  "person": "Q4273363",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-12-09",
+  "end": null
+ },
+ {
+  "person": "Q12988436",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q29514930",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-07-14",
+  "end": null
+ },
+ {
+  "person": "Q4934",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1998-01-01",
+  "end": null
+ },
+ {
+  "person": "Q92854",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2004-01-01",
+  "end": null
+ },
+ {
+  "person": "Q11614",
+  "org": "Q20800404",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": "2019-06-19"
+ },
+ {
+  "person": "Q4934",
+  "org": "Q20800404",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q92764",
+  "org": "Q20800404",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5232570",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-10-01",
+  "end": null
+ },
+ {
+  "person": "Q16728474",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21551687",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-07-26",
+  "end": null
+ },
+ {
+  "person": "Q109552147",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5995616",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2005-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109561155",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-09-01",
+  "end": null
+ },
+ {
+  "person": "Q109561430",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-03-01",
+  "end": null
+ },
+ {
+  "person": "Q18720120",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6768777",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109561606",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-26",
+  "end": "2022-04-27"
+ },
+ {
+  "person": "Q109561886",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-06-01",
+  "end": null
+ },
+ {
+  "person": "Q19282060",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2007-04-01",
+  "end": null
+ },
+ {
+  "person": "Q109562106",
+  "org": "Q642271",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2005-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21552673",
+  "org": "Q3157622",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-08-17",
+  "end": null
+ },
+ {
+  "person": "Q6284234",
+  "org": "Q3157622",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q131319697",
+  "org": "Q509616",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4731817",
+  "org": "Q1554299",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3894357",
+  "org": "Q3747273",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2025-10-24",
+  "end": null
+ },
+ {
+  "person": "Q53568191",
+  "org": "Q2744099",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2012-02-01",
+  "end": "2020-03-01"
+ },
+ {
+  "person": "Q75692161",
+  "org": "Q2744099",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-04-01",
+  "end": null
+ },
+ {
+  "person": "Q7817607",
+  "org": "Q1509357",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113558297",
+  "org": "Q2037125",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1294443",
+  "org": "Q893221",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6137507",
+  "org": "Q893221",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q52557039",
+  "org": "Q893221",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q21066734",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-09-08",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q21072926",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5645135",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2012-01-01",
+  "end": "2015-09-08"
+ },
+ {
+  "person": "Q5569148",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2002-01-01",
+  "end": "2012-01-01"
+ },
+ {
+  "person": "Q6262208",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2001-01-01",
+  "end": "2002-01-01"
+ },
+ {
+  "person": "Q7610878",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1987-01-01",
+  "end": "1994-01-01"
+ },
+ {
+  "person": "Q110636187",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1979-01-01",
+  "end": "1987-06-01"
+ },
+ {
+  "person": "Q5342212",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1971-01-01",
+  "end": "1979-01-01"
+ },
+ {
+  "person": "Q8004024",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1934-01-01",
+  "end": "1966-01-01"
+ },
+ {
+  "person": "Q5889131",
+  "org": "Q174769",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": "1934-01-01"
+ },
+ {
+  "person": "Q8131454",
+  "org": "Q174769",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q17180532",
+  "org": "Q470517",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2012-05-23",
+  "end": null
+ },
+ {
+  "person": "Q123531962",
+  "org": "Q334204",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2024-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1331179",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": "2022-05-26"
+ },
+ {
+  "person": "Q296639",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q466772",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6140775",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-01-01",
+  "end": null
+ },
+ {
+  "person": "Q107171612",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q11483620",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": "2022-05-26"
+ },
+ {
+  "person": "Q7609568",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6146371",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-01-01",
+  "end": null
+ },
+ {
+  "person": "Q87725058",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2635773",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109724706",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q86475340",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-01-01",
+  "end": null
+ },
+ {
+  "person": "Q104012838",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-05-01",
+  "end": null
+ },
+ {
+  "person": "Q114617930",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-10-01",
+  "end": null
+ },
+ {
+  "person": "Q114618497",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-05-01",
+  "end": null
+ },
+ {
+  "person": "Q114619133",
+  "org": "Q334204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-05-01",
+  "end": null
+ },
+ {
+  "person": "Q5728838",
+  "org": "Q334204",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q14340339",
+  "org": "Q334204",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5246161",
+  "org": "Q334204",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q113328748",
+  "org": "Q334204",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3938696",
+  "org": "Q910379",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2023-05-09",
+  "end": "2026-05-01"
+ },
+ {
+  "person": "Q27735066",
+  "org": "Q459965",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q137168946",
+  "org": "Q459965",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2025-01-01",
+  "end": null
+ },
+ {
+  "person": "Q22354",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16727786",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114621187",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2006-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114621710",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q18169810",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q18631482",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5341681",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q441879",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q27735066",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109724706",
+  "org": "Q459965",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q110610881",
+  "org": "Q7240",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-06-01",
+  "end": null
+ },
+ {
+  "person": "Q110610881",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q113509871",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-06-01",
+  "end": null
+ },
+ {
+  "person": "Q20749485",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-07-01",
+  "end": null
+ },
+ {
+  "person": "Q18631482",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-11-01",
+  "end": null
+ },
+ {
+  "person": "Q6176439",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q29788290",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-07-01",
+  "end": null
+ },
+ {
+  "person": "Q18687905",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-06-01",
+  "end": null
+ },
+ {
+  "person": "Q7791054",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-06-01",
+  "end": null
+ },
+ {
+  "person": "Q14574907",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2004-11-01",
+  "end": null
+ },
+ {
+  "person": "Q6282969",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-02-01",
+  "end": null
+ },
+ {
+  "person": "Q112535509",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-10-01",
+  "end": null
+ },
+ {
+  "person": "Q4977024",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-07-01",
+  "end": null
+ },
+ {
+  "person": "Q55819254",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-04-01",
+  "end": null
+ },
+ {
+  "person": "Q1159888",
+  "org": "Q7240",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-02-01",
+  "end": null
+ },
+ {
+  "person": "Q114951731",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114951783",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21551340",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114959283",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114959603",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q741648",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114959854",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7151652",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2007-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114923783",
+  "org": "Q1383669",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q4911038",
+  "org": "Q3511946",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2016-01-01",
+  "end": "2021-01-01"
+ },
+ {
+  "person": "Q11278896",
+  "org": "Q3511946",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12328723",
+  "org": "Q12330512",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12331528",
+  "org": "Q12330512",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q11995476",
+  "org": "Q12330512",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12340172",
+  "org": "Q12330512",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "org": "Q12330512",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-04-25",
+  "end": null
+ },
+ {
+  "person": "Q1700352",
+  "org": "Q570473",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2001-01-01",
+  "end": "2019-04-01"
+ },
+ {
+  "person": "Q107769686",
+  "org": "Q570473",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5344547",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-04-28",
+  "end": "2022-04-01"
+ },
+ {
+  "person": "Q107749796",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-09-12",
+  "end": null
+ },
+ {
+  "person": "Q19666133",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-10-20",
+  "end": null
+ },
+ {
+  "person": "Q107763923",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-04-24",
+  "end": null
+ },
+ {
+  "person": "Q107765107",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-10-19",
+  "end": null
+ },
+ {
+  "person": "Q107765444",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-10-18",
+  "end": null
+ },
+ {
+  "person": "Q107768268",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-10-20",
+  "end": null
+ },
+ {
+  "person": "Q107769686",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-08-02",
+  "end": null
+ },
+ {
+  "person": "Q107815463",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-07-01",
+  "end": "2021-10-05"
+ },
+ {
+  "person": "Q7324628",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-09-07",
+  "end": null
+ },
+ {
+  "person": "Q114351365",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-01-13",
+  "end": null
+ },
+ {
+  "person": "Q60330177",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-01-13",
+  "end": null
+ },
+ {
+  "person": "Q114355206",
+  "org": "Q570473",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-04-01",
+  "end": null
+ },
+ {
+  "person": "Q28922190",
+  "org": "Q89368734",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-04-03",
+  "end": null
+ },
+ {
+  "person": "Q28922190",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2014-11-01",
+  "end": null
+ },
+ {
+  "person": "Q27924267",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q822249",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-04-19",
+  "end": null
+ },
+ {
+  "person": "Q21029141",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": "2022-04-25"
+ },
+ {
+  "person": "Q109767191",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109767256",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6809043",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5278098",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q5364921",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109661134",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109767326",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109771426",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6128328",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7348126",
+  "org": "Q89368734",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q108446108",
+  "org": "Q1668265",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2023-01-05",
+  "end": null
+ },
+ {
+  "person": "Q3591380",
+  "org": "Q460487",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2958994",
+  "org": "Q460487",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2000-01-01",
+  "end": "2013-01-01"
+ },
+ {
+  "person": "Q981270",
+  "org": "Q460487",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1986-01-01",
+  "end": "2000-01-01"
+ },
+ {
+  "person": "Q6756053",
+  "org": "Q460487",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q160802",
+  "org": "Q460487",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7612522",
+  "org": "Q289362",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q449689",
+  "org": "Q289362",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q49214",
+  "org": "Q289362",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7612522",
+  "org": "Q289362",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7794757",
+  "org": "Q810783",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q298547",
+  "org": "Q908931",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2002-07-31",
+  "end": null
+ },
+ {
+  "person": "Q468364",
+  "org": "Q908931",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q278414",
+  "org": "Q1537591",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6872147",
+  "org": "Q6153860",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6872099",
+  "org": "Q6153860",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q912811",
+  "org": "Q487907",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q912811",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109656362",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109656448",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7647573",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q109659430",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2006-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21066601",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21066601",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": "2015-01-01"
+ },
+ {
+  "person": "Q109663453",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q4194276",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6291340",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-09-14",
+  "end": null
+ },
+ {
+  "person": "Q109659537",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16148720",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6551659",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q1557228",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2006-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109661064",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2004-01-01",
+  "end": "2022-01-01"
+ },
+ {
+  "person": "Q109661134",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109663611",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109663877",
+  "org": "Q487907",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2637693",
+  "org": "Q487907",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q136394087",
+  "org": "Q7706196",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1680807",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2005-01-01",
+  "end": "2005-06-30"
+ },
+ {
+  "person": "Q20205127",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2015-07-01",
+  "end": "2019-12-23"
+ },
+ {
+  "person": "Q6128032",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2005-01-01",
+  "end": "2005-01-01"
+ },
+ {
+  "person": "Q16104555",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2003-01-01",
+  "end": "2005-01-01"
+ },
+ {
+  "person": "Q7184004",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1996-01-01",
+  "end": "2003-01-01"
+ },
+ {
+  "person": "Q5489555",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1986-01-01",
+  "end": "1996-01-01"
+ },
+ {
+  "person": "Q7796570",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1969-01-01",
+  "end": "1986-01-01"
+ },
+ {
+  "person": "Q1493920",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1945-01-01",
+  "end": "1968-01-01"
+ },
+ {
+  "person": "Q24579272",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1944-01-01",
+  "end": "1945-01-01"
+ },
+ {
+  "person": "Q16727786",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-01-13",
+  "end": "2024-08-07"
+ },
+ {
+  "person": "Q109767256",
+  "org": "Q66",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2024-08-08",
+  "end": null
+ },
+ {
+  "person": "Q17180532",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16727786",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109771521",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-01-15",
+  "end": null
+ },
+ {
+  "person": "Q1286705",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": "2021-12-31"
+ },
+ {
+  "person": "Q16866325",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-01",
+  "end": null
+ },
+ {
+  "person": "Q30015214",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-06-30",
+  "end": null
+ },
+ {
+  "person": "Q109579686",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109772673",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2021-09-01",
+  "end": null
+ },
+ {
+  "person": "Q6490609",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2011-01-01",
+  "end": null
+ },
+ {
+  "person": "Q18634617",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q2997321",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7364540",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2010-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114559065",
+  "org": "Q66",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-06-21",
+  "end": null
+ },
+ {
+  "person": "Q214826",
+  "org": "Q66",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3218882",
+  "org": "Q219635",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1988-01-01",
+  "end": null
+ },
+ {
+  "person": "Q7349476",
+  "org": "Q219635",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3218882",
+  "org": "Q219635",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q17388808",
+  "org": "Q219635",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6755913",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2016-09-01",
+  "end": "2023-03-31"
+ },
+ {
+  "person": "Q92854",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2000-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q102196",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1992-01-01",
+  "end": "2000-01-01"
+ },
+ {
+  "person": "Q1240022",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1980-01-01",
+  "end": "1992-01-01"
+ },
+ {
+  "person": "Q2150863",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1970-01-01",
+  "end": "1980-01-01"
+ },
+ {
+  "person": "Q608387",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1968-01-01",
+  "end": "1970-01-01"
+ },
+ {
+  "person": "Q7962902",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1949-01-01",
+  "end": "1968-01-01"
+ },
+ {
+  "person": "Q1240416",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1943-01-01",
+  "end": "1948-01-01"
+ },
+ {
+  "person": "Q2133926",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1916-01-01",
+  "end": "1943-01-01"
+ },
+ {
+  "person": "Q5933144",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1913-01-01",
+  "end": "1915-01-01"
+ },
+ {
+  "person": "Q290343",
+  "org": "Q41506",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1891-01-01",
+  "end": "1913-01-01"
+ },
+ {
+  "person": "Q382109",
+  "org": "Q41506",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q2891993",
+  "org": "Q41506",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3440416",
+  "org": "Q1145669",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12323889",
+  "org": "Q2578453",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q12331528",
+  "org": "Q2578453",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q28914209",
+  "org": "Q2578453",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2016-04-07",
+  "end": null
+ },
+ {
+  "person": "Q11483620",
+  "org": "Q1542175",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2013-04-01",
+  "end": null
+ },
+ {
+  "person": "Q7436228",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2008-01-01",
+  "end": "2014-01-01"
+ },
+ {
+  "person": "Q55196710",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2014-01-01",
+  "end": "2020-01-01"
+ },
+ {
+  "person": "Q6832018",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2002-01-01",
+  "end": "2007-01-01"
+ },
+ {
+  "person": "Q6391641",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1990-01-01",
+  "end": "1997-01-01"
+ },
+ {
+  "person": "Q50616687",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1984-05-01",
+  "end": "1989-11-01"
+ },
+ {
+  "person": "Q3161046",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "1907-01-01",
+  "end": "1962-01-01"
+ },
+ {
+  "person": "Q21551443",
+  "org": "Q155026",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q8017227",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2009-01-01",
+  "end": null
+ },
+ {
+  "person": "Q21552635",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2013-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109796990",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109799888",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2005-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109666471",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-09-10",
+  "end": null
+ },
+ {
+  "person": "Q109800296",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-07-13",
+  "end": null
+ },
+ {
+  "person": "Q109800520",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-11-03",
+  "end": null
+ },
+ {
+  "person": "Q558501",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1997-01-01",
+  "end": null
+ },
+ {
+  "person": "Q33179081",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2017-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109801046",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-01-01",
+  "end": null
+ },
+ {
+  "person": "Q109801283",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2020-11-04",
+  "end": null
+ },
+ {
+  "person": "Q21551443",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6397725",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2012-01-01",
+  "end": null
+ },
+ {
+  "person": "Q55196710",
+  "org": "Q155026",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3161046",
+  "org": "Q155026",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "org": "Q71544423",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q138570027",
+  "org": "Q19900",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2025-09-22",
+  "end": null
+ },
+ {
+  "person": "Q92759",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1977-01-01",
+  "end": null
+ },
+ {
+  "person": "Q450628",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2001-01-01",
+  "end": null
+ },
+ {
+  "person": "Q6176194",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1995-01-01",
+  "end": null
+ },
+ {
+  "person": "Q114880746",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2022-03-24",
+  "end": null
+ },
+ {
+  "person": "Q114880923",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1997-01-01",
+  "end": null
+ },
+ {
+  "person": "Q979545",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "1994-04-01",
+  "end": null
+ },
+ {
+  "person": "Q2745626",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-07-01",
+  "end": null
+ },
+ {
+  "person": "Q18719428",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2008-01-01",
+  "end": null
+ },
+ {
+  "person": "Q17712328",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-07-31",
+  "end": null
+ },
+ {
+  "person": "Q16745344",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-12-01",
+  "end": null
+ },
+ {
+  "person": "Q5081061",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-05-09",
+  "end": null
+ },
+ {
+  "person": "Q244631",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2015-01-19",
+  "end": null
+ },
+ {
+  "person": "Q8009564",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2018-05-09",
+  "end": null
+ },
+ {
+  "person": "Q6964675",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2005-11-01",
+  "end": null
+ },
+ {
+  "person": "Q7935934",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2019-12-01",
+  "end": null
+ },
+ {
+  "person": "Q92759",
+  "org": "Q19900",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q92759",
+  "org": "Q19900",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q2744012",
+  "org": "Q19900",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5335240",
+  "org": "Q19900",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q135993097",
+  "org": "Q3719328",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2016-10-01",
+  "end": null
+ },
+ {
+  "person": "Q6285799",
+  "org": "Q1423218",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q33120637",
+  "org": "Q1475554",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2025-01-01",
+  "end": null
+ },
+ {
+  "person": "Q554320",
+  "org": "Q1475554",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16889002",
+  "org": "Q1538585",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6881004",
+  "org": "Q815723",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3503379",
+  "org": "Q815723",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3022894",
+  "org": "Q1161666",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2004-05-12",
+  "end": "2009-05-19"
+ },
+ {
+  "person": "Q3264942",
+  "org": "Q1161666",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2009-05-19",
+  "end": "2012-12-20"
+ },
+ {
+  "person": "Q556539",
+  "org": "Q1161666",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2012-12-20",
+  "end": "2014-11-27"
+ },
+ {
+  "person": "Q18636831",
+  "org": "Q1161666",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2014-11-27",
+  "end": "2014-12-23"
+ },
+ {
+  "person": "Q18744665",
+  "org": "Q1161666",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2014-12-23",
+  "end": null
+ },
+ {
+  "person": "Q2829864",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": "1996-02-27"
+ },
+ {
+  "person": "Q47498857",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1996-02-27",
+  "end": "1998-01-20"
+ },
+ {
+  "person": "Q3022894",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "1998-01-20",
+  "end": "2009-05-19"
+ },
+ {
+  "person": "Q3264942",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2009-05-19",
+  "end": "2012-12-20"
+ },
+ {
+  "person": "Q556539",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2012-12-20",
+  "end": "2014-11-27"
+ },
+ {
+  "person": "Q18636831",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2014-11-27",
+  "end": "2014-12-23"
+ },
+ {
+  "person": "Q18744665",
+  "org": "Q1161666",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2014-12-23",
+  "end": null
+ },
+ {
+  "person": "Q61972716",
+  "org": "Q1048204",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2018-07-27",
+  "end": "2021-05-31"
+ },
+ {
+  "person": "Q52824679",
+  "org": "Q1048204",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2021-06-01",
+  "end": null
+ },
+ {
+  "person": "Q3767411",
+  "org": "Q1048204",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2019-10-24",
+  "end": null
+ },
+ {
+  "person": "Q4008699",
+  "org": "Q22979849",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5558291",
+  "org": "Q22979849",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4008699",
+  "org": "Q22979849",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5558291",
+  "org": "Q22979849",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6999875",
+  "org": "Q21693482",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4008699",
+  "org": "Q6918149",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4008699",
+  "org": "Q6918149",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5558291",
+  "org": "Q6918149",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16204576",
+  "org": "Q926806",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2023-02-15",
+  "end": null
+ },
+ {
+  "person": "Q3018737",
+  "org": "Q926806",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q8008212",
+  "org": "Q926806",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q5216326",
+  "org": "Q926806",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q981270",
+  "org": "Q1434948",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": "2018-05-01"
+ },
+ {
+  "person": "Q2958994",
+  "org": "Q1434948",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2018-05-01",
+  "end": "2025-01-01"
+ },
+ {
+  "person": "Q3591380",
+  "org": "Q1434948",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2025-01-09",
+  "end": null
+ },
+ {
+  "person": "Q160802",
+  "org": "Q1434948",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q99573092",
+  "org": "Q48815838",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2016-01-01",
+  "end": "2024-08-01"
+ },
+ {
+  "person": "Q104157182",
+  "org": "Q48815838",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2024-08-01",
+  "end": "2025-04-01"
+ },
+ {
+  "person": "Q24049034",
+  "org": "Q48815838",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": "2025-01-01"
+ },
+ {
+  "person": "Q447304",
+  "org": "Q48815838",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q375202",
+  "org": "Q48815838",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q235523",
+  "org": "Q48815838",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q99573092",
+  "org": "Q48815838",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q104157182",
+  "org": "Q48815838",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q3087154",
+  "org": "Q1045758",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q105273262",
+  "org": "Q30647067",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q112191030",
+  "org": "Q812002",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q19560940",
+  "org": "Q2047336",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q705525",
+  "org": "Q2047336",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q19560940",
+  "org": "Q2047336",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2003-01-01",
+  "end": null
+ },
+ {
+  "person": "Q16204157",
+  "org": "Q2047336",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": "2005-01-01",
+  "end": null
+ },
+ {
+  "person": "Q705525",
+  "org": "Q2047336",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6210988",
+  "org": "Q2047336",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16204157",
+  "org": "Q2047336",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q19560940",
+  "org": "Q2047336",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q137910729",
+  "org": "Q2047336",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q212446",
+  "org": "Q549189",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q142183933",
+  "org": "Q849363",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2024-01-01",
+  "end": null
+ },
+ {
+  "person": "Q38458474",
+  "org": "Q849363",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2017-01-01",
+  "end": "2024-01-01"
+ },
+ {
+  "person": "Q107972944",
+  "org": "Q849363",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2008-01-01",
+  "end": "2017-01-01"
+ },
+ {
+  "person": "Q504824",
+  "org": "Q849363",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q114837432",
+  "org": "Q174198",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2004-08-01",
+  "end": null
+ },
+ {
+  "person": "Q5559588",
+  "org": "Q174198",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q7666585",
+  "org": "Q18224",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2016-01-01",
+  "end": null
+ },
+ {
+  "person": "Q12329016",
+  "org": "Q18224",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2007-01-01",
+  "end": "2016-01-01"
+ },
+ {
+  "person": "Q123296981",
+  "org": "Q18224",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2023-01-01",
+  "end": null
+ },
+ {
+  "person": "Q12326982",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q4983870",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q16064714",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1842293",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6452112",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q29526577",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q1350380",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q6218828",
+  "org": "Q18224",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P3320",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q695944",
+  "org": "Q18224",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q15820982",
+  "org": "Q56605533",
+  "rel": "FOUNDED",
+  "prop": "P112",
+  "start": null,
+  "end": null
+ },
+ {
+  "person": "Q455666",
+  "org": "Q762479",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2004-01-01",
+  "end": "2021-10-01"
+ },
+ {
+  "person": "Q114972811",
+  "org": "Q762479",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2025-01-01",
+  "end": null
+ },
+ {
+  "person": "Q108752201",
+  "org": "Q762479",
+  "rel": "CEO_OF",
+  "prop": "P169",
+  "start": "2021-10-01",
+  "end": null
+ },
+ {
+  "person": "Q6548659",
+  "org": "Q762479",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2013-08-01",
+  "end": "2025-10-09"
+ },
+ {
+  "person": "Q3518218",
+  "org": "Q762479",
+  "rel": "BOARD_MEMBER_OF",
+  "prop": "P488",
+  "start": "2025-10-09",
+  "end": null
+ }
+]

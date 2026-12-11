@@ -1,0 +1,46 @@
+store: store/federal.rl  nodes 15377  edges 30755
+
+[interlock] identical=True relate_rows=39098 sqlite_rows=39098
+  distinct_people: 35
+  relate_ms_median5: 858.64
+  sqlite_ms_median5: 25097.57
+  cypher_lines: 9
+  cypher_chars: 482
+  cypher_relationship_patterns: 9
+  sql_lines: 31
+  sql_chars: 1589
+  sql_joins: 12
+  sql_ctes: 1
+
+[strike] identical=True relate_rows=26810 sqlite_rows=26810
+  distinct_people: 34
+  relate_ms_median5: 841.35
+  sqlite_ms_median5: 24095.2
+  cypher_lines: 10
+  cypher_chars: 542
+  cypher_relationship_patterns: 9
+  sql_lines: 36
+  sql_chars: 1948
+  sql_joins: 12
+  sql_ctes: 2
+  rows_before: 39098
+  struck_edges_remaining_in_results: 0
+
+[revolving-door] identical=True relate_rows=948 sqlite_rows=948
+  distinct_people: 32
+  relate_ms_median5: 5.91
+  sqlite_ms_median5: 407.79
+  cypher_lines: 7
+  cypher_chars: 443
+  cypher_relationship_patterns: 5
+  sql_lines: 13
+  sql_chars: 717
+  sql_joins: 6
+  sql_ctes: 0
+  overlapping: 330
+
+struck edge ids: [24126, 24436, 24783]
+change fourth_hop: {'cypher_edit': {'changed_lines': 2, 'chars_delta': 0}, 'sql_edit': {'changed_lines': 1, 'chars_delta': 0}, 'relate_rows': 39098, 'sqlite_rows': 39098, 'identical': True}
+change new_role_type: {'cypher_edit': {'changed_lines': 2, 'chars_delta': 22}, 'sql_edit': {'changed_lines': 2, 'chars_delta': 26}, 'relate_rows': 39098, 'sqlite_rows': 39098, 'identical': True}
+
+ALL IDENTICAL

@@ -1,0 +1,2612 @@
+[
+ {
+  "uei": "G4KDGE4JFFK7",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 48470225230.65,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "E7BEKJ4V9528",
+  "name": "ELECTRIC BOAT CORPORATION",
+  "qid": "Q1325893",
+  "label": "Electric Boat",
+  "amount": 29950754166.32,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Electric Boat"
+ },
+ {
+  "uei": "S1RUKWWRYFL6",
+  "name": "MCKESSON CORPORATION",
+  "qid": "Q570473",
+  "label": "McKesson",
+  "amount": 20874637279.67,
+  "method": "exact_label_or_alias",
+  "matched_variant": "McKesson"
+ },
+ {
+  "uei": "XFJMYSYFJEK4",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 17670804287.36,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "JJM4FRDZJDX1",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 14892808760.36,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "ZE6ZM6NKSV43",
+  "name": "HUMANA GOVERNMENT BUSINESS INC",
+  "qid": "Q910866",
+  "label": "Humana",
+  "amount": 14542913338.37,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Humana"
+ },
+ {
+  "uei": "JCBMLGPE6Z71",
+  "name": "BOOZ ALLEN HAMILTON INC",
+  "qid": "Q893221",
+  "label": "Booz Allen Hamilton",
+  "amount": 13647044399.46,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Booz Allen Hamilton"
+ },
+ {
+  "uei": "H7PNSVNN5827",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 10889794828.67,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "GJMSFBCNMSK3",
+  "name": "ATLANTIC DIVING SUPPLY, INC.",
+  "qid": "Q104903136",
+  "label": "Atlantic Diving Supply",
+  "amount": 10819765109.81,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Atlantic Diving Supply"
+ },
+ {
+  "uei": "UTJWTSLMFNG4",
+  "name": "SIKORSKY AIRCRAFT CORPORATION",
+  "qid": "Q549189",
+  "label": "Sikorsky Aircraft",
+  "amount": 9637104444.0,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Sikorsky Aircraft"
+ },
+ {
+  "uei": "SMNWM6HN79X5",
+  "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+  "qid": "Q130724592",
+  "label": "General Dynamics Information Technology",
+  "amount": 9447093056.15,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Information Technology"
+ },
+ {
+  "uei": "WZWRLY4G3PL8",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 9351785123.05,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "C3NLZNSMU254",
+  "name": "HUNTINGTON INGALLS INCORPORATED",
+  "qid": "Q7257522",
+  "label": "Huntington Ingalls Industries",
+  "amount": 8239879926.28,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Huntington Ingalls Industries"
+ },
+ {
+  "uei": "WMXDDH6HJNA5",
+  "name": "HUNTINGTON INGALLS INC",
+  "qid": "Q7257522",
+  "label": "Huntington Ingalls",
+  "amount": 7777127721.77,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Huntington Ingalls"
+ },
+ {
+  "uei": "CWHMVCX7K1N6",
+  "name": "FLUOR MARINE PROPULSION, LLC",
+  "qid": "Q120983211",
+  "label": "Fluor Marine Propulsion",
+  "amount": 7019071853.19,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Fluor Marine Propulsion"
+ },
+ {
+  "uei": "PM52LCJH72T9",
+  "name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+  "qid": "Q30285689",
+  "label": "Lawrence Livermore National Security",
+  "amount": 6791850160.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lawrence Livermore National Security"
+ },
+ {
+  "uei": "C47BNA8GM833",
+  "name": "ACCENTURE FEDERAL SERVICES LLC",
+  "qid": "Q135711447",
+  "label": "Accenture Federal Services",
+  "amount": 6606029396.46,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Accenture Federal Services"
+ },
+ {
+  "uei": "C6M7C2FLKER5",
+  "name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+  "qid": "Q193701",
+  "label": "SpaceX",
+  "amount": 6400652170.19,
+  "method": "exact_label_or_alias",
+  "matched_variant": "SpaceX"
+ },
+ {
+  "uei": "EWV8QKG1JUV7",
+  "name": "CONSOLIDATED NUCLEAR SECURITY, LLC",
+  "qid": "Q104833959",
+  "label": "Consolidated Nuclear Security",
+  "amount": 6186043441.91,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Consolidated Nuclear Security"
+ },
+ {
+  "uei": "UE9QJD4KK1L6",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 6035036604.71,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "FYHNA5WC8XD7",
+  "name": "LOCKHEED MARTIN CORP",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 5606495428.87,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "F7NGF6NJFB96",
+  "name": "HEALTH NET FEDERAL SERVICES, LLC",
+  "qid": "Q141553270",
+  "label": "Health Net Federal Services",
+  "amount": 4973294520.38,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Health Net Federal Services"
+ },
+ {
+  "uei": "CWM4UN76ZQW8",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 4800900839.63,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "YC1YP79BFD19",
+  "name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+  "qid": "Q161562",
+  "label": "California Institute of Technology",
+  "amount": 4472908277.91,
+  "method": "exact_label_or_alias",
+  "matched_variant": "California Institute of Technology"
+ },
+ {
+  "uei": "DMHSJF9K3XP9",
+  "name": "BAE SYSTEMS LAND & ARMAMENTS L.P.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 4465942722.77,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "FREEMCLKFXE3",
+  "name": "BATH IRON WORKS CORPORATION",
+  "qid": "Q810783",
+  "label": "Bath Iron Works",
+  "amount": 4452602717.59,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Bath Iron Works"
+ },
+ {
+  "uei": "SJDEB3MKJEW5",
+  "name": "LOCKHEED MARTIN CORP",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 4311230399.7,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "HAWKSQF848W7",
+  "name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+  "qid": "Q5531850",
+  "label": "General Dynamics Land Systems",
+  "amount": 4176144884.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Land Systems"
+ },
+ {
+  "uei": "ZBPQEJVECCT4",
+  "name": "PERATON INC.",
+  "qid": "Q108443888",
+  "label": "Peraton",
+  "amount": 4076162831.86,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Peraton"
+ },
+ {
+  "uei": "UEGFHX6R6KJ1",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 4053176468.34,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "ZH4NVFG3Z526",
+  "name": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
+  "qid": "Q4549939",
+  "label": "General Atomics Aeronautical Systems",
+  "amount": 3961734722.94,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Atomics Aeronautical Systems"
+ },
+ {
+  "uei": "MF2LE5RK6L84",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 3938441644.28,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "DMEGBYTVBQS5",
+  "name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
+  "qid": "Q127415602",
+  "label": "Honeywell Federal Manufacturing & Technologies",
+  "amount": 3922648112.1,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Honeywell Federal Manufacturing & Technologies"
+ },
+ {
+  "uei": "KMEVRAKJVBD3",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 3750072935.61,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "DT8KJHZXVJH5",
+  "name": "CARAHSOFT TECHNOLOGY CORP",
+  "qid": "Q5037630",
+  "label": "Carahsoft Technology Corp.",
+  "amount": 3569160458.2,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Carahsoft Technology Corp."
+ },
+ {
+  "uei": "N1PWVLN6F4U1",
+  "name": "SIERRA NEVADA COMPANY, LLC",
+  "qid": "Q3483455",
+  "label": "Sierra Nevada",
+  "amount": 3524701814.92,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Sierra Nevada"
+ },
+ {
+  "uei": "HJP4JZG1FUL9",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 3360059440.39,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "CWKJEXDG79A7",
+  "name": "BATTELLE MEMORIAL INSTITUTE",
+  "qid": "Q810911",
+  "label": "Battelle Memorial Institute",
+  "amount": 3265057849.83,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Battelle Memorial Institute"
+ },
+ {
+  "uei": "RDFKNPZNQ8E3",
+  "name": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 3136980311.23,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "SML4NN2CT556",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 3028982286.3,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "M25AW7P5S7K7",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 3016565083.13,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "NGBVY5X32XZ5",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 2925238154.76,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "SN5KKUDR9LY8",
+  "name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+  "qid": "Q49108",
+  "label": "Massachusetts Institute of Technology",
+  "amount": 2883496747.09,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Massachusetts Institute of Technology"
+ },
+ {
+  "uei": "LX3BSV6NNW58",
+  "name": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 2846229782.63,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "H11HD5VHGHN3",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 2830275084.01,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "DSUSFJFR9A33",
+  "name": "CHEMONICS INTERNATIONAL, INC.",
+  "qid": "Q16986948",
+  "label": "Chemonics International",
+  "amount": 2808041639.19,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Chemonics International"
+ },
+ {
+  "uei": "YA8LJBJCND19",
+  "name": "THE AEROSPACE CORPORATION",
+  "qid": "Q7712741",
+  "label": "Aerospace Corporation",
+  "amount": 2740489457.88,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Aerospace Corporation"
+ },
+ {
+  "uei": "N5QUZAYGPKM3",
+  "name": "BELL TEXTRON INC",
+  "qid": "Q815723",
+  "label": "Bell Textron",
+  "amount": 2724708888.41,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Bell Textron"
+ },
+ {
+  "uei": "FA38CTVQM319",
+  "name": "CANADIAN COMMERCIAL CORPORATION",
+  "qid": "Q5029891",
+  "label": "Canadian Commercial Corporation",
+  "amount": 2451731488.63,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Canadian Commercial Corporation"
+ },
+ {
+  "uei": "E466BXU4KJH8",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 2400580529.72,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "NMBCAG1JBKL7",
+  "name": "PARSONS GOVERNMENT SERVICES INC.",
+  "qid": "Q3896512",
+  "label": "Parsons",
+  "amount": 2390315468.61,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Parsons"
+ },
+ {
+  "uei": "RG6LJJM6JBS3",
+  "name": "AUSTAL USA, LLC",
+  "qid": "Q4822844",
+  "label": "Austal USA",
+  "amount": 2176672983.77,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Austal USA"
+ },
+ {
+  "uei": "XHAMULHCL9N3",
+  "name": "UNITED LAUNCH SERVICES, LLC",
+  "qid": "Q174769",
+  "label": "United",
+  "amount": 2157387617.68,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "United"
+ },
+ {
+  "uei": "CQWLW9XRQTH5",
+  "name": "LOCKHEED MARTIN CORP",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 2114843337.29,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "MDSWM6MB1BH7",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 2037283591.52,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "GFTGQRJ8F959",
+  "name": "DEPLOYED RESOURCES LLC",
+  "qid": "Q133973540",
+  "label": "Deployed Resources",
+  "amount": 2011896121.9,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Deployed Resources"
+ },
+ {
+  "uei": "HGF7H89MA3D9",
+  "name": "BECHTEL NATIONAL, INC.",
+  "qid": "Q813639",
+  "label": "Bechtel National",
+  "amount": 1985792209.76,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Bechtel National"
+ },
+ {
+  "uei": "F9AVUZ8YBGQ6",
+  "name": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 1977065889.18,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "Q85KVUK3JBF5",
+  "name": "NATIONAL STEEL AND SHIPBUILDING COMPANY",
+  "qid": "Q6978703",
+  "label": "National Steel and Shipbuilding Company",
+  "amount": 1955014052.35,
+  "method": "exact_label_or_alias",
+  "matched_variant": "National Steel and Shipbuilding Company"
+ },
+ {
+  "uei": "J4Q3HP6NHK47",
+  "name": "ROCKWELL COLLINS, INC.",
+  "qid": "Q461210",
+  "label": "Rockwell Collins",
+  "amount": 1953920477.31,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Rockwell Collins"
+ },
+ {
+  "uei": "DT2KS3HH5FP5",
+  "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+  "qid": "Q19900",
+  "label": "Oracle",
+  "amount": 1899880582.64,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Oracle"
+ },
+ {
+  "uei": "LJNAJVPB3MW1",
+  "name": "L3HARRIS GLOBAL COMMUNICATIONS, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris",
+  "amount": 1835593580.57,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "L3Harris"
+ },
+ {
+  "uei": "LB5KVANFKPY7",
+  "name": "L3HARRIS TECHNOLOGIES, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 1821053081.64,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "YH8JGLSMAQX3",
+  "name": "ASHBRITT INC",
+  "qid": "Q4804634",
+  "label": "Ashbritt",
+  "amount": 1797983833.27,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Ashbritt"
+ },
+ {
+  "uei": "JKVWEPKJRR65",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 1631280656.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "R85KZ9JP3NM3",
+  "name": "BROOKHAVEN SCIENCE ASSOCIATES LLC",
+  "qid": "Q30284424",
+  "label": "Brookhaven Science Associates",
+  "amount": 1630911514.13,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Brookhaven Science Associates"
+ },
+ {
+  "uei": "QLNMVC12KWY3",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 1590071391.09,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "KHK6E1JW9C15",
+  "name": "BOOZ ALLEN HAMILTON INC",
+  "qid": "Q893221",
+  "label": "Booz Allen Hamilton",
+  "amount": 1507538302.8,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Booz Allen Hamilton"
+ },
+ {
+  "uei": "D2ETMTLWJCJ1",
+  "name": "BAE SYSTEMS LAND AND ARMAMENTS L.P.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 1499396572.91,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "MWDRZJ2ZVPV7",
+  "name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+  "qid": "Q5531847",
+  "label": "General Dynamics Mission Systems",
+  "amount": 1479244327.6,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Mission Systems"
+ },
+ {
+  "uei": "NMHFLDYJJ4C5",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 1476366952.07,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "HJD6G4D6TJY5",
+  "name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "qid": "Q41506",
+  "label": "Leland Stanford Junior University",
+  "amount": 1473120245.63,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leland Stanford Junior University"
+ },
+ {
+  "uei": "KTMAJCY6JXM3",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 1440253356.76,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "JMLKZZ1NL2Z6",
+  "name": "THE GEO GROUP, INC.",
+  "qid": "Q6153860",
+  "label": "Geo Group",
+  "amount": 1433049718.6,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Geo Group"
+ },
+ {
+  "uei": "HV8BH9BPG8Y9",
+  "name": "LEIDOS BIOMEDICAL RESEARCH INC",
+  "qid": "Q125761917",
+  "label": "Leidos Biomedical Research",
+  "amount": 1428874857.57,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos Biomedical Research"
+ },
+ {
+  "uei": "FNEJKBCACXL1",
+  "name": "GENERAL DYNAMICS ORDNANCE AND TACTICAL SYSTEMS, INC.",
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "amount": 1415785129.6,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "General Dynamics"
+ },
+ {
+  "uei": "WEE9WFHMACH9",
+  "name": "TEXTRON SYSTEMS CORP",
+  "qid": "Q2140315",
+  "label": "Textron",
+  "amount": 1409850912.8,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Textron"
+ },
+ {
+  "uei": "YA63J5PVEZE6",
+  "name": "TORCH TECHNOLOGIES INC",
+  "qid": "Q18353473",
+  "label": "Torch Technologies",
+  "amount": 1316181305.74,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Torch Technologies"
+ },
+ {
+  "uei": "MYKLJHTX3MM7",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 1309403573.17,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "M6BRZ1FHEZQ1",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 1304607109.24,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "N9NJK877QJK9",
+  "name": "GUIDEHOUSE INC.",
+  "qid": "Q6982423",
+  "label": "Guidehouse",
+  "amount": 1301471306.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Guidehouse"
+ },
+ {
+  "uei": "GTJHZE4M7YK1",
+  "name": "THE CHARLES STARK DRAPER LABORATORY, INC.",
+  "qid": "Q2876029",
+  "label": "Charles Stark Draper Laboratory",
+  "amount": 1284122259.06,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Charles Stark Draper Laboratory"
+ },
+ {
+  "uei": "UZWBWJN3NLP3",
+  "name": "MARINETTE MARINE CORPORATION",
+  "qid": "Q1624706",
+  "label": "Marinette Marine",
+  "amount": 1282020290.74,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Marinette Marine"
+ },
+ {
+  "uei": "ZGCENJD7ZG18",
+  "name": "S-OIL CORPORATION",
+  "qid": "Q185564",
+  "label": "S-Oil",
+  "amount": 1259378668.14,
+  "method": "exact_label_or_alias",
+  "matched_variant": "S-Oil"
+ },
+ {
+  "uei": "KDT2YLB34NT6",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 1245106480.79,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "WA9LNGN2DPF4",
+  "name": "BECHTEL NATIONAL, INC.",
+  "qid": "Q813639",
+  "label": "Bechtel National",
+  "amount": 1222910780.13,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Bechtel National"
+ },
+ {
+  "uei": "CM39N6XPQF41",
+  "name": "UNITED CLEANUP OAK RIDGE LLC",
+  "qid": "Q174769",
+  "label": "United",
+  "amount": 1222529352.13,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "United"
+ },
+ {
+  "uei": "FRJQGQHDX4J3",
+  "name": "L3 TECHNOLOGIES, INC.",
+  "qid": "Q1781428",
+  "label": "L3 Technologies",
+  "amount": 1183537269.25,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3 Technologies"
+ },
+ {
+  "uei": "V1TVADBWD4E9",
+  "name": "GENERAL DYNAMICS OTS (WILKES BARRE), LLC",
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "amount": 1181236411.23,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "General Dynamics"
+ },
+ {
+  "uei": "DD2QET4D27T3",
+  "name": "SIERRA NEVADA COMPANY, LLC",
+  "qid": "Q3483455",
+  "label": "Sierra Nevada",
+  "amount": 1143897540.49,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Sierra Nevada"
+ },
+ {
+  "uei": "LAJJQWA1PF31",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 1111748576.8,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "ZJEUBM5FYLQ2",
+  "name": "CARDINAL HEALTH 200, LLC",
+  "qid": "Q902397",
+  "label": "Cardinal Health",
+  "amount": 1106415309.92,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Cardinal Health"
+ },
+ {
+  "uei": "QKNTMFZFR6E9",
+  "name": "EXPRESS SCRIPTS INC",
+  "qid": "Q768231",
+  "label": "Express Scripts",
+  "amount": 1085607565.17,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Express Scripts"
+ },
+ {
+  "uei": "HPBTLPA2JR77",
+  "name": "MOTOR OIL (HELLAS) CORINTH REFINERIES S.A.",
+  "qid": "Q6918149",
+  "label": "Motor Oil",
+  "amount": 1080866222.81,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Motor Oil"
+ },
+ {
+  "uei": "HNN4F9JZWDY8",
+  "name": "PALANTIR USG INC",
+  "qid": "Q2047336",
+  "label": "Palantir",
+  "amount": 1032341633.73,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Palantir"
+ },
+ {
+  "uei": "TWVGJRMK6Z78",
+  "name": "BRASFIELD & GORRIE LLC",
+  "qid": "Q899038",
+  "label": "Brasfield & Gorrie",
+  "amount": 1028794065.34,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Brasfield & Gorrie"
+ },
+ {
+  "uei": "JJHCMK4NT5N3",
+  "name": "RESEARCH TRIANGLE INSTITUTE",
+  "qid": "Q7277844",
+  "label": "Research Triangle Institute",
+  "amount": 1024776056.3,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Research Triangle Institute"
+ },
+ {
+  "uei": "ECMMFNMSLXM7",
+  "name": "ERNST & YOUNG LLP",
+  "qid": "Q98525448",
+  "label": "Ernst & Young LLP",
+  "amount": 1002880706.14,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Ernst & Young LLP"
+ },
+ {
+  "uei": "C8VFSNKTMQB6",
+  "name": "WORLD WIDE TECHNOLOGY LLC",
+  "qid": "Q8036496",
+  "label": "World Wide Technology",
+  "amount": 994352198.37,
+  "method": "exact_label_or_alias",
+  "matched_variant": "World Wide Technology"
+ },
+ {
+  "uei": "L3G5SBQ2PLK5",
+  "name": "GEORGIA TECH APPLIED RESEARCH CORP",
+  "qid": "Q5547818",
+  "label": "Georgia Tech Applied Research Corporation",
+  "amount": 988317707.08,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Georgia Tech Applied Research Corporation"
+ },
+ {
+  "uei": "ZMBFGXHLGLM3",
+  "name": "BAE SYSTEMS MARITIME SOLUTIONS SAN DIEGO INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 955451917.92,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "LTMGBJ76B9D8",
+  "name": "APPLIED RESEARCH ASSOCIATES, INC.",
+  "qid": "Q30283909",
+  "label": "Applied Research Associates",
+  "amount": 932476780.51,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Applied Research Associates"
+ },
+ {
+  "uei": "Y6PYN1Q8UKY7",
+  "name": "AMTEC CORPORATION",
+  "qid": "Q3614717",
+  "label": "Amtec",
+  "amount": 914079869.48,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Amtec"
+ },
+ {
+  "uei": "GEYFS4D96R55",
+  "name": "VERIZON BUSINESS NETWORK SERVICES LLC",
+  "qid": "Q467752",
+  "label": "Verizon",
+  "amount": 895055496.17,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Verizon"
+ },
+ {
+  "uei": "JSTDGZNFP4A3",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 893590744.06,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "L7ZETMM4M9R3",
+  "name": "VIGOR MARINE LLC",
+  "qid": "Q7929000",
+  "label": "Vigor",
+  "amount": 892623518.16,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Vigor"
+ },
+ {
+  "uei": "J1FCJLK5LGU5",
+  "name": "METRO MACHINE CORP.",
+  "qid": "Q1145669",
+  "label": "Metro",
+  "amount": 883255147.12,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Metro"
+ },
+ {
+  "uei": "F125YU6SWK59",
+  "name": "BATTELLE MEMORIAL INSTITUTE",
+  "qid": "Q810911",
+  "label": "Battelle Memorial Institute",
+  "amount": 862091874.52,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Battelle Memorial Institute"
+ },
+ {
+  "uei": "F481BZWYCZA7",
+  "name": "TRIPLE CANOPY INC",
+  "qid": "Q2453960",
+  "label": "Triple Canopy",
+  "amount": 857447407.36,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Triple Canopy"
+ },
+ {
+  "uei": "LXKGXB75YKY6",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 849851414.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "LEM4ASHMJES5",
+  "name": "MARATHON PETROLEUM COMPANY LP",
+  "qid": "Q458363",
+  "label": "Marathon Petroleum",
+  "amount": 829860556.29,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Marathon Petroleum"
+ },
+ {
+  "uei": "LL8SH4DDJSK6",
+  "name": "AEVEX AEROSPACE, LLC",
+  "qid": "Q111684066",
+  "label": "Aevex Aerospace",
+  "amount": 828602512.02,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Aevex Aerospace"
+ },
+ {
+  "uei": "X38JVP4R72E1",
+  "name": "LEIDOS, INC.",
+  "qid": "Q502132",
+  "label": "Leidos",
+  "amount": 816704232.74,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Leidos"
+ },
+ {
+  "uei": "LH8RF2CKLWK5",
+  "name": "TEXTRON AVIATION INC",
+  "qid": "Q16985472",
+  "label": "Textron Aviation",
+  "amount": 812559003.87,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Textron Aviation"
+ },
+ {
+  "uei": "MNXKQ62J7AE8",
+  "name": "NELNET SERVICING LLC",
+  "qid": "Q6990264",
+  "label": "Nelnet",
+  "amount": 804591387.7,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Nelnet"
+ },
+ {
+  "uei": "C9C6HPQLL4A8",
+  "name": "CATERPILLAR INC",
+  "qid": "Q459965",
+  "label": "Caterpillar",
+  "amount": 798377586.57,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Caterpillar"
+ },
+ {
+  "uei": "MJENSFHZJP11",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 791478365.45,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "EUEVXMR5L7A3",
+  "name": "UNITED CONCORDIA COMPANIES, INC.",
+  "qid": "Q174769",
+  "label": "United",
+  "amount": 789843396.83,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "United"
+ },
+ {
+  "uei": "LKMMNBMPUNH7",
+  "name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+  "qid": "Q5531847",
+  "label": "General Dynamics Mission Systems",
+  "amount": 781294510.11,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Mission Systems"
+ },
+ {
+  "uei": "FH7ML8E9EWJ7",
+  "name": "DYNETICS, INC.",
+  "qid": "Q5319205",
+  "label": "Dynetics",
+  "amount": 772992205.67,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Dynetics"
+ },
+ {
+  "uei": "QM4EZDV15JL8",
+  "name": "L3HARRIS TECHNOLOGIES, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 770989428.51,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "NJVNVWQJMPA4",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 770017095.44,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "CKB5NJY4CQL3",
+  "name": "ATLAS AIR, INC.",
+  "qid": "Q757135",
+  "label": "Atlas Air",
+  "amount": 763085751.71,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Atlas Air"
+ },
+ {
+  "uei": "NUNVJJM2UYY1",
+  "name": "EMERGENT, LLC",
+  "qid": "Q142294300",
+  "label": "Emergent",
+  "amount": 758857762.08,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Emergent"
+ },
+ {
+  "uei": "LL86LYMYHK36",
+  "name": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 755786556.51,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "HLWWEH2CCXW5",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 746762517.98,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "PPVTFMDK1NN5",
+  "name": "DATA LINK SOLUTIONS LLC",
+  "qid": "Q3468796",
+  "label": "Data Link Solutions LLC",
+  "amount": 727201923.82,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Data Link Solutions LLC"
+ },
+ {
+  "uei": "X1JJYEW4HAN9",
+  "name": "FOUR LLC",
+  "qid": "Q102127993",
+  "label": "Four",
+  "amount": 725582225.86,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Four"
+ },
+ {
+  "uei": "KFN4YJH98D51",
+  "name": "LOCKHEED MARTIN CORP",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 717490775.11,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "LL22S1ELLY93",
+  "name": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
+  "qid": "Q5063092",
+  "label": "Lumen Technologies",
+  "amount": 703105090.01,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Lumen Technologies"
+ },
+ {
+  "uei": "GL5NPDBBRMC8",
+  "name": "ASAHI REFINING USA INC",
+  "qid": "Q720479",
+  "label": "Asahi",
+  "amount": 695256377.15,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Asahi"
+ },
+ {
+  "uei": "MFYCXCNW4WL5",
+  "name": "MAGELLAN FEDERAL, INC.",
+  "qid": "Q11766140",
+  "label": "Magellan",
+  "amount": 694034351.89,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Magellan"
+ },
+ {
+  "uei": "KDFTJG6RK5A8",
+  "name": "AIRBUS US SPACE & DEFENSE INC",
+  "qid": "Q2311",
+  "label": "Airbus",
+  "amount": 674843085.01,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Airbus"
+ },
+ {
+  "uei": "VJGEGN9GZM11",
+  "name": "L3 TECHNOLOGIES, INC.",
+  "qid": "Q1781428",
+  "label": "L3 Technologies",
+  "amount": 658916930.01,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3 Technologies"
+ },
+ {
+  "uei": "CM2HHAV628D5",
+  "name": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 656225571.91,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "LG6WVXVEEJN3",
+  "name": "L3 TECHNOLOGIES, INC.",
+  "qid": "Q1781428",
+  "label": "L3 Technologies",
+  "amount": 649073055.0,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3 Technologies"
+ },
+ {
+  "uei": "TVRYQ3N3B8H5",
+  "name": "GENERAL ATOMICS",
+  "qid": "Q1501547",
+  "label": "General Atomics",
+  "amount": 639295654.19,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Atomics"
+ },
+ {
+  "uei": "TRE8LWVNNXL3",
+  "name": "SYSTEMS PLANNING AND ANALYSIS, INC.",
+  "qid": "Q7663846",
+  "label": "Systems Planning and Analysis",
+  "amount": 627178386.04,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Systems Planning and Analysis"
+ },
+ {
+  "uei": "SWBKVD2EKUH7",
+  "name": "ROCKWELL COLLINS, INC.",
+  "qid": "Q461210",
+  "label": "Rockwell Collins",
+  "amount": 620745864.41,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Rockwell Collins"
+ },
+ {
+  "uei": "NVSLLHE5WCE5",
+  "name": "CONTI FEDERAL SERVICES, LLC",
+  "qid": "Q163241",
+  "label": "Conti",
+  "amount": 619641615.2,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Conti"
+ },
+ {
+  "uei": "DKL8RJPGE4R3",
+  "name": "AMERESCO INC",
+  "qid": "Q124723674",
+  "label": "Ameresco",
+  "amount": 617067719.82,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Ameresco"
+ },
+ {
+  "uei": "YNJNTZWVC3H6",
+  "name": "BAE SYSTEMS LAND & ARMAMENTS L.P.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 603286069.37,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "NVUWAFWQ57S5",
+  "name": "WESTAT, INC.",
+  "qid": "Q7987109",
+  "label": "Westat",
+  "amount": 588137998.94,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Westat"
+ },
+ {
+  "uei": "ED3FZHBD52V3",
+  "name": "WEEKS MARINE, INC.",
+  "qid": "Q7979537",
+  "label": "Weeks Marine",
+  "amount": 571097262.01,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Weeks Marine"
+ },
+ {
+  "uei": "VG33D4SQVLE3",
+  "name": "SODEXO MANAGEMENT INC.",
+  "qid": "Q1475554",
+  "label": "Sodexo",
+  "amount": 568535491.62,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Sodexo"
+ },
+ {
+  "uei": "MU3CM1145E44",
+  "name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+  "qid": "Q5531847",
+  "label": "General Dynamics Mission Systems",
+  "amount": 567606936.69,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Mission Systems"
+ },
+ {
+  "uei": "XM8ZJ6ML9CW7",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 562595092.45,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "MDQKF8LKF232",
+  "name": "BOLLINGER MISSISSIPPI SHIPBUILDING, LLC",
+  "qid": "Q29093553",
+  "label": "Bollinger Mississippi Shipbuilding",
+  "amount": 561770030.65,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Bollinger Mississippi Shipbuilding"
+ },
+ {
+  "uei": "NQEWN6C1LSU5",
+  "name": "AMAZON WEB SERVICES, INC.",
+  "qid": "Q456157",
+  "label": "Amazon Web Services",
+  "amount": 560368277.5,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Amazon Web Services"
+ },
+ {
+  "uei": "XYUMJHQ1LJV5",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 556858860.36,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "KC87NGP2E9N7",
+  "name": "HENSEL PHELPS CONSTRUCTION CO.",
+  "qid": "Q14754706",
+  "label": "Hensel Phelps Construction",
+  "amount": 547323795.0,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Hensel Phelps Construction"
+ },
+ {
+  "uei": "YF8QFWJLNBV8",
+  "name": "UNITED PARCEL SERVICE CO.",
+  "qid": "Q155026",
+  "label": "United Parcel Service",
+  "amount": 542982706.62,
+  "method": "exact_label_or_alias",
+  "matched_variant": "United Parcel Service"
+ },
+ {
+  "uei": "CJZ8EW1Q7JJ6",
+  "name": "A-MARK PRECIOUS METALS, INC.",
+  "qid": "Q30647067",
+  "label": "A-Mark Precious Metals",
+  "amount": 537727306.02,
+  "method": "exact_label_or_alias",
+  "matched_variant": "A-Mark Precious Metals"
+ },
+ {
+  "uei": "HDHVQ4EF8A89",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 534849899.06,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "PB11V1KH3KV4",
+  "name": "SOUTHWEST RESEARCH INSTITUTE",
+  "qid": "Q1509357",
+  "label": "Southwest Research Institute",
+  "amount": 531664198.89,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Southwest Research Institute"
+ },
+ {
+  "uei": "FSY4LVSBGWB7",
+  "name": "PALANTIR TECHNOLOGIES INC.",
+  "qid": "Q2047336",
+  "label": "Palantir Technologies",
+  "amount": 529422460.38,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Palantir Technologies"
+ },
+ {
+  "uei": "JM98J68UPRK1",
+  "name": "INSTITUTE FOR DEFENSE ANALYSES",
+  "qid": "Q1665138",
+  "label": "Institute for Defense Analyses",
+  "amount": 517557528.05,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Institute for Defense Analyses"
+ },
+ {
+  "uei": "KNZUXDQ8C9S4",
+  "name": "BEYOND NEW HORIZONS, LLC",
+  "qid": "Q18205509",
+  "label": "Beyond",
+  "amount": 513241227.39,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Beyond"
+ },
+ {
+  "uei": "E6J8JNNJ6AA5",
+  "name": "RANGE GENERATION NEXT LLC",
+  "qid": "Q113701635",
+  "label": "Range Generation Next",
+  "amount": 511240137.04,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Range Generation Next"
+ },
+ {
+  "uei": "GPYDJ1NKULS8",
+  "name": "HENSEL PHELPS CONSTRUCTION CO",
+  "qid": "Q14754706",
+  "label": "Hensel Phelps Construction",
+  "amount": 488191664.23,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Hensel Phelps Construction"
+ },
+ {
+  "uei": "UK8HWZTN2QG3",
+  "name": "INMARSAT GOVERNMENT, INC.",
+  "qid": "Q827927",
+  "label": "Inmarsat",
+  "amount": 475308120.75,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Inmarsat"
+ },
+ {
+  "uei": "KHUUB19KDMA3",
+  "name": "APPLIED RESEARCH SOLUTIONS, INC.",
+  "qid": "Q11284742",
+  "label": "Applied",
+  "amount": 475068122.27,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Applied"
+ },
+ {
+  "uei": "C9S1NLQ67626",
+  "name": "ABT GLOBAL LLC",
+  "qid": "Q30281397",
+  "label": "Abt Global",
+  "amount": 472581088.62,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Abt Global"
+ },
+ {
+  "uei": "D6BENLPTJ8H6",
+  "name": "GENERAL DYNAMICS ORDNANCE & TACTICAL SYSTEMS, INC.",
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "amount": 472019596.38,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "General Dynamics"
+ },
+ {
+  "uei": "DX7AU4JMLPC7",
+  "name": "TYSON FOODS INC.",
+  "qid": "Q1325987",
+  "label": "Tyson Foods",
+  "amount": 465443501.98,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Tyson Foods"
+ },
+ {
+  "uei": "YULKFV81TEL3",
+  "name": "BAE SYSTEMS GCS INTERNATIONAL LIMITED",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 458037595.06,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "LHJPD6T16EV9",
+  "name": "L3HARRIS TECHNOLOGIES, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 456465684.52,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "JC42EBJ5NFJ1",
+  "name": "HAMILTON SUNDSTRAND CORPORATION",
+  "qid": "Q17067885",
+  "label": "Hamilton Sundstrand",
+  "amount": 453556491.17,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Hamilton Sundstrand"
+ },
+ {
+  "uei": "HZYTJENLLM81",
+  "name": "US FOODS INC",
+  "qid": "Q1668265",
+  "label": "US Foods",
+  "amount": 452640291.18,
+  "method": "exact_label_or_alias",
+  "matched_variant": "US Foods"
+ },
+ {
+  "uei": "LA5LXK1PHJB5",
+  "name": "HENSEL PHELPS CONSTRUCTION CO",
+  "qid": "Q14754706",
+  "label": "Hensel Phelps Construction",
+  "amount": 451763691.37,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Hensel Phelps Construction"
+ },
+ {
+  "uei": "HNK6ED5J3BN9",
+  "name": "INTREPID LLC",
+  "qid": "Q72476037",
+  "label": "Intrepid",
+  "amount": 448483200.01,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Intrepid"
+ },
+ {
+  "uei": "LFD2YFMZJ1J3",
+  "name": "JOHNSON CONTROLS BUILDING AUTOMATION SYSTEMS, LLC",
+  "qid": "Q667865",
+  "label": "Johnson Controls",
+  "amount": 447770016.45,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Johnson Controls"
+ },
+ {
+  "uei": "ERMDZBE4J8Q9",
+  "name": "BAE SYSTEMS MARITIME SOLUTIONS NORFOLK INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 443434728.56,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "GHHZCMTGD6J4",
+  "name": "COINS 'N THINGS, INC.",
+  "qid": "Q5141597",
+  "label": "Coins 'N Things",
+  "amount": 431999386.78,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Coins 'N Things"
+ },
+ {
+  "uei": "V62NC51F7YV1",
+  "name": "UNIVERSITY OF DAYTON",
+  "qid": "Q2092392",
+  "label": "University of Dayton",
+  "amount": 429509551.68,
+  "method": "exact_label_or_alias",
+  "matched_variant": "University of Dayton"
+ },
+ {
+  "uei": "TXEQENSNT3N3",
+  "name": "THE TORONTO-DOMINION BANK",
+  "qid": "Q1194832",
+  "label": "Toronto-Dominion Bank",
+  "amount": 426375808.12,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Toronto-Dominion Bank"
+ },
+ {
+  "uei": "YY46Q97AEZA8",
+  "name": "THE RAND CORPORATION",
+  "qid": "Q861141",
+  "label": "RAND",
+  "amount": 425659616.87,
+  "method": "exact_label_or_alias",
+  "matched_variant": "RAND"
+ },
+ {
+  "uei": "VAYJNMM2KBE5",
+  "name": "GRANITE CONSTRUCTION COMPANY",
+  "qid": "Q5595849",
+  "label": "Granite Construction",
+  "amount": 424872895.82,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Granite Construction"
+ },
+ {
+  "uei": "NQCCULJZFY29",
+  "name": "VERTEX MODERNIZATION AND SUSTAINMENT LLC",
+  "qid": "Q2744099",
+  "label": "Vertex",
+  "amount": 423926995.89,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Vertex"
+ },
+ {
+  "uei": "LFMMBZEMM2X3",
+  "name": "RELIANCE TEST & TECHNOLOGY, LLC",
+  "qid": "Q908931",
+  "label": "Reliance",
+  "amount": 423378021.84,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Reliance"
+ },
+ {
+  "uei": "Z6N1LJ2RD6E3",
+  "name": "SEQIRUS INC",
+  "qid": "Q98711891",
+  "label": "Seqirus",
+  "amount": 423325949.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Seqirus"
+ },
+ {
+  "uei": "XLPYCXG31TV7",
+  "name": "BAE SYSTEMS ORDNANCE SYSTEMS INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 422651766.87,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "H42MN1TYJ257",
+  "name": "L3HARRIS FUZING AND ORDNANCE SYSTEMS, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris",
+  "amount": 421201040.53,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "L3Harris"
+ },
+ {
+  "uei": "MST2Z1EG1HV7",
+  "name": "OASIS SYSTEMS, LLC",
+  "qid": "Q28224222",
+  "label": "Oasis Systems",
+  "amount": 420531975.71,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Oasis Systems"
+ },
+ {
+  "uei": "C8ZLJ61YJ528",
+  "name": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+  "qid": "Q125453716",
+  "label": "BAE Systems Space & Mission Systems",
+  "amount": 417092141.55,
+  "method": "exact_label_or_alias",
+  "matched_variant": "BAE Systems Space & Mission Systems"
+ },
+ {
+  "uei": "KFMJVLKNLZ75",
+  "name": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+  "qid": "Q81230",
+  "label": "Siemens",
+  "amount": 393586508.31,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Siemens"
+ },
+ {
+  "uei": "HBCXZGZJ83M4",
+  "name": "ALLIANT TECHSYSTEMS OPERATIONS LLC",
+  "qid": "Q238765",
+  "label": "Alliant Techsystems",
+  "amount": 388594002.7,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Alliant Techsystems"
+ },
+ {
+  "uei": "Z9B5HQ9HSTM5",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 378604408.54,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "NJ1YPQXQG7U5",
+  "name": "THE TRUSTEES OF PRINCETON UNIVERSITY",
+  "qid": "Q7848211",
+  "label": "Trustees of Princeton University",
+  "amount": 377229360.51,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Trustees of Princeton University"
+ },
+ {
+  "uei": "WJNDL3EZ9343",
+  "name": "GENERAL DYNAMICS GLOBAL FORCE, LLC",
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "amount": 375717593.67,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "General Dynamics"
+ },
+ {
+  "uei": "PC1AM3TAQXD8",
+  "name": "FAMILY ENDEAVORS, INC.",
+  "qid": "Q85759263",
+  "label": "Family Endeavors",
+  "amount": 373450417.29,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Family Endeavors"
+ },
+ {
+  "uei": "LMRMKLLL3LG5",
+  "name": "TETRA TECH, INC.",
+  "qid": "Q7706196",
+  "label": "Tetra Tech",
+  "amount": 369896119.72,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Tetra Tech"
+ },
+ {
+  "uei": "PFGVR4NPLNB2",
+  "name": "BAE SYSTEMS ORDNANCE SYSTEMS INC",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 369174971.59,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "D2WABKK2LYX4",
+  "name": "BAVARIAN NORDIC A/S",
+  "qid": "Q812002",
+  "label": "Bavarian Nordic A/S",
+  "amount": 366441333.0,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Bavarian Nordic A/S"
+ },
+ {
+  "uei": "HFK9V1G2B513",
+  "name": "MOTOROLA SOLUTIONS, INC.",
+  "qid": "Q634815",
+  "label": "Motorola Solutions",
+  "amount": 362414962.19,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Motorola Solutions"
+ },
+ {
+  "uei": "NGABP44KQF33",
+  "name": "GULFSTREAM AEROSPACE CORPORATION",
+  "qid": "Q1554299",
+  "label": "Gulfstream Aerospace",
+  "amount": 357930940.29,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Gulfstream Aerospace"
+ },
+ {
+  "uei": "N4GVXK9MVN18",
+  "name": "CRANE & CO., INC.",
+  "qid": "Q136255905",
+  "label": "Crane & Company",
+  "amount": 357116495.42,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Crane & Company"
+ },
+ {
+  "uei": "CK77N4SCAJD3",
+  "name": "CELLCO PARTNERSHIP",
+  "qid": "Q919641",
+  "label": "Cellco Partnership",
+  "amount": 348107463.66,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Cellco Partnership"
+ },
+ {
+  "uei": "HNNUJXHSXGU3",
+  "name": "THALES DEFENSE & SECURITY INC",
+  "qid": "Q3519457",
+  "label": "Thales Defense & Security",
+  "amount": 339041295.67,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Thales Defense & Security"
+ },
+ {
+  "uei": "D93YKLC3MK67",
+  "name": "GENERAL DYNAMICS ONE SOURCE LLC",
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "amount": 337452890.33,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "General Dynamics"
+ },
+ {
+  "uei": "PLF5D1ZJDQ63",
+  "name": "BALFOUR BEATTY CONSTRUCTION, LLC",
+  "qid": "Q4850748",
+  "label": "Balfour Beatty Construction",
+  "amount": 337408008.54,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Balfour Beatty Construction"
+ },
+ {
+  "uei": "T41NB3MDAPZ6",
+  "name": "PHILIPS NORTH AMERICA LLC",
+  "qid": "Q170416",
+  "label": "Philips",
+  "amount": 334773737.69,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Philips"
+ },
+ {
+  "uei": "JZNWHLVKADJ9",
+  "name": "GOODRICH CORPORATION",
+  "qid": "Q1537591",
+  "label": "Goodrich Corporation",
+  "amount": 332486880.61,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Goodrich Corporation"
+ },
+ {
+  "uei": "SNJ8YY61GB95",
+  "name": "TEXTRON SYSTEMS CORPORATION",
+  "qid": "Q2140315",
+  "label": "Textron",
+  "amount": 331933991.06,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Textron"
+ },
+ {
+  "uei": "ENMFLGV87MS4",
+  "name": "L3HARRIS TECHNOLOGIES, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 329817412.77,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "NWJXD3EE75U7",
+  "name": "GOODRICH CORPORATION",
+  "qid": "Q1537591",
+  "label": "Goodrich Corporation",
+  "amount": 329734039.14,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Goodrich Corporation"
+ },
+ {
+  "uei": "SVHJHMJH65S8",
+  "name": "ULTRA ELECTRONICS OCEAN SYSTEMS INC.",
+  "qid": "Q7880445",
+  "label": "Ultra Electronics",
+  "amount": 326811988.67,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Ultra Electronics"
+ },
+ {
+  "uei": "H91LD1GY6JN5",
+  "name": "BOEING SIKORSKY AIRCRAFT SUPPORT, LLC",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 326485529.38,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "R2VGJTEMCNL5",
+  "name": "SIEMENS GOVERNMENT TECHNOLOGIES INC",
+  "qid": "Q81230",
+  "label": "Siemens",
+  "amount": 323856160.52,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Siemens"
+ },
+ {
+  "uei": "MPYFY5UMSDP4",
+  "name": "NATIONAL OPINION RESEARCH CENTER",
+  "qid": "Q6974659",
+  "label": "National Opinion Research Center",
+  "amount": 322908938.81,
+  "method": "exact_label_or_alias",
+  "matched_variant": "National Opinion Research Center"
+ },
+ {
+  "uei": "C8GANE5B4W83",
+  "name": "COVENANT AVIATION SECURITY, LLC",
+  "qid": "Q5178972",
+  "label": "Covenant Aviation Security",
+  "amount": 321357509.73,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Covenant Aviation Security"
+ },
+ {
+  "uei": "EG1ZHLSHZW14",
+  "name": "CONTINENTAL MARITIME OF SAN DIEGO, LLC",
+  "qid": "Q174769",
+  "label": "Continental",
+  "amount": 319250216.11,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Continental"
+ },
+ {
+  "uei": "NY98VECEW8H6",
+  "name": "TECHNOLOGY SERVICE CORP",
+  "qid": "Q18393282",
+  "label": "Technology Service Corporation",
+  "amount": 316853325.96,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Technology Service Corporation"
+ },
+ {
+  "uei": "JT4FKJQPH454",
+  "name": "LOC PERFORMANCE PRODUCTS LLC",
+  "qid": "Q64141944",
+  "label": "Loc Performance Products",
+  "amount": 315022801.4,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Loc Performance Products"
+ },
+ {
+  "uei": "JYAPS9B2MKE9",
+  "name": "L3HARRIS INTERSTATE ELECTRONICS CORPORATION",
+  "qid": "Q30291091",
+  "label": "L3Harris",
+  "amount": 314757478.54,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "L3Harris"
+ },
+ {
+  "uei": "LHYAP8Y7N4M3",
+  "name": "AIRBORNE TACTICAL ADVANTAGE CO LLC",
+  "qid": "Q20313005",
+  "label": "Airborne Tactical Advantage Company",
+  "amount": 310095049.44,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Airborne Tactical Advantage Company"
+ },
+ {
+  "uei": "CYKLKH72LLJ5",
+  "name": "MAERSK LINE, LIMITED",
+  "qid": "Q18224",
+  "label": "Maersk",
+  "amount": 307286078.94,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Maersk"
+ },
+ {
+  "uei": "VRAASTY11EA3",
+  "name": "FAMILY HEALTH INTERNATIONAL",
+  "qid": "Q5433149",
+  "label": "Family Health International",
+  "amount": 305081475.92,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Family Health International"
+ },
+ {
+  "uei": "Y3FCQR7FW2E1",
+  "name": "KELLY SERVICES, INC.",
+  "qid": "Q1538585",
+  "label": "Kelly Services",
+  "amount": 303866499.89,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Kelly Services"
+ },
+ {
+  "uei": "LDUJLC79HNK5",
+  "name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+  "qid": "Q5531847",
+  "label": "General Dynamics Mission Systems",
+  "amount": 303791007.48,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Mission Systems"
+ },
+ {
+  "uei": "XXK5EKS9W2J4",
+  "name": "ALSALAM AEROSPACE INDUSTRIES COMPANY",
+  "qid": "Q7188614",
+  "label": "Alsalam Aerospace Industries",
+  "amount": 298557403.06,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Alsalam Aerospace Industries"
+ },
+ {
+  "uei": "G4P3TF8PFH73",
+  "name": "CARNEGIE MELLON UNIVERSITY",
+  "qid": "Q190080",
+  "label": "Carnegie Mellon University",
+  "amount": 298057284.71,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Carnegie Mellon University"
+ },
+ {
+  "uei": "WUK9A5UR33S7",
+  "name": "ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE, INC.",
+  "qid": "Q14875144",
+  "label": "Environmental Systems Research Institute",
+  "amount": 298015194.63,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Environmental Systems Research Institute"
+ },
+ {
+  "uei": "SGJJAR598G87",
+  "name": "US FOODS INC",
+  "qid": "Q1668265",
+  "label": "US Foods",
+  "amount": 295770883.21,
+  "method": "exact_label_or_alias",
+  "matched_variant": "US Foods"
+ },
+ {
+  "uei": "QDHNQJ9FHJW1",
+  "name": "UNITED CAPITAL INVESTMENTS GROUP, INC.",
+  "qid": "Q174769",
+  "label": "United",
+  "amount": 291567777.59,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "United"
+ },
+ {
+  "uei": "LJNNGDV77Y98",
+  "name": "ALVOGEN, INC.",
+  "qid": "Q48731200",
+  "label": "Alvogen",
+  "amount": 284782037.9,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Alvogen"
+ },
+ {
+  "uei": "WEBHVDKSC4T5",
+  "name": "JACOBS PROJECT MANAGEMENT CO.",
+  "qid": "Q3157622",
+  "label": "Jacobs",
+  "amount": 280139172.33,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Jacobs"
+ },
+ {
+  "uei": "QZ9NQ1EM31T3",
+  "name": "GENTEX CORPORATION",
+  "qid": "Q5533602",
+  "label": "Gentex",
+  "amount": 279038166.89,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Gentex"
+ },
+ {
+  "uei": "XYJXY3CL7K87",
+  "name": "GSD&M LLC",
+  "qid": "Q5514544",
+  "label": "GSD&M",
+  "amount": 275878695.29,
+  "method": "exact_label_or_alias",
+  "matched_variant": "GSD&M"
+ },
+ {
+  "uei": "PHJHM5MZKMN5",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 274820106.8,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "U23DM4ULNLS3",
+  "name": "BAE SYSTEMS MARITIME SOLUTIONS JACKSONVILLE LLC",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 274159687.03,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "SF2NA13BJQU4",
+  "name": "WUNDERMAN THOMPSON LLC",
+  "qid": "Q1138662",
+  "label": "Wunderman Thompson",
+  "amount": 269913463.02,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Wunderman Thompson"
+ },
+ {
+  "uei": "DTSXKA2BGMD9",
+  "name": "CUMMINS INC.",
+  "qid": "Q173476",
+  "label": "Cummins",
+  "amount": 267426947.78,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Cummins"
+ },
+ {
+  "uei": "Y5U3BSK2G389",
+  "name": "ACQUISITION LOGISTICS LLC",
+  "qid": "Q138568273",
+  "label": "Acquisition Logistics",
+  "amount": 267368185.18,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Acquisition Logistics"
+ },
+ {
+  "uei": "WAXDQTVKGQE8",
+  "name": "AXIOM SPACE INC",
+  "qid": "Q48815838",
+  "label": "Axiom Space",
+  "amount": 264540349.77,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Axiom Space"
+ },
+ {
+  "uei": "FMHCHFPKMLZ4",
+  "name": "POTOMAC ELECTRIC POWER CO",
+  "qid": "Q7166207",
+  "label": "Potomac Electric Power Co",
+  "amount": 260236197.19,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Potomac Electric Power Co"
+ },
+ {
+  "uei": "NPTBVK49FNB3",
+  "name": "LOCKHEED MARTIN CORPORATION",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 254307684.94,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "CFALLJBGZ697",
+  "name": "GARTNER, INC.",
+  "qid": "Q174198",
+  "label": "Gartner",
+  "amount": 252982750.58,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Gartner"
+ },
+ {
+  "uei": "RXNUR4G46NG3",
+  "name": "JOHNSON CONTROLS GOVERNMENT SYSTEMS, LLC",
+  "qid": "Q667865",
+  "label": "Johnson Controls",
+  "amount": 247429475.33,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Johnson Controls"
+ },
+ {
+  "uei": "LUDNH5K4XQU9",
+  "name": "AKIMA GLOBAL SERVICES, LLC",
+  "qid": "Q135932207",
+  "label": "Akima Global Services",
+  "amount": 243924977.15,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Akima Global Services"
+ },
+ {
+  "uei": "JZCFGJQG7A57",
+  "name": "BAE SYSTEMS LAND & ARMAMENTS L.P.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 243516546.6,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "H1C4ZVECADM6",
+  "name": "THE BOEING COMPANY",
+  "qid": "Q66",
+  "label": "Boeing",
+  "amount": 242876145.07,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Boeing"
+ },
+ {
+  "uei": "TCEDUGT1CK76",
+  "name": "GENERAL DYNAMICS ORDNANCE & TACTICAL SYSTEMS, INC.",
+  "qid": "Q502940",
+  "label": "General Dynamics",
+  "amount": 242356396.86,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "General Dynamics"
+ },
+ {
+  "uei": "LBB8AYRX1F85",
+  "name": "AIR PRODUCTS AND CHEMICALS, INC",
+  "qid": "Q407744",
+  "label": "Air Products & Chemicals",
+  "amount": 240238833.05,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Air Products & Chemicals"
+ },
+ {
+  "uei": "E72DMVYSLFN6",
+  "name": "LIBERTY GLOBAL LOGISTICS LLC",
+  "qid": "Q571779",
+  "label": "Liberty Global",
+  "amount": 238436409.14,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Liberty Global"
+ },
+ {
+  "uei": "SLD5KEGGLLZ3",
+  "name": "JOHNSON CONTROLS NAVY SYSTEMS, LLC",
+  "qid": "Q667865",
+  "label": "Johnson Controls",
+  "amount": 236852373.48,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Johnson Controls"
+ },
+ {
+  "uei": "N7MEWB7D97U1",
+  "name": "METRO MACHINE CORP",
+  "qid": "Q1145669",
+  "label": "Metro",
+  "amount": 234743765.74,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Metro"
+ },
+ {
+  "uei": "LWM1FFQ935S8",
+  "name": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 233376043.76,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "VA1WWN5RAG77",
+  "name": "LOCKHEED MARTIN SERVICES, LLC",
+  "qid": "Q7240",
+  "label": "Lockheed Martin",
+  "amount": 233196807.24,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Lockheed Martin"
+ },
+ {
+  "uei": "DK97RBJXMKF3",
+  "name": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 221379288.79,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "JY5SWCCPG5L7",
+  "name": "EPSILON INC",
+  "qid": "Q30254507",
+  "label": "Epsilon",
+  "amount": 221348582.43,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Epsilon"
+ },
+ {
+  "uei": "XPGNQMXHP493",
+  "name": "AMGEN USA INC",
+  "qid": "Q470517",
+  "label": "Amgen",
+  "amount": 219848813.45,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Amgen"
+ },
+ {
+  "uei": "JFSULRKLVCB9",
+  "name": "SAPIENT GOVERNMENT SERVICES, INC.",
+  "qid": "Q1602881",
+  "label": "Sapient",
+  "amount": 219686606.63,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Sapient"
+ },
+ {
+  "uei": "MKM2UNBJVD95",
+  "name": "HHI CORPORATION",
+  "qid": "Q13156615",
+  "label": "HHI",
+  "amount": 217794954.97,
+  "method": "exact_label_or_alias",
+  "matched_variant": "HHI"
+ },
+ {
+  "uei": "WMKXMDJFSXA7",
+  "name": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 216931457.42,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "R1BYK4E3LAX7",
+  "name": "THE LANE CONSTRUCTION CORPORATION",
+  "qid": "Q124833043",
+  "label": "Lane Construction",
+  "amount": 216495157.97,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Lane Construction"
+ },
+ {
+  "uei": "V6ESJZM8JVU7",
+  "name": "OTICON, INC",
+  "qid": "Q509616",
+  "label": "Oticon",
+  "amount": 211836955.52,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Oticon"
+ },
+ {
+  "uei": "URLHLRNCAU75",
+  "name": "AMERICAN MEDICAL RESPONSE, INC.",
+  "qid": "Q3614084",
+  "label": "American Medical Response",
+  "amount": 211510667.72,
+  "method": "exact_label_or_alias",
+  "matched_variant": "American Medical Response"
+ },
+ {
+  "uei": "XQK3GTZJ6464",
+  "name": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 211496957.9,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "ZBFQB8SDHTN9",
+  "name": "AMERICAN PRESIDENT LINES, LLC",
+  "qid": "Q466438",
+  "label": "American President Lines",
+  "amount": 211282244.24,
+  "method": "exact_label_or_alias",
+  "matched_variant": "American President Lines"
+ },
+ {
+  "uei": "C43DLCSKXGM8",
+  "name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
+  "qid": "Q139354662",
+  "label": "Global Connections",
+  "amount": 208792057.79,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Global Connections"
+ },
+ {
+  "uei": "P7SFAJZ6M9J6",
+  "name": "FRONTIER TECHNOLOGY INC",
+  "qid": "Q2974454",
+  "label": "Frontier",
+  "amount": 206766870.01,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Frontier"
+ },
+ {
+  "uei": "MFA2CSSMMA35",
+  "name": "UNIVERSAL PROTECTION SERVICE, LIMITED PARTNERSHIP",
+  "qid": "Q2866046",
+  "label": "Universal",
+  "amount": 203802569.35,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Universal"
+ },
+ {
+  "uei": "GRXJZ31K6LN9",
+  "name": "DONJON MARINE CO., LLC",
+  "qid": "Q125212100",
+  "label": "Donjon Marine",
+  "amount": 202884016.44,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Donjon Marine"
+ },
+ {
+  "uei": "CBQZMN7QV9N5",
+  "name": "ALLISON TRANSMISSION INC",
+  "qid": "Q2036530",
+  "label": "Allison Transmission",
+  "amount": 202139559.93,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Allison Transmission"
+ },
+ {
+  "uei": "EEN8SHG8AAC7",
+  "name": "ALABAMA SHIPYARD LLC",
+  "qid": "Q2956387",
+  "label": "Alabama Shipyard",
+  "amount": 201507326.29,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Alabama Shipyard"
+ },
+ {
+  "uei": "NJ2RRT5BMCX1",
+  "name": "VIGOR WORKS LLC",
+  "qid": "Q7929000",
+  "label": "Vigor",
+  "amount": 200053792.73,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Vigor"
+ },
+ {
+  "uei": "CDKRUNL7D419",
+  "name": "ATLAS TECHNOLOGIES, INC.",
+  "qid": "Q109499860",
+  "label": "Atlas Technologies",
+  "amount": 198234882.46,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Atlas Technologies"
+ },
+ {
+  "uei": "HDMBNDVCLYJ7",
+  "name": "JACOBS GOVERNMENT SERVICES COMPANY",
+  "qid": "Q3157622",
+  "label": "Jacobs",
+  "amount": 197387007.76,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Jacobs"
+ },
+ {
+  "uei": "UCDDUN6A6S17",
+  "name": "RAPISCAN SYSTEMS INC",
+  "qid": "Q7294272",
+  "label": "Rapiscan Systems",
+  "amount": 196112809.66,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Rapiscan Systems"
+ },
+ {
+  "uei": "UJN1EN56WZ66",
+  "name": "TETRA TECH ES, INC.",
+  "qid": "Q7706196",
+  "label": "Tetra Tech",
+  "amount": 192584928.46,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Tetra Tech"
+ },
+ {
+  "uei": "HP2DYZCF2JN4",
+  "name": "ALON USA, LP",
+  "qid": "Q2839213",
+  "label": "Alon USA",
+  "amount": 192373180.64,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Alon USA"
+ },
+ {
+  "uei": "C2D2FF6XKDG1",
+  "name": "MACK DEFENSE LLC",
+  "qid": "Q131428422",
+  "label": "Mack Defense",
+  "amount": 191792295.74,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Mack Defense"
+ },
+ {
+  "uei": "DBD6KDKXWN65",
+  "name": "ENVIRONMENTAL QUALITY MANAGEMENT, INC",
+  "qid": "Q5381160",
+  "label": "Environmental Quality Management",
+  "amount": 191362708.98,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Environmental Quality Management"
+ },
+ {
+  "uei": "VHLHREH8Y7R4",
+  "name": "ARD, INC.",
+  "qid": "Q64143473",
+  "label": "ARD",
+  "amount": 190635450.49,
+  "method": "exact_label_or_alias",
+  "matched_variant": "ARD"
+ },
+ {
+  "uei": "QWQYJDNHA561",
+  "name": "L3HARRIS TECHNOLOGIES, INC.",
+  "qid": "Q30291091",
+  "label": "L3Harris Technologies",
+  "amount": 187811799.59,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3Harris Technologies"
+ },
+ {
+  "uei": "XRAHUDHM3768",
+  "name": "HUSKY MARKETING AND SUPPLY COMPANY",
+  "qid": "Q702049",
+  "label": "Husky",
+  "amount": 182736621.66,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Husky"
+ },
+ {
+  "uei": "ZXDYDNNDUX23",
+  "name": "SUNOCO, LLC",
+  "qid": "Q1423218",
+  "label": "Sunoco",
+  "amount": 181566036.78,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Sunoco"
+ },
+ {
+  "uei": "W6HQTMWB9Q28",
+  "name": "CEPHEID",
+  "qid": "Q15964713",
+  "label": "Cepheid",
+  "amount": 180835131.39,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Cepheid"
+ },
+ {
+  "uei": "TBW7MGPYURM7",
+  "name": "AXON ENTERPRISE, INC.",
+  "qid": "Q690604",
+  "label": "Axon Enterprise",
+  "amount": 180225091.46,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Axon Enterprise"
+ },
+ {
+  "uei": "HA3UFSU8FN75",
+  "name": "L3 TECHNOLOGIES, INC.",
+  "qid": "Q1781428",
+  "label": "L3 Technologies",
+  "amount": 179877907.85,
+  "method": "exact_label_or_alias",
+  "matched_variant": "L3 Technologies"
+ },
+ {
+  "uei": "XHYCN585XJH4",
+  "name": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
+  "qid": "Q739416",
+  "label": "BAE Systems",
+  "amount": 179853097.1,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "BAE Systems"
+ },
+ {
+  "uei": "KAAVJRR2JGW9",
+  "name": "GOODWILL INDUSTRIES OF SOUTHEASTERN WISCONSIN, INC.",
+  "qid": "Q54624107",
+  "label": "Goodwill Industries of Southeastern Wisconsin",
+  "amount": 178255645.44,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Goodwill Industries of Southeastern Wisconsin"
+ },
+ {
+  "uei": "Q7YGUF7AVHZ4",
+  "name": "ROBINSON AVIATION (RVA), INC.",
+  "qid": "Q19731380",
+  "label": "Robinson",
+  "amount": 175276666.16,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Robinson"
+ },
+ {
+  "uei": "RZUVNJBJ3LC3",
+  "name": "ALLIANT TECHSYSTEMS OPERATIONS LLC",
+  "qid": "Q238765",
+  "label": "Alliant Techsystems",
+  "amount": 174625285.58,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Alliant Techsystems"
+ },
+ {
+  "uei": "Z2L7LVNEAPC3",
+  "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY INC.",
+  "qid": "Q130724592",
+  "label": "General Dynamics Information Technology",
+  "amount": 173701939.1,
+  "method": "exact_label_or_alias",
+  "matched_variant": "General Dynamics Information Technology"
+ },
+ {
+  "uei": "KZ9MPMDLR5R4",
+  "name": "PARSONS GOVERNMENT SERVICES INC",
+  "qid": "Q3896512",
+  "label": "Parsons",
+  "amount": 173165147.83,
+  "method": "prefix_rollup_listed_parent",
+  "matched_variant": "Parsons"
+ },
+ {
+  "uei": "NBQCBJ6FXBU4",
+  "name": "THE EMMES COMPANY, LLC",
+  "qid": "Q30253352",
+  "label": "Emmes Corporation",
+  "amount": 172794276.48,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Emmes Corporation"
+ },
+ {
+  "uei": "ZVWVT75MM888",
+  "name": "KUWAIT PETROLEUM CORPORATION",
+  "qid": "Q1634762",
+  "label": "Kuwait Petroleum Corporation",
+  "amount": 171609642.01,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Kuwait Petroleum Corporation"
+ },
+ {
+  "uei": "QXMUHJ7XTF89",
+  "name": "INSITU, INC.",
+  "qid": "Q6038180",
+  "label": "Insitu",
+  "amount": 169933527.94,
+  "method": "exact_label_or_alias",
+  "matched_variant": "Insitu"
+ }
+]

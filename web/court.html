@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twelve Angry Models — a Relate courtroom</title>
+<link rel="icon" href="data:,">
+<script src="vendor/vis-network@9.1.9/vis-network.min.js"></script>
+<style>
+  :root{
+    /* Swiss International, oxblood — matches docs/deck */
+    --wood-1:#f7f5f0; --wood-2:#f7f5f0; --panel:#ffffff; --panel-edge:#0a0a0a;
+    --gold:#8b1e1e; --gold-dim:#8b1e1e; --parchment:#0a0a0a; --parchment-dim:#4a4a4a;
+    --red:#8b1e1e; --red-deep:#8b1e1e; --green:#1f5f2c; --green-deep:#1f5f2c;
+    --serif:"Inter Tight","Inter",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    --display:Georgia,"Times New Roman",serif;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--serif); color:var(--parchment); min-height:100vh;
+    background:
+      radial-gradient(1200px 500px at 50% -80px, rgba(212,175,55,.10), transparent 60%),
+      repeating-linear-gradient(90deg, rgba(0,0,0,.16) 0 3px, transparent 3px 9px, rgba(255,255,255,.012) 9px 11px),
+      linear-gradient(180deg, var(--wood-2), var(--wood-1) 55%, #120b05);
+    background-attachment:fixed;
+  }
+  #app{max-width:1500px;margin:0 auto;padding:18px 20px 30px}
+  .panel{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(0,0,0,.22)), var(--panel);
+    border:1px solid var(--panel-edge); border-radius:10px; box-shadow:0 6px 24px rgba(0,0,0,.45)}
+
+  /* ---------- header ---------- */
+  .marquee{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:center;
+    border-bottom:1px solid rgba(212,175,55,.35);padding-bottom:8px;margin-bottom:12px;text-align:center}
+  .marquee .title{font-size:clamp(15px,1.6vw,20px);letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
+  .marquee .sub{font-style:italic;color:var(--parchment-dim);font-size:clamp(11px,1.2vw,14px)}
+  .headline-row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+  h1#headline{font-size:clamp(21px,3vw,40px);line-height:1.15;font-weight:600;flex:1 1 480px;
+    text-shadow:0 2px 10px rgba(0,0,0,.6)}
+  .docket{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+  .docket label{font-size:11px;letter-spacing:.25em;color:var(--gold-dim);text-transform:uppercase}
+  select#case-picker{font-family:var(--serif);font-size:15px;color:var(--parchment);cursor:pointer;
+    background:#191007;color:var(--parchment);border:1px solid var(--gold-dim);border-radius:6px;padding:8px 12px;max-width:300px}
+  #amount{font-size:clamp(16px,1.9vw,24px);color:var(--gold);letter-spacing:.03em;white-space:nowrap}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;justify-content:center;align-items:center}
+  .chip{font-size:12px;color:var(--parchment-dim);border:1px solid rgba(212,175,55,.28);border-radius:999px;
+    padding:3px 11px;background:rgba(0,0,0,.28)}
+  .chip b{color:var(--gold);font-weight:600}
+  .chip.warn{border-color:var(--red);color:#e7b6ba}
+
+  /* ---------- main grid ---------- */
+  main{display:grid;grid-template-columns:1.08fr .92fr;gap:14px;margin-top:14px}
+  .panel-title{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;
+    font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);
+    padding:10px 14px;border-bottom:1px solid rgba(212,175,55,.25)}
+  .panel-title .hint{font-size:11px;letter-spacing:.04em;text-transform:none;color:var(--parchment-dim);font-style:italic}
+
+  /* graph */
+  #graph-panel{display:flex;flex-direction:column}
+  #graph{flex:none}
+  /* graph — fixed height: a flex-grown container feeds back into vis-network's
+     canvas resize (ResizeObserver loop) and stretches the whole grid row */
+  #graph{height:440px;min-height:0;border-radius:0 0 10px 10px}
+  #legend{display:flex;flex-wrap:wrap;gap:10px 16px;padding:8px 14px;border-top:1px solid rgba(212,175,55,.2);font-size:11.5px;color:var(--parchment-dim)}
+  #legend .key{display:flex;align-items:center;gap:6px;white-space:nowrap}
+  .sw{width:14px;height:14px;display:inline-block;border-radius:3px}
+  .sw.money{background:#caa54a;transform:rotate(45deg) scale(.8)}
+  .sw.agency{background:#5a7d9a}
+  .sw.org{background:#e8dcc2}
+  .sw.person{background:#f5efe2;border-radius:50%}
+  .sw.line{height:0;border-top:2px solid #caa54a;border-radius:0}
+  .sw.cut{border-top:3px dashed #e33b3b}
+  .sw.hinge-line{border-top:4px solid #ffd54a}
+  #graph-fallback{padding:40px 24px;color:var(--parchment-dim);font-style:italic;text-align:center}
+
+  /* evidence */
+  #evidence-panel{display:flex;flex-direction:column}
+  #evidence-list{display:flex;flex-direction:column;gap:10px;padding:12px;overflow-y:auto;max-height:560px}
+  .ev{position:relative;background:rgba(0,0,0,.30);border:1px solid rgba(212,175,55,.22);
+    border-left:4px solid var(--gold-dim);border-radius:8px;padding:12px 14px;transition:opacity .25s}
+  .ev-head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .ev-no{font-size:12px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;white-space:nowrap}
+  .ev-src{margin-left:auto;font-size:12px}
+  .ev-src a{color:#9db8d6;text-decoration:none;border-bottom:1px dotted #9db8d6}
+  .ev-src a:hover{color:#cfe0f5}
+  .ev-text{margin-top:6px;font-size:15.5px;line-height:1.5}
+  .ev-foot{margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  button{font-family:var(--serif);cursor:pointer}
+  .objection{background:linear-gradient(180deg,#a11c28,#7e161f);color:#ffe9d2;border:1px solid #e05661;
+    border-radius:6px;font-size:13.5px;font-weight:700;letter-spacing:.12em;padding:7px 16px;
+    text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.5);transition:transform .12s}
+  .objection:hover{transform:translateY(-1px)}
+  .objection[aria-pressed="true"]{background:linear-gradient(180deg,#3a4d40,#22342a);color:#cfe8d6;
+    border-color:#4f8f68;font-weight:600}
+  .ev-cut-note{font-size:12px;color:#e2939a;font-style:italic}
+  .ev.struck{opacity:.55;border-left-color:var(--red)}
+  .ev.struck .ev-text{text-decoration:line-through;text-decoration-color:rgba(226,59,59,.85);text-decoration-thickness:2px}
+  .stamp{position:absolute;top:8px;right:14px;transform:rotate(-7deg);color:#e33b3b;border:2.5px solid #e33b3b;
+    border-radius:4px;font-weight:700;letter-spacing:.3em;font-size:13px;padding:2px 10px;text-transform:uppercase;
+    background:rgba(0,0,0,.35);display:none;pointer-events:none}
+  .ev.struck .stamp{display:block}
+  .ev.hinge-mark{border-color:#ffd54a;box-shadow:0 0 18px rgba(255,213,74,.35)}
+  .hinge-tag{display:none;color:#111;background:#ffd54a;border-radius:4px;font-size:11px;font-weight:700;
+    letter-spacing:.2em;padding:2px 8px;text-transform:uppercase}
+  .ev.hinge-mark .hinge-tag{display:inline-block}
+  .ev-bar{display:flex;gap:10px;align-items:center;padding:0 12px 12px;flex-wrap:wrap}
+  #hinge-btn{flex:1;background:linear-gradient(180deg,#8a6d1e,#6b531a);color:#ffe9b8;border:1px solid #d4af37;
+    border-radius:6px;font-size:14.5px;padding:9px 14px;letter-spacing:.06em}
+  #hinge-btn:hover{filter:brightness(1.15)}
+  #reset-btn{background:transparent;color:var(--parchment-dim);border:1px solid rgba(201,189,163,.4);
+    border-radius:6px;font-size:13px;padding:9px 12px}
+  #reset-btn:hover{color:var(--parchment);border-color:var(--parchment-dim)}
+  #hinge-out{padding:0 12px 12px}
+  .hinge-verdict{border:1px solid #ffd54a;background:rgba(255,213,74,.08);border-radius:8px;
+    padding:10px 14px;font-size:14.5px;line-height:1.5;color:#ffe9b8}
+  .hinge-verdict b{color:#ffd54a}
+  .hinge-verdict .arrow{color:#ffd54a;font-weight:700}
+
+  /* verdict band */
+  #paths-list{padding:10px 14px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45}
+  #paths-list .pth{border-left:3px solid var(--gold-dim);padding:4px 10px;background:rgba(0,0,0,.25)}
+  #paths-list .pth.dead{opacity:.5;text-decoration:line-through;border-left-color:var(--red)}
+  #paths-list b{color:var(--gold)}
+  #verdict-band{margin-top:14px;text-align:center;padding:16px 12px 20px;position:relative;overflow:hidden}
+  #verdict-band::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(60% 90% at 50% 0%, rgba(212,175,55,.12), transparent 70%)}
+  #verdict-text{font-size:clamp(44px,7.5vw,104px);font-weight:700;letter-spacing:.06em;line-height:1;
+    text-transform:uppercase;text-shadow:0 4px 24px rgba(0,0,0,.7)}
+  #verdict-text.guilty{color:#ff4d58;text-shadow:0 0 34px rgba(226,59,59,.5),0 4px 24px rgba(0,0,0,.7)}
+  #verdict-text.hung{color:#ffc94d;text-shadow:0 0 34px rgba(255,201,77,.45),0 4px 24px rgba(0,0,0,.7)}
+  #verdict-text.notguilty{color:#4dd07e;text-shadow:0 0 34px rgba(77,208,126,.45),0 4px 24px rgba(0,0,0,.7)}
+  #verdict-text.pulse{animation:vpulse .5s ease}
+  @keyframes vpulse{0%{transform:scale(1)}35%{transform:scale(1.055)}100%{transform:scale(1)}}
+  #verdict-sub{margin-top:8px;font-style:italic;color:var(--parchment-dim);font-size:clamp(12px,1.4vw,15.5px)}
+  #verdict-sub b{color:var(--parchment)}
+
+  /* jury box */
+  #jurybox{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:14px}
+  .seat{perspective:800px;min-width:0}
+  .seat-card{border-radius:9px;padding:10px 10px 12px;min-height:150px;display:flex;flex-direction:column;
+    gap:4px;border:1px solid rgba(212,175,55,.4);position:relative;
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(0,0,0,.28))}
+  .seat-card.guilty{background:linear-gradient(180deg,#5b1017,#2e070b);border-color:#a33840}
+  .seat-card.notguilty{background:linear-gradient(180deg,#0f3d20,#062312);border-color:#2c7a48}
+  .seat-no{font-size:10px;letter-spacing:.25em;color:rgba(242,232,213,.55)}
+  .seat-name{font-family:var(--mono);font-size:clamp(11px,1vw,14px);font-weight:700;word-break:break-word}
+  .seat-role{font-size:12.5px;font-weight:600;color:var(--gold);letter-spacing:.03em}
+  .seat-persona{font-size:11.5px;font-style:italic;color:var(--parchment-dim);line-height:1.35;flex:1}
+  .seat-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:6px}
+  .seat-p{font-size:clamp(17px,1.7vw,24px);font-weight:700}
+  .seat-badge{font-size:10.5px;font-weight:700;letter-spacing:.14em;padding:3px 8px;border-radius:4px;text-transform:uppercase;white-space:nowrap}
+  .seat-card.guilty .seat-p{color:#ff8a92}
+  .seat-card.notguilty .seat-p{color:#7fdca1}
+  .seat-card.guilty .seat-badge{background:#c22a35;color:#ffe9d2}
+  .seat-card.notguilty .seat-badge{background:#2f8f4e;color:#eaffe9}
+  .seat-card.flipping{animation:seatflip .62s ease}
+  @keyframes seatflip{0%{transform:rotateY(0)}45%{transform:rotateY(90deg) scale(1.04);filter:brightness(1.9)}
+    100%{transform:rotateY(0)}}
+  .seat-card.hinge-mark{box-shadow:0 0 14px rgba(255,213,74,.45);border-color:#ffd54a}
+
+  /* footer */
+  footer{margin-top:22px;text-align:center;color:var(--parchment-dim);font-size:13.5px;font-style:italic}
+  footer code{font-family:var(--mono);font-style:normal;color:var(--gold);font-size:12.5px;
+    background:rgba(0,0,0,.4);border:1px solid rgba(212,175,55,.3);border-radius:5px;padding:2px 7px}
+  footer .tryit{margin-top:6px;font-style:normal;font-size:13px;letter-spacing:.02em}
+  footer .tryit a{color:var(--gold);text-decoration:none;border-bottom:1px dotted var(--gold-dim)}
+  footer .tryit a:hover{color:#ffd54a;border-bottom-color:#ffd54a}
+  #load-error{margin-top:14px;padding:16px;border:1px solid var(--red);border-radius:8px;color:#e7b6ba;display:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1050px){
+    main{grid-template-columns:1fr}
+    #evidence-list{max-height:none}
+    #jurybox{grid-template-columns:repeat(3,1fr)}
+    #graph{height:360px}
+    .docket{align-items:flex-start}
+  }
+  @media (max-width:600px){
+    #app{padding:12px 10px 22px}
+    #jurybox{grid-template-columns:repeat(2,1fr);gap:9px;padding:10px}
+    .seat-card{min-height:132px;padding:8px}
+    .headline-row{flex-direction:column;align-items:flex-start}
+    #amount{margin-top:4px}
+  }
+
+  /* ===== deck-style overrides ===== */
+  body{background:#f7f5f0 !important;color:#0a0a0a}
+  .panel{background:#fff !important;border:1px solid #0a0a0a !important;border-radius:0 !important;box-shadow:none !important}
+  *{border-radius:0 !important;text-shadow:none !important}
+  button,.objection,#hinge-btn,#reset-btn{box-shadow:none !important}
+  .marquee{border-bottom:2px solid #0a0a0a !important;justify-content:flex-start !important;text-align:left !important}
+  .marquee .title{color:#8b1e1e !important;font-family:var(--mono);font-weight:700}
+  .marquee .sub,.hint,[class*=meta]{font-family:var(--mono);letter-spacing:.04em}
+  h1,#headline,#verdict-text,#amount{font-family:var(--display) !important}
+  #headline{color:#0a0a0a !important}
+  #amount{color:#8b1e1e !important}
+  .objection{background:#8b1e1e !important;color:#fff !important;border:1px solid #8b1e1e !important;font-family:var(--mono)}
+  .objection[aria-pressed=true]{background:#fff !important;color:#8b1e1e !important}
+  #hinge-btn{background:#0a0a0a !important;color:#fff !important;border:1px solid #0a0a0a !important;font-family:var(--mono)}
+  #reset-btn{background:#fff !important;color:#0a0a0a !important;border:1px solid #0a0a0a !important;font-family:var(--mono)}
+  #verdict-band{background:#8b1e1e !important;color:#f7f5f0 !important;border:none !important}
+  #verdict-band *{color:#f7f5f0 !important}
+  .ev{background:#fff !important;border:1px solid #bdb7aa !important;border-left:4px solid #0a0a0a !important;box-shadow:none !important}
+  .stamp{color:#8b1e1e !important;border-color:#8b1e1e !important}
+  select{background:#fff !important;color:#0a0a0a !important;border:1px solid #0a0a0a !important}
+  a{color:#8b1e1e !important}
+  .chip{background:#fff !important;border:1px solid #0a0a0a !important;color:#0a0a0a !important;font-family:var(--mono)}
+  .chip b{color:#8b1e1e !important}
+  #paths-list .pth{background:#fff !important;border:1px solid #d9d4c8 !important;border-left:4px solid #8b1e1e !important}
+  #paths-list b{color:#8b1e1e !important}
+  .ev-cut-note{color:#6b6b6b !important}
+  .seat{box-shadow:none !important}
+  .seat-card.guilty{background:#8b1e1e !important;border:1px solid #8b1e1e !important}
+  .seat-card.guilty *{color:#f7f5f0 !important}
+  .seat-card.guilty .seat-badge{background:#f7f5f0 !important;color:#8b1e1e !important}
+  .seat-card.notguilty{background:#fff !important;border:1px solid #0a0a0a !important}
+  .seat-card.notguilty *{color:#0a0a0a !important}
+  .seat-card.notguilty .seat-persona{color:#4a4a4a !important}
+  .seat-card.notguilty .seat-badge{background:#0a0a0a !important;color:#fff !important}
+  .seat-card.hinge-mark{outline:4px solid #d4a017}
+  .sw.money{background:#8b1e1e !important}.sw.agency{background:#0a0a0a !important}
+  .sw.org{background:#fff !important;border:1px solid #0a0a0a}.sw.person{background:#f3e3d3 !important;border:1px solid #8b1e1e}
+  .sw.line{border-top-color:#0a0a0a !important}.sw.cut{border-top-color:#8b1e1e !important}.sw.hinge-line{border-top-color:#d4a017 !important}
+  code,.mono-chip{background:#0a0a0a !important;color:#f7f5f0 !important}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="marquee">
+      <span class="title">Twelve Angry Models</span>
+      <span class="sub">a jury of 12 personas on one open-weight decision model &middot; one Relate graph &middot; every exhibit objectionable</span>
+    </div>
+    <div class="headline-row">
+      <h1 id="headline">Loading the docket&hellip;</h1>
+      <div class="docket">
+        <label for="case-picker">Case on trial</label>
+        <select id="case-picker" aria-label="Choose case"></select>
+        <div id="amount"></div>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip" id="asfiled"></span>
+      <span class="chip" id="source-chip"></span>
+      <span class="chip" id="jury-chip"></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" id="graph-panel" aria-label="Exhibit graph: money, orgs, people">
+      <div class="panel-title"><span>The Exhibit &mdash; money &rarr; org &rarr; person</span>
+        <span class="hint" id="graph-meta"></span></div>
+      <div id="graph"></div>
+      <div id="legend">
+        <span class="key"><span class="sw money"></span> money (contract)</span>
+        <span class="key"><span class="sw agency"></span> agency</span>
+        <span class="key"><span class="sw org"></span> organization</span>
+        <span class="key"><span class="sw person"></span> person</span>
+        <span class="key"><span class="sw line"></span> award / control</span>
+        <span class="key"><span class="sw cut"></span> struck = cut</span>
+        <span class="key"><span class="sw hinge-line"></span> hinge edges</span>
+      </div>
+    </section>
+
+    <section class="panel" id="evidence-panel" aria-label="Evidence">
+      <div class="panel-title"><span>Evidence</span><span class="hint" id="ev-meta"></span></div>
+      <div id="evidence-list"></div>
+      <div class="ev-bar">
+        <button id="hinge-btn" type="button">Which fact does this verdict hang on?</button>
+        <button id="reset-btn" type="button" title="Overrule all objections and restore every exhibit">Clear the bench</button>
+      </div>
+      <div id="hinge-out" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <section class="panel" aria-label="Three arms">
+    <div class="panel-title"><span>Same jury, three arms</span><span class="hint">graph alone &middot; model alone &middot; model + graph</span></div>
+    <table id="arms-table" style="width:100%;border-collapse:collapse;font-size:13px"></table>
+  </section>
+
+  <section class="panel" aria-label="Conflict paths">
+    <div class="panel-title"><span>Conflict paths still standing</span><span class="hint" id="paths-meta"></span></div>
+    <div id="paths-list"></div>
+  </section>
+
+  <section class="panel" id="verdict-band" aria-live="polite">
+    <div id="verdict-text" class="guilty">&mdash;</div>
+    <div id="verdict-sub"></div>
+  </section>
+
+  <section class="panel" aria-label="Jury box">
+    <div class="panel-title"><span>The Jury &mdash; twelve seats, two rows of six</span>
+      <span class="hint">each seat: noisy-OR p over the conflict paths still standing &middot; conflict of interest if p &gt; 0.5</span></div>
+    <div id="jurybox"></div>
+  </section>
+
+  <div id="load-error"></div>
+
+  <footer>
+    <div>Every number computed from a Relate .rl store &mdash; clone and run <code>make court</code></div>
+    <div class="tryit">Try it &mdash; <a href="https://github.com/addadi/twelve-angry-models" target="_blank" rel="noopener">https://github.com/addadi/twelve-angry-models</a></div>
+  </footer>
+</div>
+
+<script>
+'use strict';
+/* ---------------- state & constants ---------------- */
+const $ = s => document.querySelector(s);
+const LETTERS = 'ABCDEFGHIJKL';
+const GUILTY_MIN = 9;           // verdict rule: >=9 of 12 convict, 6-8 hang, <=5 acquit
+const HUNG_MIN = 6;
+
+const state = {
+  cases: [], caseIdx: 0,
+  struck: new Set(),
+  hinge: null,                  // evidence id currently flagged as the hinge (or null)
+  seats: [],                    // per-juror last guilty state, for flip animation
+  net: null, nodes: null, edges: null, kind: {},   // vis-network handles + node kinds
+  animTimers: []
+};
+
+/* ---------------- verdict math (mirrors the sample generator's rules) ---------------- */
+/* a path survives iff none of its relationships is struck */
+function survives(path, struck) { return !path.rel_ids.some(id => struck.has(id)); }
+function survivingPaths(c, struck) { return c.paths.filter(p => survives(p, struck)); }
+/* juror p = noisy-OR over surviving paths: 1 - prod(1 - p_path) */
+function meanP(c, jurorId, exclude) {
+  const row = c.scores[jurorId] || {};
+  let q = 1;
+  for (const p of survivingPaths(c, exclude || new Set())) if (typeof row[p.id] === 'number') q *= 1 - row[p.id];
+  return 1 - q;
+}
+function jurorGuilty(c, jurorId, exclude) { return meanP(c, jurorId, exclude) > (c.bar ?? 0.5); }
+function tally(c, exclude) {
+  let g = 0;
+  for (const j of c.jurors) if (jurorGuilty(c, j.id, exclude)) g++;
+  return { g, n: c.jurors.length - g };
+}
+function verdictLabel(g) {
+  if (g >= GUILTY_MIN) return 'GUILTY';
+  if (g >= HUNG_MIN) return 'HUNG';
+  return 'NOT GUILTY';
+}
+/* hinge = the single exhibit whose strike drops the guilty count the most */
+function meanOfMeans(c, ex) { return c.jurors.reduce((t, j) => t + meanP(c, j.id, ex), 0) / c.jurors.length; }
+function computeHinge() {
+  const c = cur();
+  const base = tally(c, state.struck), p0 = meanOfMeans(c, state.struck);
+  let best = null;
+  for (const ev of c.evidence) {
+    if (state.struck.has(ev.id)) continue;
+    const ex = new Set([...state.struck, ev.id]);
+    const t = tally(c, ex);
+    const delta = Math.abs(base.g - t.g), dp = Math.abs(p0 - meanOfMeans(c, ex));
+    // hinge = the fact the verdict hangs on: prefer strikes that leave some path standing
+    // (striking the money itself trivially erases every path)
+    const live = survivingPaths(c, ex).length > 0 ? 1 : 0;
+    const k = [live && delta > 0 ? 1 : 0, delta, dp];
+    if (!best || k[0] > best.k[0] || (k[0] === best.k[0] && (k[1] > best.k[1] || (k[1] === best.k[1] && k[2] > best.k[2])))) best = { ev, delta, dp, from: base, to: t, k };
+  }
+  return best && (best.delta > 0 || best.dp > 0) ? best : null;
+}
+
+/* ---------------- data loading (case.json, else sample-case.json) ---------------- */
+async function loadJSON(url) {
+  const r = await fetch(url, { cache: 'no-store' });
+  if (!r.ok) throw new Error(url + ' -> HTTP ' + r.status);
+  return r.json();
+}
+async function loadData() {
+  try {
+    const d = await loadJSON('case.json');
+    return { data: d, source: 'web/case.json' };
+  } catch (e) {
+    const d = await loadJSON('sample-case.json');
+    return { data: d, source: 'web/sample-case.json (fallback)' };
+  }
+}
+
+/* ---------------- rendering ---------------- */
+function cur() { return state.cases[state.caseIdx]; }
+function fmtAmount(a) {
+  if (a >= 1e9) return '$' + (a / 1e9).toFixed(2) + 'B';
+  if (a >= 1e6) return '$' + (a / 1e6).toFixed(1) + 'M';
+  return '$' + Math.round(a).toLocaleString('en-US');
+}
+function moneyLabel(a) {
+  const exact = '$' + Math.round(a).toLocaleString('en-US');
+  return exact;
+}
+
+function renderCase() {
+  const c = cur();
+  state.struck = new Set();
+  state.hinge = null;
+  state.animTimers.forEach(clearTimeout); state.animTimers = [];
+  state.seats = c.jurors.map(() => null);
+
+  $('#headline').textContent = c.headline;
+  $('#amount').textContent = fmtAmount(c.amount);
+  $('#amount').title = 'combined exposure at issue: ' + moneyLabel(c.amount);
+  document.title = c.title + ' — Twelve Angry Models';
+
+  $('#ev-meta').textContent = c.evidence.length + ' exhibits · strike at will';
+  $('#graph-meta').textContent = c.graph.nodes.length + ' nodes · ' + c.graph.edges.length + ' edges · from store';
+
+  /* evidence cards */
+  const list = $('#evidence-list');
+  list.innerHTML = '';
+  c.evidence.forEach((ev, i) => {
+    const card = document.createElement('article');
+    card.className = 'ev'; card.id = 'ev-' + ev.id;
+    const letter = ev.exhibit || LETTERS[i] || (i + 1);
+    card.innerHTML =
+      '<div class="stamp">Stricken</div>' +
+      '<div class="ev-head"><span class="ev-no">Exhibit ' + letter + '</span>' +
+      '<span class="hinge-tag">The hinge</span>' +
+      '<span class="ev-src"><a href="' + ev.source_url + '" target="_blank" rel="noopener">source &#8599;</a></span></div>' +
+      '<div class="ev-text"></div>' +
+      '<div class="ev-foot"><button class="objection" type="button" aria-pressed="false">Objection!</button>' +
+      '<span class="ev-cut-note"></span></div>';
+    card.querySelector('.ev-text').textContent = ev.text;
+    const btn = card.querySelector('.objection');
+    btn.addEventListener('click', () => toggleStrike(ev.id));
+    card.addEventListener('mouseenter', () => hoverEvidence(ev, true));
+    card.addEventListener('mouseleave', () => hoverEvidence(ev, false));
+    list.appendChild(card);
+  });
+
+  /* jury seats */
+  const box = $('#jurybox');
+  box.innerHTML = '';
+  c.jurors.forEach((j, i) => {
+    const seat = document.createElement('div');
+    seat.className = 'seat';
+    const card = document.createElement('div');
+    card.className = 'seat-card'; card.id = 'seat-' + i;
+    card.innerHTML =
+      '<div class="seat-no">Juror ' + (i + 1) + '</div>' +
+      '<div class="seat-name"></div>' +
+      '<div class="seat-role"></div>' +
+      '<div class="seat-persona"></div>' +
+      '<div class="seat-bottom"><span class="seat-p">&mdash;</span><span class="seat-badge">&mdash;</span></div>';
+    card.querySelector('.seat-name').textContent = j.name;
+    card.querySelector('.seat-role').textContent = personaTitle(j.persona);
+    card.querySelector('.seat-persona').textContent = personaBody(j.persona);
+    card.title = j.name + '\n' + j.persona;
+    seat.appendChild(card);
+    box.appendChild(seat);
+  });
+
+  buildGraph(c);
+
+  /* URL deep-links: ?case=<id> and ?strike=<id[,id…]> (also the test hooks) */
+  const q = new URLSearchParams(location.search);
+  const pick = q.get('case');
+  if (pick) {
+    const i = state.cases.findIndex(x => x.id === pick || String(state.cases.indexOf(x)) === pick);
+    if (i >= 0) state.caseIdx = i;
+  }
+  $('#case-picker').value = String(state.caseIdx);
+
+  const strikes = (q.get('strike') || '').split(',').map(s => s.trim()).filter(Boolean);
+  const valid = new Set(c.evidence.map(e => e.id));
+  strikes.filter(s => valid.has(s)).forEach(s => state.struck.add(s));
+
+  const asFiled = c.baseline || {};
+  $('#asfiled').innerHTML = 'as filed: <b>' + verdictLabel(asFiled.conflict || 0) + ' '
+    + (asFiled.conflict || 0) + '&ndash;' + (asFiled.clear || 0) + '</b>'
+    + (typeof asFiled.p === 'number' ? ' · mean p ' + asFiled.p.toFixed(2) : '');
+  $('#hinge-out').innerHTML = '';
+  const modelName = c.model || (state.data && state.data.model) || 'unknown model';
+  $('#jury-chip').innerHTML = 'Jury: <b>' + modelName + '</b>' + (modelName.startsWith('vllm-sr/d3-edge') ? ' (0.59B decision model)' : '');
+  const a = c.arms;
+  const cell = 'style="padding:4px 8px;border-bottom:1px solid rgba(212,175,55,.15);text-align:left"';
+  $('#arms-table').innerHTML = !a ? '' :
+    '<tr><th ' + cell + '>arm</th><th ' + cell + '>what it sees</th><th ' + cell + '>result</th></tr>' +
+    '<tr><td ' + cell + '>graph alone</td><td ' + cell + '>no model; Cypher counts closed loops</td><td ' + cell + '><b>' + a.graph_alone.verdict + '</b> &middot; ' + a.graph_alone.paths + ' paths</td></tr>' +
+    '<tr><td ' + cell + '>model alone</td><td ' + cell + '>who paid whom + people, no chain</td><td ' + cell + '><b>' + a.model_alone.verdict + ' ' + a.model_alone.conflict + '&ndash;' + a.model_alone.clear + '</b> &middot; mean p ' + a.model_alone.p.toFixed(2) + '</td></tr>' +
+    '<tr><td ' + cell + '>model + graph</td><td ' + cell + '>each path, noisy-OR</td><td ' + cell + '><b>' + a.model_graph.verdict + ' ' + a.model_graph.conflict + '&ndash;' + a.model_graph.clear + '</b> &middot; mean p ' + a.model_graph.p.toFixed(2) + '</td></tr>';
+
+  recompute(false);
+}
+
+function personaTitle(p) { return (p.split(' — ')[0] || '').replace(/^The /, 'the '); }
+function personaBody(p) { const parts = p.split(' — '); return parts.length > 1 ? parts.slice(1).join(' — ') : ''; }
+
+/* ---- jury + verdict ---- */
+function recompute(animate) {
+  const c = cur();
+  const t = tally(c, state.struck);
+  const label = verdictLabel(t.g);
+
+  c.jurors.forEach((j, i) => {
+    const card = $('#seat-' + i);
+    if (!card) return;
+    const guilty = jurorGuilty(c, j.id, state.struck);
+    const m = meanP(c, j.id, state.struck);
+    const changed = state.seats[i] !== null && state.seats[i] !== guilty;
+    state.seats[i] = guilty;
+    const apply = () => {
+      card.classList.toggle('guilty', guilty);
+      card.classList.toggle('notguilty', !guilty);
+      card.querySelector('.seat-p').textContent = m === null ? '—' : Math.round(m * 100) + '%';
+      const b = card.querySelector('.seat-badge');
+      b.textContent = guilty ? 'Conflict' : 'No conflict';
+    };
+    if (animate && changed) {
+      card.classList.remove('flipping'); void card.offsetWidth; card.classList.add('flipping');
+      state.animTimers.push(setTimeout(apply, 240));
+      state.animTimers.push(setTimeout(() => card.classList.remove('flipping'), 650));
+    } else apply();
+  });
+
+  const vt = $('#verdict-text');
+  const prevLabel = vt.dataset.label;
+  vt.textContent = label + ' ' + t.g + '\u2013' + t.n;
+  vt.className = label === 'GUILTY' ? 'guilty' : label === 'HUNG' ? 'hung' : 'notguilty';
+  vt.dataset.label = label;
+  if (animate && prevLabel && prevLabel !== label) {
+    vt.classList.remove('pulse'); void vt.offsetWidth; vt.classList.add('pulse');
+  }
+  $('#verdict-sub').innerHTML = '<b>' + t.g + ' of ' + c.jurors.length + '</b> models find a conflict of interest' +
+    ' (mean p &gt; ' + (cur().bar ?? 0.5).toFixed(2) + ', noisy-OR over the ' + survivingPaths(c, state.struck).length + ' of ' + c.paths.length + ' conflict paths still standing). A conviction needs ' + GUILTY_MIN +
+    '; ' + HUNG_MIN + '&ndash;' + (GUILTY_MIN - 1) + ' hangs the jury.';
+
+  const alive = survivingPaths(c, state.struck);
+  $('#paths-meta').textContent = alive.length + ' of ' + c.paths.length + ' paths survive';
+  $('#paths-list').innerHTML = '';
+  c.paths.forEach(p => {
+    const d = document.createElement('div');
+    d.className = 'pth' + (survives(p, state.struck) ? '' : ' dead');
+    const b = document.createElement('b'); b.textContent = p.id + ' ';
+    d.appendChild(b); d.appendChild(document.createTextNode(p.text));
+    $('#paths-list').appendChild(d);
+  });
+
+  /* struck styling + notes */
+  const cited = citedEdgesOf(state.struck);
+  c.evidence.forEach((ev, i) => {
+    const card = $('#ev-' + ev.id);
+    if (!card) return;
+    const struck = state.struck.has(ev.id);
+    card.classList.toggle('struck', struck);
+    const btn = card.querySelector('.objection');
+    btn.setAttribute('aria-pressed', String(struck));
+    btn.textContent = struck ? 'Sustained — stricken' : 'Objection!';
+    const note = card.querySelector('.ev-cut-note');
+    const n = (ev.cites_edge_ids || []).length;
+    note.textContent = struck
+      ? 'cut ' + n + ' exhibit edge' + (n === 1 ? '' : 's') + ' in the graph'
+      : 'cites ' + n + ' graph edge' + (n === 1 ? '' : 's');
+  });
+
+  applyEdgeStyles(cited, state.hinge ? new Set(c.evidence.find(e => e.id === state.hinge)?.cites_edge_ids || []) : new Set());
+  if (state.hinge) setHinge(state.hinge, true); /* refresh banner counts */
+}
+
+function citedEdgesOf(struckSet) {
+  const c = cur();
+  const out = new Set();
+  for (const ev of c.evidence) {
+    if (!struckSet.has(ev.id)) continue;
+    for (const eid of (ev.cites_edge_ids || [])) out.add(eid);
+  }
+  return out;
+}
+
+function toggleStrike(evId) {
+  state.hinge = null;
+  if (state.struck.has(evId)) state.struck.delete(evId); else state.struck.add(evId);
+  $('#hinge-btn').textContent = 'Which fact does this verdict hang on?';
+  recompute(true);
+}
+function resetStrikes() {
+  state.struck.clear(); state.hinge = null;
+  $('#hinge-btn').textContent = 'Which fact does this verdict hang on?';
+  recompute(true);
+}
+
+/* ---- hinge ---- */
+function setHinge(evId, keepBanner) {
+  const c = cur();
+  /* clear previous marks */
+  document.querySelectorAll('.ev.hinge-mark').forEach(el => el.classList.remove('hinge-mark'));
+  document.querySelectorAll('.seat-card.hinge-mark').forEach(el => el.classList.remove('hinge-mark'));
+  state.hinge = evId;
+  if (!evId) { $('#hinge-out').innerHTML = ''; applyEdgeStyles(citedEdgesOf(state.struck), new Set()); return; }
+  const ev = c.evidence.find(e => e.id === evId);
+  const card = $('#ev-' + evId);
+  if (card) card.classList.add('hinge-mark');
+  if (card && card.scrollIntoView) card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  const letterIdx = c.evidence.indexOf(ev);
+  const letter = ev.exhibit || LETTERS[letterIdx] || String(letterIdx + 1);
+  const h = computeHingeClient(evId);
+  let html;
+  if (h) {
+    html = '⚖ This verdict hangs on <b>Exhibit ' + letter + '</b> — “' + ev.text.slice(0, 90) +
+      (ev.text.length > 90 ? '…' : '') + '” Strike it and the verdict moves <b>' +
+      verdictLabel(h.from.g) + ' ' + h.from.g + '–' + h.from.n + '</b> <span class="arrow">&rarr;</span> <b>' +
+      verdictLabel(h.to.g) + ' ' + h.to.g + '–' + h.to.n + '</b> (Δ' + h.delta + ' seat' + (h.delta === 1 ? '' : 's') + ').';
+    /* mark the seats that would flip */
+    c.jurors.forEach((j, i) => {
+      const now = jurorGuilty(c, j.id, state.struck);
+      const then = jurorGuilty(c, j.id, new Set([...state.struck, evId]));
+      if (now !== then) $('#seat-' + i)?.classList.add('hinge-mark');
+    });
+  } else {
+    html = 'No single strike flips any juror — the verdict rests on several independent paths, not one fact.';
+  }
+  if (!keepBanner) $('#hinge-btn').textContent = 'Hide the hinge';
+  $('#hinge-out').innerHTML = '<div class="hinge-verdict">' + html + '</div>';
+  applyEdgeStyles(citedEdgesOf(state.struck), new Set(ev.cites_edge_ids || []));
+}
+function computeHingeClient(evId) {
+  const c = cur();
+  const base = tally(c, state.struck);
+  const t = tally(c, new Set([...state.struck, evId]));
+  const delta = Math.abs(base.g - t.g);
+  return delta > 0 ? { delta, from: base, to: t } : null;
+}
+
+/* ---------------- graph (vis-network) ---------------- */
+function nodeKinds(c) {
+  const MAP = { Agency: 'agency', Contract: 'money', Person: 'person', Org: 'org', Mission: 'org' };
+  const kind = {};
+  for (const n of c.graph.nodes) kind[n.id] = MAP[n.label] || 'org';
+  return kind;
+}
+
+function buildGraph(c) {
+  const holder = $('#graph');
+  state.kind = nodeKinds(c);
+  if (typeof vis === 'undefined') {
+    holder.innerHTML = '<div id="graph-fallback">The graph panel could not load the vendored vis-network '
+      + '(web/vendor/vis-network@9.1.9/vis-network.min.js) &mdash; serve the web/ folder over HTTP, e.g. python3 -m http.server -d web. '
+      + 'The evidence, jury and verdict above are computed locally and remain valid.</div>';
+    return;
+  }
+  const w = holder.clientWidth || 600, h = holder.clientHeight || 400;
+
+  /* layered courtroom layout: agency | money | org | person, left to right */
+  const COLX = { agency: 0.07, money: 0.31, org: 0.62, person: 0.9 };
+  const byCol = { agency: [], money: [], org: [], person: [] };
+  for (const n of c.graph.nodes) byCol[state.kind[n.id] || 'org'].push(n);
+  const pos = {};
+  for (const col in byCol) {
+    const arr = byCol[col];
+    arr.forEach((n, i) => {
+      const ySpread = Math.min(130, (h - 90) / Math.max(1, arr.length));
+      pos[n.id] = {
+        x: (COLX[col] - 0.5) * (w - 30),
+        y: (i - (arr.length - 1) / 2) * ySpread
+      };
+    });
+  }
+
+  /* NOTE: never set a per-node `font` here — it would override the per-group font
+     below and put light text back on the light org/person boxes. Label colors are
+     chosen per group for contrast against that group's background. */
+  state.nodes = new vis.DataSet(c.graph.nodes.map(n => {
+    const k = state.kind[n.id] || 'org';
+    return {
+      id: n.id, label: n.name, group: k, x: pos[n.id].x, y: pos[n.id].y,
+      title: n.name + '  [' + k + ']', shape: k === 'person' ? 'ellipse' : k === 'money' ? 'diamond' : 'box',
+      borderWidth: 1.5, widthConstraint: { maximum: 150 }
+    };
+  }));
+
+  const EDGE_STYLE = {
+    ISSUED_BY:     { color: '#0a0a0a', width: 2 },
+    AWARDED_TO:    { color: '#0a0a0a', width: 2 },
+    SUBSIDIARY_OF: { color: '#6b6b6b', width: 2, dashes: true },
+    CEO_OF:        { color: '#9a9a9a', width: 1.5 },
+    EMPLOYEE_OF:   { color: '#9a9a9a', width: 1.5 },
+    BOARD_MEMBER_OF:{ color: '#8b1e1e', width: 2.5 },
+    MEMBER_OF:     { color: '#9a9a9a', width: 1.5 },
+    ADMINISTRATOR_OF:{ color: '#8b1e1e', width: 2.5 },
+    COMMANDED:     { color: '#9a9a9a', width: 1.5 },
+    OPERATED_BY:   { color: '#6b6b6b', width: 2, dashes: true }
+  };
+  state.edges = new vis.DataSet(c.graph.edges.map(e => {
+    const st = EDGE_STYLE[e.type] || { color: '#9a9a9a', width: 1.5 };
+    return {
+      id: e.id, from: e.from, to: e.to, label: e.type, title: e.type,
+      color: { color: st.color, highlight: '#ffd54a', hover: '#ffd54a' },
+      width: st.width, dashes: !!st.dashes, arrows: { to: { enabled: true, scaleFactor: 0.55 } },
+      font: { face: 'Inter, system-ui, sans-serif', size: 10, color: 'rgba(10,10,10,.55)', strokeWidth: 0 }
+    };
+  }));
+
+  const options = {
+    autoResize: true,
+    physics: { enabled: false },
+    layout: { improvedLayout: false },
+    interaction: { hover: true, zoomSpeed: 0.7, dragView: true, selectConnectedEdges: false, tooltipDelay: 120 },
+    groups: {
+        /* label colors are per-group: dark text on light fills (org, person, money),
+           parchment text on dark fills (agency) — every pair is WCAG-AA readable */
+        money:   { color: { background: '#8b1e1e', border: '#8b1e1e', highlight: { background: '#b23a3a', border: '#0a0a0a' } }, shape: 'diamond', size: 16,
+                   font: { face: 'Inter, system-ui, sans-serif', size: 13, color: '#0a0a0a', bold: true, multi: false } },
+        agency:  { color: { background: '#0a0a0a', border: '#0a0a0a', highlight: { background: '#333', border: '#8b1e1e' } }, shape: 'box',
+                   font: { face: 'Inter, system-ui, sans-serif', size: 14, color: '#f7f5f0', bold: true, multi: false } },
+        org:     { color: { background: '#ffffff', border: '#0a0a0a', highlight: { background: '#f7f5f0', border: '#8b1e1e' } }, shape: 'box',
+                   font: { face: 'Inter, system-ui, sans-serif', size: 14, color: '#0a0a0a', bold: true, multi: false } },
+        person:  { color: { background: '#f3e3d3', border: '#8b1e1e', highlight: { background: '#fff', border: '#8b1e1e' } }, shape: 'ellipse',
+                   font: { face: 'Inter, system-ui, sans-serif', size: 14, color: '#8b1e1e', bold: true, multi: false } }
+    },
+    nodes: {
+      shape: 'box'
+    },
+    edges: { selectionWidth: 2, hoverWidth: 1.2, labelHighlightBold: false }
+  };
+
+  state.net = new vis.Network(holder, { nodes: state.nodes, edges: state.edges }, options);
+  state.net.fit({ animation: false });
+  applyEdgeStyles(citedEdgesOf(state.struck), new Set());
+}
+
+function applyEdgeStyles(cutSet, hingeSet) {
+  if (!state.net || !state.edges) return;
+  const c = cur();
+  const EDGE_STYLE = {
+    ISSUED_BY:     { color: '#0a0a0a', width: 2, dashes: false },
+    AWARDED_TO:    { color: '#0a0a0a', width: 2, dashes: false },
+    SUBSIDIARY_OF: { color: '#6b6b6b', width: 2, dashes: true },
+    CEO_OF:        { color: '#9a9a9a', width: 1.5, dashes: false },
+    EMPLOYEE_OF:   { color: '#9a9a9a', width: 1.5, dashes: false },
+    BOARD_MEMBER_OF:{ color: '#8b1e1e', width: 2.5, dashes: false },
+    MEMBER_OF:     { color: '#9a9a9a', width: 1.5, dashes: false }
+  };
+  state.edges.forEach(e => {
+    const st0 = EDGE_STYLE[e.type] || EDGE_STYLE.CEO_OF;
+    let st = st0;
+    if (cutSet.has(e.id)) st = { color: '#8b1e1e', width: 3, dashes: [5, 5] };
+    else if (hingeSet.has(e.id)) st = { color: '#d4a017', width: 4.5, dashes: false };
+    state.edges.update({ id: e.id, color: { color: st.color, highlight: '#ffd54a', hover: '#ffd54a' },
+      width: st.width, dashes: st.dashes === undefined ? false : st.dashes,
+      font: { color: cutSet.has(e.id) ? '#e33b3b' : 'rgba(10,10,10,.55)' } });
+  });
+}
+
+function hoverEvidence(ev, on) {
+  if (!state.net) return;
+  if (on) { try { state.net.selectEdges((ev.cites_edge_ids || [])); } catch (e) {} }
+  else { try { state.net.unselectAll(); } catch (e) {} }
+}
+
+/* ---------------- boot ---------------- */
+function wireChrome() {
+  $('#case-picker').addEventListener('change', e => {
+    state.caseIdx = Number(e.target.value);
+    renderCase();
+    const u = new URL(location); u.searchParams.delete('strike');
+    if (state.cases[state.caseIdx].id) u.searchParams.set('case', state.cases[state.caseIdx].id);
+    history.replaceState(null, '', u);
+  });
+  $('#hinge-btn').addEventListener('click', () => {
+    if (state.hinge) setHinge(null);
+    else { const h = computeHinge(); setHinge(h ? h.ev.id : null); }
+  });
+  $('#reset-btn').addEventListener('click', resetStrikes);
+  window.addEventListener('resize', () => {
+    if (state.net) { try { state.net.redraw(); state.net.fit({ animation: false }); } catch (e) {} }
+  });
+}
+
+(async function boot() {
+  wireChrome();
+  try {
+    const { data, source } = await loadData();
+    if (!data || !Array.isArray(data.cases) || !data.cases.length) throw new Error('no cases array');
+    state.cases = data.cases;
+    const picker = $('#case-picker');
+    picker.innerHTML = '';
+    data.cases.forEach((c, i) => {
+      const o = document.createElement('option');
+      o.value = String(i); o.textContent = c.title + '  (' + fmtAmount(c.amount) + ')';
+      picker.appendChild(o);
+    });
+    const q = new URLSearchParams(location.search);
+    const pick = q.get('case');
+    if (pick) {
+      const i = data.cases.findIndex(c => c.id === pick);
+      if (i >= 0) state.caseIdx = i;
+    }
+    const chip = $('#source-chip');
+    chip.textContent = 'exhibit store: ' + source;
+    if (source.includes('fallback')) chip.classList.add('warn');
+    /* sanity: does the file's recorded hinge match the client-side computation? */
+    const h = computeHinge();
+    const filed = cur().hinge;
+    if (h && filed && h.ev.id !== filed.fact_id) {
+      console.info('filed hinge ' + filed.fact_id + ' vs computed hinge ' + h.ev.id + ' — showing the computed one');
+    }
+    renderCase();
+  } catch (err) {
+    const box = $('#load-error');
+    box.style.display = 'block';
+    box.textContent = 'Could not load a case file: ' + err.message +
+      ' — expected web/case.json (generated by `make court`) or web/sample-case.json.';
+    $('#headline').textContent = 'Court is adjourned — no case file found.';
+  }
+})();
+</script>
+</body>
+</html>

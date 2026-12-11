@@ -1,0 +1,2207 @@
+[
+ {
+  "person": "Q113509871",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18631482",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1159888",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q55819254",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q29788290",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q30015214",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18687905",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4977024",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6490609",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7364540",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16866325",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109771521",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6282969",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q110610881",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18634617",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q14574907",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q110610881",
+  "org": "Q7240",
+  "role": "CEO"
+ },
+ {
+  "person": "Q20749485",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q17180532",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114559065",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1286705",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q112535509",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7791054",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16727786",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109579686",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109772673",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q2997321",
+  "org": "Q66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767256",
+  "org": "Q66",
+  "role": "CEO"
+ },
+ {
+  "person": "Q6176439",
+  "org": "Q7240",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7793810",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4978247",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114572747",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4766525",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5294280",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q55196710",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114977876",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114977724",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114978153",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16886228",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q343740",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4391764",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q60445729",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q60445729",
+  "org": "Q329953",
+  "role": "CEO"
+ },
+ {
+  "person": "Q19865738",
+  "org": "Q329953",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q32159211",
+  "org": "Q739416",
+  "role": "CEO"
+ },
+ {
+  "person": "Q16185302",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7346235",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4970379",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4970379",
+  "org": "Q502940",
+  "role": "CEO"
+ },
+ {
+  "person": "Q7377714",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114840869",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899444",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5056036",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q267902",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7177564",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899342",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899492",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899377",
+  "org": "Q502940",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q104626485",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6702205",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1557944",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q9079904",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "org": "Q193701",
+  "role": "CEO"
+ },
+ {
+  "person": "Q111928349",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q132533440",
+  "org": "Q193701",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q705525",
+  "org": "Q2047336",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16204157",
+  "org": "Q2047336",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q19560940",
+  "org": "Q2047336",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q19560940",
+  "org": "Q2047336",
+  "role": "CEO"
+ },
+ {
+  "person": "Q16204576",
+  "org": "Q926806",
+  "role": "CEO"
+ },
+ {
+  "person": "Q552465",
+  "org": "Q880942",
+  "role": "CEO"
+ },
+ {
+  "person": "Q103250619",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4208213",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7647750",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q60999523",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q64769299",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q115736014",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4961964",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4681470",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7407093",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q13560785",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7407093",
+  "org": "Q21708200",
+  "role": "CEO"
+ },
+ {
+  "person": "Q29630813",
+  "org": "Q21708200",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7306657",
+  "org": "Q116758847",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6128328",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109661134",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767256",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767326",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109771426",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5107236",
+  "org": "Q116758847",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q28922190",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767191",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q103335665",
+  "org": "Q116758847",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q28922190",
+  "org": "Q89368734",
+  "role": "CEO"
+ },
+ {
+  "person": "Q38589106",
+  "org": "Q116758847",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q103335665",
+  "org": "Q116758847",
+  "role": "CEO"
+ },
+ {
+  "person": "Q822249",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5364921",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7348126",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q27924267",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6809043",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q119721378",
+  "org": "Q116758847",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5278098",
+  "org": "Q89368734",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q124429789",
+  "org": "Q61918830",
+  "role": "CEO"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q11209",
+  "orgLabel": "United States Department of Defense",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7377714",
+  "personLabel": "Rudy de Leon",
+  "org": "Q11209",
+  "orgLabel": "United States Department of Defense",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q113509871",
+  "personLabel": "Patricia Yarrington",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18631482",
+  "personLabel": "Debra Reed",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1159888",
+  "personLabel": "Daniel Akerson",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q55819254",
+  "personLabel": "David Burritt",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q29788290",
+  "personLabel": "Vicki Hollub",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q30015214",
+  "personLabel": "Stayce Harris",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18687905",
+  "personLabel": "Ilene S. Gordon",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4977024",
+  "personLabel": "Bruce A. Carlson",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6490609",
+  "personLabel": "Larry Kellner",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7364540",
+  "personLabel": "Ron Williams",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16866325",
+  "personLabel": "Lynn Good",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109771521",
+  "personLabel": "Lynne Doughtie",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6282969",
+  "personLabel": "Joseph F. Dunford, Jr.",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q110610881",
+  "personLabel": "James D. Taiclet",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18634617",
+  "personLabel": "Steve Mollenkopf",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q14574907",
+  "personLabel": "James Oren Ellis, Jr.",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q110610881",
+  "personLabel": "James D. Taiclet",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "CEO"
+ },
+ {
+  "person": "Q20749485",
+  "personLabel": "Vincent R. Stewart",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q17180532",
+  "personLabel": "Robert A. Bradway",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114559065",
+  "personLabel": "Dave Gitlin",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1286705",
+  "personLabel": "Edmund Giambastiani",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q112535509",
+  "personLabel": "John Donovan",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7791054",
+  "personLabel": "Thomas J. Falk",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767256",
+  "personLabel": "Kelly Ortberg",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q16727786",
+  "personLabel": "Dave Calhoun",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109579686",
+  "personLabel": "Akhil Johri",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109772673",
+  "personLabel": "David Joyce",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q2997321",
+  "personLabel": "John M. Richardson",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767256",
+  "personLabel": "Kelly Ortberg",
+  "org": "Q66",
+  "orgLabel": "Boeing",
+  "role": "CEO"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q7240",
+  "orgLabel": "Lockheed Martin",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q1557944",
+  "personLabel": "Gwynne Shotwell",
+  "org": "Q29610",
+  "orgLabel": "Chrysler",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7364540",
+  "personLabel": "Ron Williams",
+  "org": "Q26049",
+  "orgLabel": "Aetna",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q37230",
+  "orgLabel": "Central Intelligence Agency",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q49669",
+  "orgLabel": "United States District Court for the Southern District of New York",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q60445729",
+  "personLabel": "Kathy J. Warden",
+  "org": "Q54173",
+  "orgLabel": "General Electric",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q9079904",
+  "personLabel": "Steve Jurvetson",
+  "org": "Q80978",
+  "orgLabel": "Hewlett-Packard",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q72539",
+  "orgLabel": "U.S. Steel",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q72539",
+  "orgLabel": "U.S. Steel",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q55819254",
+  "personLabel": "David Burritt",
+  "org": "Q72539",
+  "orgLabel": "U.S. Steel",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q55819254",
+  "personLabel": "David Burritt",
+  "org": "Q72539",
+  "orgLabel": "U.S. Steel",
+  "role": "CEO"
+ },
+ {
+  "person": "Q4391764",
+  "personLabel": "Mark Welsh",
+  "org": "Q49212",
+  "orgLabel": "Texas A&M University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q55196710",
+  "personLabel": "David Abney",
+  "org": "Q155026",
+  "orgLabel": "United Parcel Service",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q6490609",
+  "personLabel": "Larry Kellner",
+  "org": "Q156238",
+  "orgLabel": "ExxonMobil",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16886228",
+  "personLabel": "Jim Turley",
+  "org": "Q219508",
+  "orgLabel": "Citigroup",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1159888",
+  "personLabel": "Daniel Akerson",
+  "org": "Q194360",
+  "orgLabel": "American Express",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q16185302",
+  "personLabel": "James Crown",
+  "org": "Q192314",
+  "orgLabel": "JPMorgan Chase",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q104626485",
+  "personLabel": "Ira Ehrenpreis",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6702205",
+  "personLabel": "Luke Nosek",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1557944",
+  "personLabel": "Gwynne Shotwell",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1557944",
+  "personLabel": "Gwynne Shotwell",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q9079904",
+  "personLabel": "Steve Jurvetson",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "CEO"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q192314",
+  "orgLabel": "JPMorgan Chase",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q9079904",
+  "personLabel": "Steve Jurvetson",
+  "org": "Q308993",
+  "orgLabel": "NeXT",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q18631482",
+  "personLabel": "Debra Reed",
+  "org": "Q319642",
+  "orgLabel": "Chevron Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1159888",
+  "personLabel": "Daniel Akerson",
+  "org": "Q81965",
+  "orgLabel": "General Motors",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7793810",
+  "personLabel": "Thomas Schoewe",
+  "org": "Q81965",
+  "orgLabel": "General Motors",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114840869",
+  "personLabel": "John Stratton",
+  "org": "Q306764",
+  "orgLabel": "Abbott Laboratories",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q60445729",
+  "personLabel": "Kathy J. Warden",
+  "org": "Q247489",
+  "orgLabel": "Merck & Co.",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7793810",
+  "personLabel": "Thomas Schoewe",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4978247",
+  "personLabel": "Bruce S. Gordon",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114572747",
+  "personLabel": "Karl J. Krapek",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4766525",
+  "personLabel": "Ann M. Fudge",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5294280",
+  "personLabel": "Donald E. Felsinger",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q55196710",
+  "personLabel": "David Abney",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114977876",
+  "personLabel": "Madeleine Kleiner",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114977724",
+  "personLabel": "William Hernandez",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114978153",
+  "personLabel": "Graham Robinson",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16886228",
+  "personLabel": "Jim Turley",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q343740",
+  "personLabel": "Gary Roughead",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4391764",
+  "personLabel": "Mark Welsh",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q60445729",
+  "personLabel": "Kathy J. Warden",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q60445729",
+  "personLabel": "Kathy J. Warden",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q60445729",
+  "personLabel": "Kathy J. Warden",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "CEO"
+ },
+ {
+  "person": "Q19865738",
+  "personLabel": "Marianne C. Brown",
+  "org": "Q329953",
+  "orgLabel": "Northrop Grumman Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q478214",
+  "orgLabel": "Tesla",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q478214",
+  "orgLabel": "Tesla",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q478214",
+  "orgLabel": "Tesla",
+  "role": "CEO"
+ },
+ {
+  "person": "Q17180532",
+  "personLabel": "Robert A. Bradway",
+  "org": "Q470517",
+  "orgLabel": "Amgen",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q17180532",
+  "personLabel": "Robert A. Bradway",
+  "org": "Q470517",
+  "orgLabel": "Amgen",
+  "role": "CEO"
+ },
+ {
+  "person": "Q104626485",
+  "personLabel": "Ira Ehrenpreis",
+  "org": "Q478214",
+  "orgLabel": "Tesla",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767256",
+  "personLabel": "Kelly Ortberg",
+  "org": "Q461210",
+  "orgLabel": "Rockwell Collins",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q483959",
+  "orgLabel": "PayPal",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7364540",
+  "personLabel": "Ron Williams",
+  "org": "Q333718",
+  "orgLabel": "Johnson & Johnson",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16185302",
+  "personLabel": "James Crown",
+  "org": "Q457528",
+  "orgLabel": "Aspen Institute",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16727786",
+  "personLabel": "Dave Calhoun",
+  "org": "Q459965",
+  "orgLabel": "Caterpillar Inc.",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18631482",
+  "personLabel": "Debra Reed",
+  "org": "Q459965",
+  "orgLabel": "Caterpillar Inc.",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7346235",
+  "personLabel": "Robert K. Steel",
+  "org": "Q457528",
+  "orgLabel": "Aspen Institute",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16886228",
+  "personLabel": "Jim Turley",
+  "org": "Q489097",
+  "orgLabel": "Ernst & Young",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q55196710",
+  "personLabel": "David Abney",
+  "org": "Q484876",
+  "orgLabel": "chief executive officer",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q109579686",
+  "personLabel": "Akhil Johri",
+  "org": "Q902397",
+  "orgLabel": "Cardinal Health",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1159888",
+  "personLabel": "Daniel Akerson",
+  "org": "Q926806",
+  "orgLabel": "The Carlyle Group",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q55196710",
+  "personLabel": "David Abney",
+  "org": "Q1046951",
+  "orgLabel": "Target Corporation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q594712",
+  "orgLabel": "Council on Foreign Relations",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5294280",
+  "personLabel": "Donald E. Felsinger",
+  "org": "Q632694",
+  "orgLabel": "Archer Daniels Midland",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q1053614",
+  "orgLabel": "Center for Strategic and International Studies",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q1136137",
+  "orgLabel": "National September 11 Memorial & Museum",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q18634617",
+  "personLabel": "Steve Mollenkopf",
+  "org": "Q544847",
+  "orgLabel": "Qualcomm",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q16185302",
+  "personLabel": "James Crown",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7346235",
+  "personLabel": "Robert K. Steel",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q60445729",
+  "personLabel": "Kathy J. Warden",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4970379",
+  "personLabel": "Phebe Novakovic",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "CEO"
+ },
+ {
+  "person": "Q7377714",
+  "personLabel": "Rudy de Leon",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114840869",
+  "personLabel": "John Stratton",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899444",
+  "personLabel": "Catherine Reynolds",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5056036",
+  "personLabel": "Cecil D. Haney",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q267902",
+  "personLabel": "Jim Mattis",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7177564",
+  "personLabel": "Peter Wall",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899342",
+  "personLabel": "Mark Malcolm",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899492",
+  "personLabel": "Laura Schumacher",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q114899377",
+  "personLabel": "Ward Nye",
+  "org": "Q502940",
+  "orgLabel": "General Dynamics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q32159211",
+  "personLabel": "Charles Woodburn",
+  "org": "Q739416",
+  "orgLabel": "BAE Systems",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q32159211",
+  "personLabel": "Charles Woodburn",
+  "org": "Q739416",
+  "orgLabel": "BAE Systems",
+  "role": "CEO"
+ },
+ {
+  "person": "Q9079904",
+  "personLabel": "Steve Jurvetson",
+  "org": "Q764850",
+  "orgLabel": "Bain & Company",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q114559065",
+  "personLabel": "Dave Gitlin",
+  "org": "Q731912",
+  "orgLabel": "Carrier Corporation",
+  "role": "CEO"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q138921124",
+  "orgLabel": "Xale AI",
+  "role": "CEO"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q28874479",
+  "orgLabel": "The Boring Company",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q29043471",
+  "orgLabel": "Neuralink",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q114572747",
+  "personLabel": "Karl J. Krapek",
+  "org": "Q2114414",
+  "orgLabel": "Prudential Financial",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q18631482",
+  "personLabel": "Debra Reed",
+  "org": "Q2007336",
+  "orgLabel": "State Farm Insurance",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q3564621",
+  "orgLabel": "WBGO",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q9079904",
+  "personLabel": "Steve Jurvetson",
+  "org": "Q4354870",
+  "orgLabel": "Draper Fisher Jurvetson",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7364540",
+  "personLabel": "Ron Williams",
+  "org": "Q2981447",
+  "orgLabel": "Peterson Institute for International Economics",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1557944",
+  "personLabel": "Gwynne Shotwell",
+  "org": "Q30290841",
+  "orgLabel": "Microcosm",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q109767256",
+  "personLabel": "Kelly Ortberg",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q131158869",
+  "orgLabel": "Department of Government Efficiency",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q124843291",
+  "orgLabel": "Musk Foundation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7791054",
+  "personLabel": "Thomas J. Falk",
+  "org": "Q1741634",
+  "orgLabel": "Kimberly-Clark",
+  "role": "CEO"
+ },
+ {
+  "person": "Q55196710",
+  "personLabel": "David Abney",
+  "org": "Q1453620",
+  "orgLabel": "Freeport-McMoRan",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q1390577",
+  "orgLabel": "Twitter, Inc.",
+  "role": "CEO"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q7148900",
+  "orgLabel": "Paul, Weiss, Rifkind, Wharton & Garrison",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q7555824",
+  "orgLabel": "SolarCity",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q104626485",
+  "personLabel": "Ira Ehrenpreis",
+  "org": "Q17068357",
+  "orgLabel": "Mapbox",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q1557944",
+  "personLabel": "Gwynne Shotwell",
+  "org": "Q7712741",
+  "orgLabel": "The Aerospace Corporation",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q6176439",
+  "personLabel": "Jeh C. Johnson",
+  "org": "Q7013133",
+  "orgLabel": "New York City Bar Association",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q317521",
+  "personLabel": "Elon Musk",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q6809043",
+  "personLabel": "Meghan O'Sullivan",
+  "org": "Q13371",
+  "orgLabel": "Harvard University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4681470",
+  "personLabel": "Adebayo O. Ogunlesi",
+  "org": "Q13371",
+  "orgLabel": "Harvard University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q552465",
+  "personLabel": "Stephen A. Schwarzman",
+  "org": "Q49112",
+  "orgLabel": "Yale University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4961964",
+  "personLabel": "Bret Taylor",
+  "org": "Q95",
+  "orgLabel": "Google",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q111928349",
+  "personLabel": "Antonio Gracias",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q132533440",
+  "personLabel": "Bret Johnsen",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q132533440",
+  "personLabel": "Bret Johnsen",
+  "org": "Q193701",
+  "orgLabel": "SpaceX",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q822249",
+  "personLabel": "Bernard A. Harris, Jr.",
+  "org": "Q23548",
+  "orgLabel": "National Aeronautics and Space Administration",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q705525",
+  "personLabel": "Peter Thiel",
+  "org": "Q41506",
+  "orgLabel": "Stanford University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7348126",
+  "personLabel": "Robert O. Work",
+  "org": "Q11209",
+  "orgLabel": "United States Department of Defense",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q705525",
+  "personLabel": "Peter Thiel",
+  "org": "Q380",
+  "orgLabel": "Meta Platforms",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4208213",
+  "personLabel": "Adam D'Angelo",
+  "org": "Q380",
+  "orgLabel": "Meta Platforms",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4681470",
+  "personLabel": "Adebayo O. Ogunlesi",
+  "org": "Q193326",
+  "orgLabel": "Goldman Sachs",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16204576",
+  "personLabel": "Harvey Schwartz",
+  "org": "Q193326",
+  "orgLabel": "Goldman Sachs",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q103250619",
+  "personLabel": "Zico Kolter",
+  "org": "Q190080",
+  "orgLabel": "Carnegie Mellon University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4208213",
+  "personLabel": "Adam D'Angelo",
+  "org": "Q51711",
+  "orgLabel": "Quora",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4208213",
+  "personLabel": "Adam D'Angelo",
+  "org": "Q51711",
+  "orgLabel": "Quora",
+  "role": "CEO"
+ },
+ {
+  "person": "Q7348126",
+  "personLabel": "Robert O. Work",
+  "org": "Q432637",
+  "orgLabel": "George Washington University",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q266423",
+  "orgLabel": "Bristol-Myers Squibb",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7348126",
+  "personLabel": "Robert O. Work",
+  "org": "Q742787",
+  "orgLabel": "United States Department of the Navy",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q132533440",
+  "personLabel": "Bret Johnsen",
+  "org": "Q790060",
+  "orgLabel": "Broadcom",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q552465",
+  "personLabel": "Stephen A. Schwarzman",
+  "org": "Q880942",
+  "orgLabel": "Blackstone Inc.",
+  "role": "CEO"
+ },
+ {
+  "person": "Q6809043",
+  "personLabel": "Meghan O'Sullivan",
+  "org": "Q594712",
+  "orgLabel": "Council on Foreign Relations",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q38589106",
+  "personLabel": "Vasant Narasimhan",
+  "org": "Q507154",
+  "orgLabel": "Novartis",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q38589106",
+  "personLabel": "Vasant Narasimhan",
+  "org": "Q507154",
+  "orgLabel": "Novartis",
+  "role": "CEO"
+ },
+ {
+  "person": "Q109771426",
+  "personLabel": "Brian Rogers",
+  "org": "Q929154",
+  "orgLabel": "Brookings Institution",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q899140",
+  "orgLabel": "Genentech",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q16204576",
+  "personLabel": "Harvey Schwartz",
+  "org": "Q926806",
+  "orgLabel": "The Carlyle Group",
+  "role": "CEO"
+ },
+ {
+  "person": "Q6809043",
+  "personLabel": "Meghan O'Sullivan",
+  "org": "Q908779",
+  "orgLabel": "German Marshall Fund",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109661134",
+  "personLabel": "Denise Ramos",
+  "org": "Q487907",
+  "orgLabel": "Bank of America",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q111928349",
+  "personLabel": "Antonio Gracias",
+  "org": "Q457528",
+  "orgLabel": "Aspen Institute",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q655286",
+  "orgLabel": "Gates Foundation",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q1061104",
+  "orgLabel": "University of California, San Francisco",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q6128328",
+  "personLabel": "James A. Winnefeld, Jr.",
+  "org": "Q1053614",
+  "orgLabel": "Center for Strategic and International Studies",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4681470",
+  "personLabel": "Adebayo O. Ogunlesi",
+  "org": "Q1153595",
+  "orgLabel": "Carnegie Endowment for International Peace",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109771426",
+  "personLabel": "Brian Rogers",
+  "org": "Q1373493",
+  "orgLabel": "Lowe's",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4961964",
+  "personLabel": "Bret Taylor",
+  "org": "Q1390577",
+  "orgLabel": "Twitter, Inc.",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q206921",
+  "orgLabel": "Pfizer",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6128328",
+  "personLabel": "James A. Winnefeld, Jr.",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109661134",
+  "personLabel": "Denise Ramos",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767326",
+  "personLabel": "Fredric G. Reynolds",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109771426",
+  "personLabel": "Brian Rogers",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q28922190",
+  "personLabel": "Greg Hayes",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q109767191",
+  "personLabel": "George Oliver",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q28922190",
+  "personLabel": "Greg Hayes",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "CEO"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q111759432",
+  "orgLabel": "Reddit Inc.",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q822249",
+  "personLabel": "Bernard A. Harris, Jr.",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5364921",
+  "personLabel": "Ellen M. Pawlikowski",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7348126",
+  "personLabel": "Robert O. Work",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q27924267",
+  "personLabel": "Tracy Atkinson",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q6809043",
+  "personLabel": "Meghan O'Sullivan",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5278098",
+  "personLabel": "Dinesh Paliwal",
+  "org": "Q89368734",
+  "orgLabel": "RTX",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5278098",
+  "personLabel": "Dinesh Paliwal",
+  "org": "Q1585599",
+  "orgLabel": "Harman International Industries",
+  "role": "CEO"
+ },
+ {
+  "person": "Q705525",
+  "personLabel": "Peter Thiel",
+  "org": "Q2047336",
+  "orgLabel": "Palantir Technologies",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q16204157",
+  "personLabel": "Stephen Cohen",
+  "org": "Q2047336",
+  "orgLabel": "Palantir Technologies",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q19560940",
+  "personLabel": "Alex Karp",
+  "org": "Q2047336",
+  "orgLabel": "Palantir Technologies",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q19560940",
+  "personLabel": "Alex Karp",
+  "org": "Q2047336",
+  "orgLabel": "Palantir Technologies",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q19560940",
+  "personLabel": "Alex Karp",
+  "org": "Q2047336",
+  "orgLabel": "Palantir Technologies",
+  "role": "CEO"
+ },
+ {
+  "person": "Q124429789",
+  "personLabel": "Brian Schimpf",
+  "org": "Q2047336",
+  "orgLabel": "Palantir Technologies",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q109661134",
+  "personLabel": "Denise Ramos",
+  "org": "Q1656230",
+  "orgLabel": "Phillips 66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q28922190",
+  "personLabel": "Greg Hayes",
+  "org": "Q1656230",
+  "orgLabel": "Phillips 66",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7306657",
+  "personLabel": "Reed Hastings",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5107236",
+  "personLabel": "Chris Liddell",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q103335665",
+  "personLabel": "Dario Amodei",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q38589106",
+  "personLabel": "Vasant Narasimhan",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q103335665",
+  "personLabel": "Dario Amodei",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "CEO"
+ },
+ {
+  "person": "Q119721378",
+  "personLabel": "Daniela Amodei",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q119721378",
+  "personLabel": "Daniela Amodei",
+  "org": "Q116758847",
+  "orgLabel": "Anthropic",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7306657",
+  "personLabel": "Reed Hastings",
+  "org": "Q116452644",
+  "orgLabel": "Netflix, Inc.",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q552465",
+  "personLabel": "Stephen A. Schwarzman",
+  "org": "Q219555",
+  "orgLabel": "New York Public Library",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q103250619",
+  "personLabel": "Zico Kolter",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q103335665",
+  "personLabel": "Dario Amodei",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4208213",
+  "personLabel": "Adam D'Angelo",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q119721378",
+  "personLabel": "Daniela Amodei",
+  "org": "Q7624104",
+  "orgLabel": "Stripe",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q132533440",
+  "personLabel": "Bret Johnsen",
+  "org": "Q15109909",
+  "orgLabel": "Mindspeed Technologies",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7647750",
+  "personLabel": "Susan Desmond-Hellmann",
+  "org": "Q7877584",
+  "orgLabel": "Uganda Cancer Institute",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q60999523",
+  "personLabel": "David V\u00e9lez",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q64769299",
+  "personLabel": "Paul Christiano",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q64769299",
+  "personLabel": "Paul Christiano",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q119721378",
+  "personLabel": "Daniela Amodei",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q115736014",
+  "personLabel": "Robin Vince",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q822249",
+  "personLabel": "Bernard A. Harris, Jr.",
+  "org": "Q6974270",
+  "orgLabel": "National Math and Science Initiative",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4961964",
+  "personLabel": "Bret Taylor",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q4681470",
+  "personLabel": "Adebayo O. Ogunlesi",
+  "org": "Q3002423",
+  "orgLabel": "Credit Suisse First Boston",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q4681470",
+  "personLabel": "Adebayo O. Ogunlesi",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q6675901",
+  "orgLabel": "Loopt",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q13560785",
+  "personLabel": "Nicole Seligman",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "CEO"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q6675901",
+  "orgLabel": "Loopt",
+  "role": "CEO"
+ },
+ {
+  "person": "Q29630813",
+  "personLabel": "Paul M. Nakasone",
+  "org": "Q21708200",
+  "orgLabel": "OpenAI",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q5107236",
+  "personLabel": "Chris Liddell",
+  "org": "Q22907282",
+  "orgLabel": "Next Foundation",
+  "role": "BOARD_MEMBER"
+ },
+ {
+  "person": "Q7407093",
+  "personLabel": "Sam Altman",
+  "org": "Q2616400",
+  "orgLabel": "",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q124429789",
+  "personLabel": "Brian Schimpf",
+  "org": "Q61918830",
+  "orgLabel": "",
+  "role": "EMPLOYEE"
+ },
+ {
+  "person": "Q124429789",
+  "personLabel": "Brian Schimpf",
+  "org": "Q61918830",
+  "orgLabel": "",
+  "role": "CEO"
+ }
+]

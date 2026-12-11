@@ -1,0 +1,415 @@
+{
+ "note": "Seed for tools/court.py build. provenance 'store' facts are checked against store/who-benefits.rl; 'manual' facts carry a source_url.",
+ "cases": [
+  {
+   "id": "boeing-rtx-dod",
+   "title": "United States v. Boeing \u00d7 RTX",
+   "headline": "The Pentagon paid Boeing $1.64B and RTX $596M \u2014 through one shared boardroom. Conflict of interest?",
+   "amount": 2239283762.35,
+   "agency": "n-dod",
+   "nodes": [
+    {
+     "key": "n-dod",
+     "label": "Agency",
+     "provenance": "store",
+     "name": "Department of Defense"
+    },
+    {
+     "key": "n-rtx-c",
+     "label": "Contract",
+     "provenance": "store",
+     "award_id": "FA812426FB003",
+     "award_year": 2026
+    },
+    {
+     "key": "n-boeing-c",
+     "label": "Contract",
+     "provenance": "store",
+     "award_id": "W58RGZ23F0347",
+     "award_year": 2023
+    },
+    {
+     "key": "n-rtx",
+     "label": "Org",
+     "provenance": "store",
+     "name": "RTX"
+    },
+    {
+     "key": "n-boeing",
+     "label": "Org",
+     "provenance": "store",
+     "name": "Boeing"
+    },
+    {
+     "key": "n-collins",
+     "label": "Org",
+     "provenance": "store",
+     "name": "Collins Aerospace"
+    },
+    {
+     "key": "n-rockwell",
+     "label": "Org",
+     "provenance": "store",
+     "name": "Rockwell Collins"
+    },
+    {
+     "key": "n-ortberg",
+     "label": "Person",
+     "provenance": "store",
+     "name": "Kelly Ortberg"
+    }
+   ],
+   "facts": [
+    {
+     "id": "e-rtx-issued",
+     "type": "ISSUED_BY",
+     "from": "n-rtx-c",
+     "to": "n-dod",
+     "text": "Award FA812426FB003 (FY2026 id) was issued by the Department of Defense (Department of the Air Force).",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA812426FB003_9700_FA812418D0001_9700"
+    },
+    {
+     "id": "e-rtx-awarded",
+     "type": "AWARDED_TO",
+     "from": "n-rtx-c",
+     "to": "n-rtx",
+     "text": "Award FA812426FB003 obligates $494,190,439 to RTX Corporation.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_FA812426FB003_9700_FA812418D0001_9700"
+    },
+    {
+     "id": "e-boeing-issued",
+     "type": "ISSUED_BY",
+     "from": "n-boeing-c",
+     "to": "n-dod",
+     "text": "Award W58RGZ23F0347 (FY2023 id) was issued by the Department of Defense (Department of the Army).",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ23F0347_9700_W58RGZ21D0077_9700"
+    },
+    {
+     "id": "e-boeing-awarded",
+     "type": "AWARDED_TO",
+     "from": "n-boeing-c",
+     "to": "n-boeing",
+     "text": "Award W58RGZ23F0347 obligates $62,080,616 to The Boeing Company.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ23F0347_9700_W58RGZ21D0077_9700"
+    },
+    {
+     "id": "e-ortberg-ceo",
+     "type": "CEO_OF",
+     "from": "n-ortberg",
+     "to": "n-boeing",
+     "text": "Kelly Ortberg is Chief Executive Officer of Boeing (since August 2024, per Boeing's announcement).",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q109767256",
+     "props": {
+      "since": "2024-08"
+     }
+    },
+    {
+     "id": "e-ortberg-rtx",
+     "type": "BOARD_MEMBER_OF",
+     "from": "n-ortberg",
+     "to": "n-rtx",
+     "text": "Kelly Ortberg is recorded as a member of RTX's board (Wikidata; the record carries no dates and may be stale).",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q109767256"
+    },
+    {
+     "id": "e-ortberg-rockwell",
+     "type": "EMPLOYEE_OF",
+     "from": "n-ortberg",
+     "to": "n-rockwell",
+     "text": "Kelly Ortberg is recorded as an employee of Rockwell Collins (he ran it until its 2018 acquisition).",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q109767256"
+    },
+    {
+     "id": "e-rockwell-collins",
+     "type": "SUBSIDIARY_OF",
+     "from": "n-rockwell",
+     "to": "n-collins",
+     "text": "Rockwell Collins was merged into Collins Aerospace after its 2018 acquisition by United Technologies.",
+     "provenance": "manual",
+     "source_url": "https://en.wikipedia.org/wiki/Rockwell_Collins"
+    },
+    {
+     "id": "e-collins-rtx",
+     "type": "SUBSIDIARY_OF",
+     "from": "n-collins",
+     "to": "n-rtx",
+     "text": "Collins Aerospace is a subsidiary of RTX Corporation.",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q89368734"
+    }
+   ]
+  },
+  {
+   "id": "spacex-nasa",
+   "title": "United States v. SpaceX",
+   "headline": "NASA paid SpaceX $3.69 billion. Conflict of interest?",
+   "amount": 3689167866.02,
+   "agency": "n-nasa",
+   "nodes": [
+    {
+     "key": "n-nasa",
+     "label": "Agency",
+     "provenance": "store",
+     "name": "National Aeronautics and Space Administration"
+    },
+    {
+     "key": "n-c1",
+     "label": "Contract",
+     "provenance": "store",
+     "award_id": "NNK17MA01T",
+     "award_year": 2017
+    },
+    {
+     "key": "n-c2",
+     "label": "Contract",
+     "provenance": "store",
+     "award_id": "80KSC020C0012",
+     "award_year": 2020
+    },
+    {
+     "key": "n-ae1",
+     "label": "Contract",
+     "provenance": "store",
+     "award_id": "80LARC23F0058",
+     "award_year": 2023
+    },
+    {
+     "key": "n-ae2",
+     "label": "Contract",
+     "provenance": "store",
+     "award_id": "80LARC26F7002",
+     "award_year": 2026
+    },
+    {
+     "key": "n-spacex",
+     "label": "Org",
+     "provenance": "store",
+     "name": "SpaceX"
+    },
+    {
+     "key": "n-aerospace",
+     "label": "Org",
+     "provenance": "store",
+     "name": "The Aerospace Corporation"
+    },
+    {
+     "key": "n-swarm",
+     "label": "Org",
+     "provenance": "store",
+     "name": "Swarm Technologies"
+    },
+    {
+     "key": "n-alphabet",
+     "label": "Org",
+     "provenance": "store",
+     "name": "Alphabet Inc."
+    },
+    {
+     "key": "n-musk",
+     "label": "Person",
+     "provenance": "store",
+     "name": "Elon Musk"
+    },
+    {
+     "key": "n-shotwell",
+     "label": "Person",
+     "provenance": "store",
+     "name": "Gwynne Shotwell"
+    },
+    {
+     "key": "n-isaacman",
+     "label": "Person",
+     "provenance": "manual",
+     "name": "Jared Isaacman"
+    },
+    {
+     "key": "n-insp4",
+     "label": "Mission",
+     "provenance": "manual",
+     "name": "Inspiration4 (2021)"
+    },
+    {
+     "key": "n-polaris",
+     "label": "Mission",
+     "provenance": "manual",
+     "name": "Polaris Dawn (2024)"
+    }
+   ],
+   "facts": [
+    {
+     "id": "e-c1-issued",
+     "type": "ISSUED_BY",
+     "from": "n-c1",
+     "to": "n-nasa",
+     "text": "Award NNK17MA01T (FY2017 id) was issued by NASA.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNK17MA01T_8000_NNK14MA74C_8000"
+    },
+    {
+     "id": "e-c1-awarded",
+     "type": "AWARDED_TO",
+     "from": "n-c1",
+     "to": "n-spacex",
+     "text": "Award NNK17MA01T obligates $3,549,243,793 to Space Exploration Technologies Corp. \u2014 the largest NASA award in the store.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_NNK17MA01T_8000_NNK14MA74C_8000"
+    },
+    {
+     "id": "e-c2-issued",
+     "type": "ISSUED_BY",
+     "from": "n-c2",
+     "to": "n-nasa",
+     "text": "Award 80KSC020C0012 (FY2020 id) was issued by NASA.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_80KSC020C0012_8000_-NONE-_-NONE-"
+    },
+    {
+     "id": "e-c2-awarded",
+     "type": "AWARDED_TO",
+     "from": "n-c2",
+     "to": "n-spacex",
+     "text": "Award 80KSC020C0012 obligates $139,924,073 to Space Exploration Technologies Corp.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/award/CONT_AWD_80KSC020C0012_8000_-NONE-_-NONE-"
+    },
+    {
+     "id": "e-ae1-issued",
+     "type": "ISSUED_BY",
+     "from": "n-ae1",
+     "to": "n-nasa",
+     "text": "Award 80LARC23F0058 (FY2023 id) was issued by NASA (Langley Research Center).",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC23F0058"
+    },
+    {
+     "id": "e-ae1-awarded",
+     "type": "AWARDED_TO",
+     "from": "n-ae1",
+     "to": "n-aerospace",
+     "text": "Award 80LARC23F0058 obligates $313,392 to The Aerospace Corporation.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC23F0058"
+    },
+    {
+     "id": "e-ae2-issued",
+     "type": "ISSUED_BY",
+     "from": "n-ae2",
+     "to": "n-nasa",
+     "text": "Award 80LARC26F7002 (FY2026 id) was issued by NASA (Langley Research Center).",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC26F7002"
+    },
+    {
+     "id": "e-ae2-awarded",
+     "type": "AWARDED_TO",
+     "from": "n-ae2",
+     "to": "n-aerospace",
+     "text": "Award 80LARC26F7002 obligates $83,366 to The Aerospace Corporation.",
+     "provenance": "store",
+     "source_url": "https://www.usaspending.gov/keyword_search/80LARC26F7002"
+    },
+    {
+     "id": "e-musk-ceo",
+     "type": "CEO_OF",
+     "from": "n-musk",
+     "to": "n-spacex",
+     "text": "Elon Musk is Chief Executive Officer of SpaceX.",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q317521"
+    },
+    {
+     "id": "e-alphabet-owns",
+     "type": "SUBSIDIARY_OF",
+     "from": "n-spacex",
+     "to": "n-alphabet",
+     "text": "A contested Wikidata ownership record (P127) lists Alphabet Inc. as an owner of SpaceX.",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q193701",
+     "store_type": "OWNED_BY"
+    },
+    {
+     "id": "e-swarm-sub",
+     "type": "SUBSIDIARY_OF",
+     "from": "n-swarm",
+     "to": "n-spacex",
+     "text": "Swarm Technologies is a subsidiary of SpaceX.",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q103484515"
+    },
+    {
+     "id": "e-shotwell-spx",
+     "type": "EMPLOYEE_OF",
+     "from": "n-shotwell",
+     "to": "n-spacex",
+     "text": "Gwynne Shotwell is recorded as an employee (president) of SpaceX.",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q1557944"
+    },
+    {
+     "id": "e-shotwell-aero",
+     "type": "EMPLOYEE_OF",
+     "from": "n-shotwell",
+     "to": "n-aerospace",
+     "text": "Gwynne Shotwell is also recorded as an employee of The Aerospace Corporation, a federally funded R&D center that NASA also pays.",
+     "provenance": "store",
+     "source_url": "https://www.wikidata.org/wiki/Q1557944"
+    },
+    {
+     "id": "e-isaacman-admin",
+     "type": "ADMINISTRATOR_OF",
+     "from": "n-isaacman",
+     "to": "n-nasa",
+     "text": "Jared Isaacman has been NASA Administrator since December 18, 2025 (Senate-confirmed December 17).",
+     "provenance": "manual",
+     "source_url": "https://www.nasa.gov/people/jared-isaacman/",
+     "props": {
+      "since": "2025-12-18"
+     }
+    },
+    {
+     "id": "e-isaacman-insp4",
+     "type": "COMMANDED",
+     "from": "n-isaacman",
+     "to": "n-insp4",
+     "text": "Jared Isaacman commanded Inspiration4 (September 2021), a crewed mission he funded.",
+     "provenance": "manual",
+     "source_url": "https://en.wikipedia.org/wiki/Inspiration4"
+    },
+    {
+     "id": "e-isaacman-polaris",
+     "type": "COMMANDED",
+     "from": "n-isaacman",
+     "to": "n-polaris",
+     "text": "Jared Isaacman commanded Polaris Dawn (September 2024), a crewed mission he funded.",
+     "provenance": "manual",
+     "source_url": "https://en.wikipedia.org/wiki/Polaris_Dawn"
+    },
+    {
+     "id": "e-insp4-spacex",
+     "type": "OPERATED_BY",
+     "from": "n-insp4",
+     "to": "n-spacex",
+     "text": "Inspiration4 flew on a Falcon 9 and Crew Dragon operated by SpaceX.",
+     "provenance": "manual",
+     "source_url": "https://en.wikipedia.org/wiki/Inspiration4"
+    },
+    {
+     "id": "e-polaris-spacex",
+     "type": "OPERATED_BY",
+     "from": "n-polaris",
+     "to": "n-spacex",
+     "text": "Polaris Dawn flew on a Crew Dragon operated by SpaceX.",
+     "provenance": "manual",
+     "source_url": "https://en.wikipedia.org/wiki/Polaris_Dawn"
+    }
+   ]
+  }
+ ]
+}

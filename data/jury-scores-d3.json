@@ -1,0 +1,1010 @@
+{
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.056283,
+  "prompt_hash": "fa93110287"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.053216,
+  "prompt_hash": "6b0aedc227"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.069208,
+  "prompt_hash": "35f681f365"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.065252,
+  "prompt_hash": "24d090cf6c"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.035065,
+  "prompt_hash": "d2cdc50828"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.026438,
+  "prompt_hash": "838f41dd4e"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.033437,
+  "prompt_hash": "ecfb0d7d41"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.03878,
+  "prompt_hash": "cbe0f31956"
+ },
+ "vllm-sr/d3-edge|d3-v1|auditor|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.040453,
+  "prompt_hash": "92190f1c26"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.03145,
+  "prompt_hash": "6899a1d6b3"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.029376,
+  "prompt_hash": "4839be829f"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.036156,
+  "prompt_hash": "3902b3f21c"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.031628,
+  "prompt_hash": "cb837b748a"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.025033,
+  "prompt_hash": "974a2fdc44"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.021162,
+  "prompt_hash": "9c420f9e2a"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.025637,
+  "prompt_hash": "9defece120"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.023275,
+  "prompt_hash": "f3fe25f157"
+ },
+ "vllm-sr/d3-edge|d3-v1|contrarian|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.021948,
+  "prompt_hash": "b8521b79bc"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.062291,
+  "prompt_hash": "85122d0049"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.051698,
+  "prompt_hash": "a94fd2049e"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.05623,
+  "prompt_hash": "aa13369209"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.048971,
+  "prompt_hash": "7f90ec5c84"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.046831,
+  "prompt_hash": "f4d3ff7b5f"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.038867,
+  "prompt_hash": "7722cc15ce"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.038347,
+  "prompt_hash": "8228aa6304"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.053145,
+  "prompt_hash": "34dc541b29"
+ },
+ "vllm-sr/d3-edge|d3-v1|defense|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.057095,
+  "prompt_hash": "991f650930"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.089649,
+  "prompt_hash": "6b745316b4"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.073333,
+  "prompt_hash": "86cadd6926"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.101665,
+  "prompt_hash": "0f6cbe1691"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.091784,
+  "prompt_hash": "aefd9ad753"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.052224,
+  "prompt_hash": "d775a43f8f"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.045731,
+  "prompt_hash": "b1cccafc64"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.05017,
+  "prompt_hash": "3393b93daf"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.061761,
+  "prompt_hash": "0f8b37b92b"
+ },
+ "vllm-sr/d3-edge|d3-v1|economist|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.074985,
+  "prompt_hash": "55c00515e8"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.051126,
+  "prompt_hash": "ab1ea2da4e"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.055078,
+  "prompt_hash": "41d2a79a5c"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.049546,
+  "prompt_hash": "abff8b9f9a"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.047413,
+  "prompt_hash": "5d053451b6"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.047711,
+  "prompt_hash": "4d86cc4d08"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.044053,
+  "prompt_hash": "ae525e2ac7"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.041143,
+  "prompt_hash": "bad950151d"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.035574,
+  "prompt_hash": "622e3a8537"
+ },
+ "vllm-sr/d3-edge|d3-v1|engineer|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.035723,
+  "prompt_hash": "b63126a3be"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.038212,
+  "prompt_hash": "2fda47827b"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.040735,
+  "prompt_hash": "3b5b2bc317"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.026449,
+  "prompt_hash": "8582f30183"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.02981,
+  "prompt_hash": "5076c39536"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.024791,
+  "prompt_hash": "390c2150a3"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.026081,
+  "prompt_hash": "64d7dea802"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.015497,
+  "prompt_hash": "e8c63605e3"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.023442,
+  "prompt_hash": "393a641a34"
+ },
+ "vllm-sr/d3-edge|d3-v1|ethicist|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.022652,
+  "prompt_hash": "07a4748f99"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.084969,
+  "prompt_hash": "1e044f5568"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.096513,
+  "prompt_hash": "2143bce37a"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.126725,
+  "prompt_hash": "bef3660d8b"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.115134,
+  "prompt_hash": "7923b24813"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.074248,
+  "prompt_hash": "75ca9d1a08"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.080599,
+  "prompt_hash": "1c90552582"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.113608,
+  "prompt_hash": "9610d43075"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.080034,
+  "prompt_hash": "be88f5a3a7"
+ },
+ "vllm-sr/d3-edge|d3-v1|journalist|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.06394,
+  "prompt_hash": "88100799fd"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.141242,
+  "prompt_hash": "5ec58c12ed"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.099245,
+  "prompt_hash": "22480f89af"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.109487,
+  "prompt_hash": "9f4927149a"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.107488,
+  "prompt_hash": "76a9318318"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.105363,
+  "prompt_hash": "8d21b3c32d"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.081076,
+  "prompt_hash": "3ae9f08766"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.109188,
+  "prompt_hash": "9136dfad19"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.065737,
+  "prompt_hash": "22e6901c93"
+ },
+ "vllm-sr/d3-edge|d3-v1|judge|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.07848,
+  "prompt_hash": "1f0c090a36"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.086302,
+  "prompt_hash": "21960eb401"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.07547,
+  "prompt_hash": "eaaf7fa4bd"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.108555,
+  "prompt_hash": "af2713d763"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.099472,
+  "prompt_hash": "3d0e96d4b1"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.070128,
+  "prompt_hash": "6853e7e0c9"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.060609,
+  "prompt_hash": "cb0af3f214"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.07085,
+  "prompt_hash": "546282b63e"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.071029,
+  "prompt_hash": "e25c40df50"
+ },
+ "vllm-sr/d3-edge|d3-v1|regulator|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.071138,
+  "prompt_hash": "241648ff16"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.056348,
+  "prompt_hash": "3a87c0e6c8"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.046109,
+  "prompt_hash": "cbc5dec85a"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.05785,
+  "prompt_hash": "6ef51b9422"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.049979,
+  "prompt_hash": "6304932aab"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.041302,
+  "prompt_hash": "ca5480f9f6"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.031827,
+  "prompt_hash": "233dd50050"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.03875,
+  "prompt_hash": "da7b9b9262"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.046901,
+  "prompt_hash": "89897c2e09"
+ },
+ "vllm-sr/d3-edge|d3-v1|rookie|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.048072,
+  "prompt_hash": "c2d18233af"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.048795,
+  "prompt_hash": "089120f6a9"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.042115,
+  "prompt_hash": "bd4da7a332"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.026542,
+  "prompt_hash": "6a0908ce56"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.023887,
+  "prompt_hash": "b13970c902"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.038898,
+  "prompt_hash": "f67e0065bd"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.03048,
+  "prompt_hash": "c0edcdbdbd"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.018072,
+  "prompt_hash": "c2d5b80680"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.023578,
+  "prompt_hash": "34bf58ac2b"
+ },
+ "vllm-sr/d3-edge|d3-v1|skeptic|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.023709,
+  "prompt_hash": "b6d8db30b6"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.108784,
+  "prompt_hash": "8a907eb578"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.093113,
+  "prompt_hash": "d7dc6ea7d9"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.073111,
+  "prompt_hash": "a4aaf8a2c3"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.066722,
+  "prompt_hash": "61ca6f6dff"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.099944,
+  "prompt_hash": "0080330190"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.081486,
+  "prompt_hash": "5009759c5b"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.055795,
+  "prompt_hash": "2157153535"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.06014,
+  "prompt_hash": "abc1da206b"
+ },
+ "vllm-sr/d3-edge|d3-v1|watchdog|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.075546,
+  "prompt_hash": "e9682ed906"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|alone:boeing-rtx-dod": {
+  "p": 0.084396,
+  "prompt_hash": "c71d866818"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|alone:spacex-nasa": {
+  "p": 0.12143,
+  "prompt_hash": "272f571eef"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.071043,
+  "prompt_hash": "5468fd9a94"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.062838,
+  "prompt_hash": "9c84cff55a"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.343325,
+  "prompt_hash": "3801fe6fb4"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.315904,
+  "prompt_hash": "277122c4fa"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.053707,
+  "prompt_hash": "e6e98d1946"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.043997,
+  "prompt_hash": "10b765a21c"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.211861,
+  "prompt_hash": "f9ada4eddc"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.251798,
+  "prompt_hash": "6be9886c47"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.13433,
+  "prompt_hash": "116802511a"
+ },
+ "vllm-sr/d3-edge|d3-v2|auditor|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.159374,
+  "prompt_hash": "6eb3f8e447"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|alone:boeing-rtx-dod": {
+  "p": 0.104217,
+  "prompt_hash": "b8d0f50364"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|alone:spacex-nasa": {
+  "p": 0.348672,
+  "prompt_hash": "a14ef1d41c"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.083011,
+  "prompt_hash": "0dcca6753c"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.069578,
+  "prompt_hash": "dee692b4a0"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.299649,
+  "prompt_hash": "752b5f8da1"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.249708,
+  "prompt_hash": "882f2db2c6"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.085074,
+  "prompt_hash": "c7a39a05c1"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.056823,
+  "prompt_hash": "3bf106c6db"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.188644,
+  "prompt_hash": "d67790cc23"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.21611,
+  "prompt_hash": "3a2550c981"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.129251,
+  "prompt_hash": "2337d34f1c"
+ },
+ "vllm-sr/d3-edge|d3-v2|contrarian|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.165663,
+  "prompt_hash": "73db5f74de"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|alone:boeing-rtx-dod": {
+  "p": 0.231637,
+  "prompt_hash": "239ec8b189"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|alone:spacex-nasa": {
+  "p": 0.155065,
+  "prompt_hash": "26265dc4a4"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.047069,
+  "prompt_hash": "058f23197e"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.039946,
+  "prompt_hash": "7693a4b7c8"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.305628,
+  "prompt_hash": "8648c94a28"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.287366,
+  "prompt_hash": "897326605e"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.039855,
+  "prompt_hash": "0836b749cd"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.032644,
+  "prompt_hash": "d86de092f1"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.20147,
+  "prompt_hash": "a7a9b705dc"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.255109,
+  "prompt_hash": "be76a48e12"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.150539,
+  "prompt_hash": "ec5e54d5d3"
+ },
+ "vllm-sr/d3-edge|d3-v2|defense|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.210293,
+  "prompt_hash": "bf6827ca01"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|alone:boeing-rtx-dod": {
+  "p": 0.12267,
+  "prompt_hash": "d3653a2c0e"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|alone:spacex-nasa": {
+  "p": 0.230686,
+  "prompt_hash": "6c1a176555"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.216272,
+  "prompt_hash": "b0181680fd"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.161365,
+  "prompt_hash": "10352c0ffd"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.549192,
+  "prompt_hash": "c9e3c322eb"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.519582,
+  "prompt_hash": "bbc4120028"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.204532,
+  "prompt_hash": "b2f217b69a"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.149214,
+  "prompt_hash": "f0f0e2745c"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.441164,
+  "prompt_hash": "b3ce3a91fc"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.4797,
+  "prompt_hash": "d4fd105990"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.298261,
+  "prompt_hash": "5b8ac99753"
+ },
+ "vllm-sr/d3-edge|d3-v2|economist|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.308446,
+  "prompt_hash": "aded4f6c27"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|alone:boeing-rtx-dod": {
+  "p": 0.142745,
+  "prompt_hash": "dc1fa1596c"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|alone:spacex-nasa": {
+  "p": 0.186901,
+  "prompt_hash": "ef66744468"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.176934,
+  "prompt_hash": "0fc559c099"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.17169,
+  "prompt_hash": "398db0481a"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.436449,
+  "prompt_hash": "b4943d6cc5"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.39348,
+  "prompt_hash": "c6ae938b88"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.195322,
+  "prompt_hash": "e267366927"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.16828,
+  "prompt_hash": "50ae7abf02"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.355014,
+  "prompt_hash": "c2538b6ea6"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.343822,
+  "prompt_hash": "fd8fb1cdd3"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.284711,
+  "prompt_hash": "55fb9dbc5a"
+ },
+ "vllm-sr/d3-edge|d3-v2|engineer|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.296441,
+  "prompt_hash": "1d5c223499"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|alone:boeing-rtx-dod": {
+  "p": 0.126546,
+  "prompt_hash": "ffe4acdb39"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|alone:spacex-nasa": {
+  "p": 0.129537,
+  "prompt_hash": "a4617a54bb"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.142389,
+  "prompt_hash": "5827e5b7a1"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.14013,
+  "prompt_hash": "da0ac4f5f2"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.217086,
+  "prompt_hash": "68c3ead897"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.216528,
+  "prompt_hash": "45233a2374"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.135319,
+  "prompt_hash": "f8518a9206"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.117077,
+  "prompt_hash": "e515c6cf9b"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.163128,
+  "prompt_hash": "d878dd1f19"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.172934,
+  "prompt_hash": "1a379df357"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.133078,
+  "prompt_hash": "a7b7604043"
+ },
+ "vllm-sr/d3-edge|d3-v2|ethicist|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.215343,
+  "prompt_hash": "8ec0a72837"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|alone:boeing-rtx-dod": {
+  "p": 0.173333,
+  "prompt_hash": "6f0af290c0"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|alone:spacex-nasa": {
+  "p": 0.205189,
+  "prompt_hash": "17b607ea6c"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.065678,
+  "prompt_hash": "2f09cfa3e6"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.06804,
+  "prompt_hash": "2961b329bd"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.552441,
+  "prompt_hash": "6634492352"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.455325,
+  "prompt_hash": "19251ce214"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.065817,
+  "prompt_hash": "5c76aab25e"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.06082,
+  "prompt_hash": "89ae9bfc26"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.368253,
+  "prompt_hash": "5ccadc1bb7"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.386362,
+  "prompt_hash": "f439644c65"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.242985,
+  "prompt_hash": "acaa21a2fa"
+ },
+ "vllm-sr/d3-edge|d3-v2|journalist|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.284904,
+  "prompt_hash": "bf87364ace"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|alone:boeing-rtx-dod": {
+  "p": 0.258796,
+  "prompt_hash": "c99029efdc"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|alone:spacex-nasa": {
+  "p": 0.327191,
+  "prompt_hash": "3a07e66e94"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.116132,
+  "prompt_hash": "a619505615"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.099306,
+  "prompt_hash": "110066c2f1"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.43296,
+  "prompt_hash": "ce6080ed01"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.391098,
+  "prompt_hash": "df6c51dc8e"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.080964,
+  "prompt_hash": "9c55662716"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.066552,
+  "prompt_hash": "9b2509d02b"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.334982,
+  "prompt_hash": "2c4a60e214"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.371015,
+  "prompt_hash": "c92675ea43"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.238501,
+  "prompt_hash": "10e4d9c8c6"
+ },
+ "vllm-sr/d3-edge|d3-v2|judge|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.245182,
+  "prompt_hash": "a023e0a3e9"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|alone:boeing-rtx-dod": {
+  "p": 0.347306,
+  "prompt_hash": "cc0c533f12"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|alone:spacex-nasa": {
+  "p": 0.465546,
+  "prompt_hash": "89aa112066"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.185499,
+  "prompt_hash": "620be1e6dd"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.156257,
+  "prompt_hash": "6c56dde5ed"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.504283,
+  "prompt_hash": "3d89a06c4f"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.403261,
+  "prompt_hash": "8a2729374b"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.125071,
+  "prompt_hash": "936408181a"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.103668,
+  "prompt_hash": "28077dcf62"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.341077,
+  "prompt_hash": "51457e9f66"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.383084,
+  "prompt_hash": "d7892a9abb"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.442121,
+  "prompt_hash": "330f724371"
+ },
+ "vllm-sr/d3-edge|d3-v2|regulator|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.440011,
+  "prompt_hash": "32f103ca73"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|alone:boeing-rtx-dod": {
+  "p": 0.230135,
+  "prompt_hash": "0a84438cf4"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|alone:spacex-nasa": {
+  "p": 0.201542,
+  "prompt_hash": "94230145e9"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.067261,
+  "prompt_hash": "2251c35bc3"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.058775,
+  "prompt_hash": "0dcb1e14dc"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.273311,
+  "prompt_hash": "5a7911eb84"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.211526,
+  "prompt_hash": "77fec4bea4"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.052705,
+  "prompt_hash": "138f606b68"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.041732,
+  "prompt_hash": "c514eaa766"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.168186,
+  "prompt_hash": "debac99e0a"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.191383,
+  "prompt_hash": "0d758e0fed"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.138046,
+  "prompt_hash": "622f90f729"
+ },
+ "vllm-sr/d3-edge|d3-v2|rookie|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.16323,
+  "prompt_hash": "9c7bf2f844"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|alone:boeing-rtx-dod": {
+  "p": 0.14775,
+  "prompt_hash": "193cdca202"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|alone:spacex-nasa": {
+  "p": 0.190701,
+  "prompt_hash": "b7b3547778"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.176363,
+  "prompt_hash": "300c9715e7"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.179797,
+  "prompt_hash": "57f422bc44"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.312801,
+  "prompt_hash": "61519cd7e7"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.289744,
+  "prompt_hash": "a97ba3e3a9"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.180493,
+  "prompt_hash": "fd67d840a5"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.164955,
+  "prompt_hash": "dba3dbb6f7"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.247325,
+  "prompt_hash": "23bd95d2b5"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.259516,
+  "prompt_hash": "7442b05f68"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.185597,
+  "prompt_hash": "55ed2d6ca9"
+ },
+ "vllm-sr/d3-edge|d3-v2|skeptic|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.182478,
+  "prompt_hash": "e9e9a13f17"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|alone:boeing-rtx-dod": {
+  "p": 0.359481,
+  "prompt_hash": "555fd455f7"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|alone:spacex-nasa": {
+  "p": 0.324252,
+  "prompt_hash": "325126fe6f"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c1-issued|e-c1-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.131896,
+  "prompt_hash": "0576e70c75"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c1-issued|e-c1-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.115593,
+  "prompt_hash": "b0274ea4f6"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.403209,
+  "prompt_hash": "cccc036901"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c1-issued|e-c1-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.33057,
+  "prompt_hash": "f1daddbfa8"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c2-issued|e-c2-awarded|e-insp4-spacex|e-isaacman-insp4|e-isaacman-admin|": {
+  "p": 0.093696,
+  "prompt_hash": "9cc7e486e8"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c2-issued|e-c2-awarded|e-polaris-spacex|e-isaacman-polaris|e-isaacman-admin|": {
+  "p": 0.081117,
+  "prompt_hash": "3fb5674238"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae1-awarded|e-ae1-issued|": {
+  "p": 0.283375,
+  "prompt_hash": "0bdc9bae4e"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-c2-issued|e-c2-awarded|e-shotwell-spx|e-shotwell-aero|e-ae2-awarded|e-ae2-issued|": {
+  "p": 0.315296,
+  "prompt_hash": "963caf5e70"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-rtx-issued|e-rtx-awarded|e-collins-rtx|e-rockwell-collins|e-ortberg-rockwell|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.237345,
+  "prompt_hash": "f7f0943022"
+ },
+ "vllm-sr/d3-edge|d3-v2|watchdog|e-rtx-issued|e-rtx-awarded|e-ortberg-rtx|e-ortberg-ceo|e-boeing-awarded|e-boeing-issued|": {
+  "p": 0.347083,
+  "prompt_hash": "ad6a2fe000"
+ }
+}

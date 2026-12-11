@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relate Explorer — conflict loops, live in WebAssembly</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="explorer.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">R</span> Relate Explorer</div>
+  <div id="status" class="mono">booting Relate (WASM)…</div>
+  <div class="legend mono" id="legend"></div>
+</header>
+<main>
+  <section id="graph-wrap">
+    <div id="graph"></div>
+    <div id="graph-note" class="mono"></div>
+  </section>
+  <aside id="panel">
+    <button id="find" disabled>Find conflict loops</button>
+    <div id="summary" class="mono"></div>
+    <details id="querybox" hidden>
+      <summary class="mono">Cypher that ran <span id="qms"></span></summary>
+      <pre id="qtext"></pre>
+    </details>
+    <div id="struckbar" class="mono" hidden></div>
+    <ol id="loops"></ol>
+    <div id="detail" hidden></div>
+  </aside>
+  <section id="console">
+    <div class="console-head mono">
+      <span>Cypher console — runs against the in-browser Relate database</span>
+      <span id="cms"></span>
+      <button id="run" class="small">Run (Ctrl+Enter)</button>
+    </div>
+    <textarea id="cypher" spellcheck="false">MATCH (a:Agency)&lt;-[:ISSUED_BY]-(c:Contract)
+RETURN a.name AS agency, count(c) AS contracts, sum(c.amount) AS usd
+ORDER BY usd DESC LIMIT 10</textarea>
+    <div id="cresult"></div>
+  </section>
+</main>
+<script src="vendor/graphology/graphology.umd.min.js"></script>
+<script src="vendor/graphology/graphology-library.min.js"></script>
+<script src="vendor/sigma/sigma.min.js"></script>
+<script type="module" src="explorer.js"></script>
+</body>
+</html>

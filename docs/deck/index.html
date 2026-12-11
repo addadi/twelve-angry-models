@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en" data-od-deck-protocol="1">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Twelve Angry Models — design deck</title>
+  <style>
+    /* ===========================================================
+       Deck framework — DO NOT EDIT the rules in this <style> block.
+       Edit only inside the second <style> block below (per-deck
+       styles) and inside <section class="slide"> bodies.
+
+       Contract this framework provides:
+         - 1920×1080 fixed canvas, scaled to fit the viewport
+         - Only .slide.active is visible at a time
+         - Programmatic prev/next + counter elements kept outside the scaled
+           stage but hidden by default so the host can render the UI chrome
+         - OD Deck Protocol v1 absolute navigation + slide-state events
+         - Keyboard (← → space PgUp PgDn Home End R), half-slide click, and stored
+           position survive iframe focus quirks
+         - "Save as PDF" produces a multi-page vertical PDF, one slide
+           per page, by toggling every slide visible under @media print
+       =========================================================== */
+    :root {
+      /* SLOT: theme tokens — the only top-level CSS the agent edits.
+         Add or override --bg / --fg / --accent / etc. here. */
+      --bg: #fafaf8;
+      --fg: #0a0a0a;
+      --muted: #3d3d3d;
+      --accent: #002FA7;
+      --surface: #fafaf8;
+      --shell: #0a0a0a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--shell);
+      color: var(--fg);
+      font: 18px/1.5 -apple-system, system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .deck-shell {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+    }
+    .deck-stage {
+      width: 1920px;
+      height: 1080px;
+      background: var(--bg);
+      position: relative;
+      transform-origin: top left;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    /* Visibility toggle hardened with :not(.active) + !important so cascade
+       order can't break it. The previous `.slide { display:none }` rule
+       lost the cascade whenever a per-slide variant class (e.g.
+       `.s-cold { display:grid }`) was declared after it on the same
+       element — every slide silently became visible at once. The
+       `!important` is a belt-and-suspenders against agent code that adds
+       `!important` on variant classes too. */
+    .slide:not(.active) { display: none !important; }
+    /* The active default uses :where() so it has zero specificity. Per-slide
+       variant classes like `.s-cold { display:grid }` or
+       `.s-magazine { display:block }` can override the default flex layout
+       just by declaring `display` — no need for the variant to be more
+       specific. The hide rule above still wins for inactive slides. */
+    :where(.slide.active) { display: flex; flex-direction: column; }
+
+    /* Programmatic chrome — counter + prev/next live outside the scaled
+       stage so the host bridge can read/update them, but they stay hidden
+       in preview, presentation, fullscreen, and new-tab modes. */
+    .deck-counter {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: none;
+      align-items: center;
+      gap: 4px;
+      background: rgba(10, 14, 26, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font: 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.18em;
+      z-index: 1000;
+    }
+    .deck-counter button {
+      width: 36px; height: 36px;
+      background: transparent;
+      color: #fff;
+      border: 0;
+      border-radius: 50%;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background 0.15s;
+    }
+    .deck-counter button:hover { background: rgba(255, 255, 255, 0.12); }
+    .deck-counter button[disabled] { opacity: 0.3; cursor: default; }
+    .deck-counter .deck-count {
+      padding: 0 14px;
+      letter-spacing: 0.22em;
+    }
+    .deck-counter .deck-count .total { color: rgba(255, 255, 255, 0.5); }
+    .deck-hint {
+      position: fixed;
+      bottom: 26px;
+      right: 28px;
+      color: rgba(255, 255, 255, 0.4);
+      font: 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      z-index: 999;
+      pointer-events: none;
+      display: none;
+    }
+
+    /* Print / PDF stitching — every slide stacks top-to-bottom, one per
+       page. The viewer's "Share → PDF" relies on this; do not remove. */
+    @media print {
+      @page { size: 1920px 1080px; margin: 0; }
+      html, body {
+        width: 1920px !important;
+        height: auto !important;
+        overflow: visible !important;
+        background: #fff !important;
+      }
+      .deck-shell {
+        position: static !important;
+        display: block !important;
+        inset: auto !important;
+      }
+      .deck-stage {
+        width: 1920px !important;
+        height: auto !important;
+        transform: none !important;
+        box-shadow: none !important;
+        position: static !important;
+      }
+      .slide {
+        display: flex !important;
+        position: relative !important;
+        inset: auto !important;
+        width: 1920px !important;
+        height: 1080px !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      .slide:last-child { page-break-after: auto; break-after: auto; }
+      .deck-counter, .deck-hint { display: none !important; }
+    }
+  </style>
+  <style>
+    /* ===========================================================
+       Twelve Angry Models — Swiss International, oxblood accent.
+       Square corners, 1px hairlines, no shadows or gradients.
+       =========================================================== */
+    :root {
+      --bg: #f7f5f0; --fg: #0a0a0a; --muted: #4a4a4a; --accent: #8b1e1e; --accent2: #b8902f;
+      --surface: #f7f5f0; --shell: #0a0a0a;
+      --sans: "Inter Tight", "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+    .frame { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 44px;
+      padding: 90px 96px 140px; background: var(--bg); color: var(--fg); font-family: var(--sans);
+      font-size: 26px; line-height: 1.45; }
+    .s-cover > .frame, .s-dark > .frame { background: var(--accent); color: var(--bg); }
+    .s-ink > .frame { background: #111; color: var(--bg); }
+    .label { font-family: var(--mono); font-size: 18px; letter-spacing: .08em; text-transform: uppercase; margin: 0; }
+    .s-cover .label, .s-dark .label, .s-ink .label { opacity: .8; }
+    .h-display { font-family: var(--serif); font-size: 168px; line-height: .95; letter-spacing: -.02em; font-weight: 700; }
+    .statement { font-size: 76px; line-height: 1.05; letter-spacing: -.02em; font-weight: 700; max-width: 1600px; }
+    .lead { font-size: 34px; line-height: 1.35; max-width: 1500px; }
+    .muted { color: var(--muted); }
+    .s-cover .muted, .s-dark .muted, .s-ink .muted { color: rgba(247,245,240,.75); }
+    .push { margin-top: auto; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+    .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .cell { border-top: 2px solid currentColor; padding-top: 22px; display: flex; flex-direction: column; gap: 12px; }
+    .cell h3 { font-size: 36px; line-height: 1.1; }
+    .cell p { font-size: 24px; }
+    .big { font-family: var(--serif); font-size: 140px; line-height: 1; font-weight: 700; }
+    .num { font-family: var(--serif); font-size: 96px; line-height: 1; font-weight: 700; color: var(--accent); }
+    .mono { font-family: var(--mono); font-size: 21px; line-height: 1.45; white-space: pre; background: #111; color: #f0e6d0;
+      padding: 28px 32px; border-left: 6px solid var(--accent2); overflow: hidden; }
+    .meta { display: flex; gap: 72px; }
+    .meta div { display: flex; flex-direction: column; gap: 6px; }
+    .foot { position: absolute; left: 96px; right: 96px; bottom: 48px; display: flex; justify-content: space-between;
+      font-family: var(--mono); font-size: 16px; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+    .s-cover .foot, .s-dark .foot, .s-ink .foot { color: var(--bg); }
+    table.t { border-collapse: collapse; width: 100%; font-size: 26px; }
+    table.t th { text-align: left; font-family: var(--mono); font-size: 17px; letter-spacing: .08em; text-transform: uppercase;
+      border-bottom: 2px solid var(--fg); padding: 10px 14px; }
+    table.t td { border-bottom: 1px solid #bdb7aa; padding: 14px; vertical-align: top; }
+    .g { color: var(--accent); font-weight: 700; } .ok { color: #1f5f2c; font-weight: 700; }
+    .chain { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 28px; }
+    .node { border: 2px solid var(--fg); padding: 10px 18px; background: #fff; font-weight: 600; }
+    .node.p { border-radius: 40px; background: #f3e3d3; }
+    .node.m { background: var(--accent2); }
+    .node.a { background: #3d566e; color: #fff; border-color: #3d566e; }
+    .edge { font-family: var(--mono); font-size: 17px; color: var(--muted); }
+    .edge.cut { color: var(--accent); text-decoration: line-through; font-weight: 700; }
+    .jury { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+    .seat { height: 92px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+      font-family: var(--mono); font-size: 18px; color: #fff; }
+    .seat.r { background: #8b1e1e; } .seat.gr { background: #1f5f2c; }
+    .verdict { font-family: var(--serif); font-size: 120px; font-weight: 700; line-height: 1; }
+    .arrow { font-size: 64px; font-family: var(--serif); }
+    .shot { width: 100%; height: 640px; object-fit: cover; object-position: top; border: 1px solid #000; }
+    .bar { height: 30px; background: var(--accent); }
+    .barrow { display: grid; grid-template-columns: 420px 1fr 160px; gap: 24px; align-items: center; font-size: 26px; }
+    .track { background: #e4ded1; }
+  </style>
+</head>
+<body>
+  <div class="deck-shell">
+    <div class="deck-stage" id="deck-stage">
+
+      <section class="slide s-cover active" data-screen-label="01 Cover">
+        <div class="frame">
+          <p class="label">Relate by Neo4j Hackathon 2026 · “Context, Connected”</p>
+          <h1 class="h-display">Twelve<br>Angry Models</h1>
+          <p class="lead">Every money → company → person → agency path, put on trial.<br>Strike one exhibit and watch the verdict move.</p>
+          <div class="push meta">
+            <div><span class="label">Presenter</span><span>Guy Addadi</span></div>
+            <div><span class="label">Store</span><span>store/federal.rl · 15,377 nodes</span></div>
+            <div><span class="label">Repo</span><span>github.com/addadi/twelve-angry-models</span></div>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 01/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="02 The question">
+        <div class="frame">
+          <p class="label">The question</p>
+          <h2 class="statement">The Pentagon paid Boeing $1.64B and RTX $596M —<br>while Boeing's CEO sat on RTX's board.</h2>
+          <p class="lead muted">Conflict of interest? And if someone says yes — <b style="color:var(--fg)">which single fact is that conclusion standing on?</b></p>
+          <div class="two push">
+            <p class="lead">No database answers this today. USAspending has the money, Wikidata / SEC have the boards, agency bios have the officials.</p>
+            <p class="lead muted">A reporter or inspector-general analyst crosses them <b style="color:var(--fg)">by hand, one hop at a time</b> — and can't tell which link the story hangs on.</p>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 02/16</span></div>
+      </section>
+
+      <section class="slide s-ink" data-screen-label="03 The idea">
+        <div class="frame">
+          <p class="label">The idea in one line</p>
+          <h2 class="statement">Facts are relationships. Exhibits are relationships. The verdict is a traversal.</h2>
+          <div class="three push">
+            <div class="cell"><h3>The graph holds the case</h3><p class="muted">Every fact is a typed, sourced relationship in a Relate .rl file.</p></div>
+            <div class="cell"><h3>A jury of decision models</h3><p class="muted">12 personas on one open-weight decision model (d3-edge) score each conflict <i>path</i>, not each sentence.</p></div>
+            <div class="cell"><h3>Cypher is the court</h3><p class="muted">Strike a fact → paths through it die → the verdict is recomputed in the database.</p></div>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 03/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="04 The graph">
+        <div class="frame">
+          <p class="label">Layer 1 · the facts — a typed graph, every edge an exhibit</p>
+          <div class="chain">
+            <span class="node a">Dept. of Defense</span><span class="edge">←ISSUED_BY—</span><span class="node m">W58RGZ23F0347 · $62M</span><span class="edge">—AWARDED_TO→</span><span class="node">Boeing</span><span class="edge">←CEO_OF—</span><span class="node p">Kelly Ortberg</span>
+          </div>
+          <div class="chain">
+            <span class="node p">Kelly Ortberg</span><span class="edge">—BOARD_MEMBER_OF→</span><span class="node">RTX</span><span class="edge">←AWARDED_TO—</span><span class="node m">FA812426FB003 · $494M</span><span class="edge">—ISSUED_BY→</span><span class="node a">Dept. of Defense</span>
+          </div>
+          <div class="chain">
+            <span class="node p">Kelly Ortberg</span><span class="edge">—CEO_OF→</span><span class="node">Rockwell Collins</span><span class="edge">—SUBSIDIARY_OF→</span><span class="node">Collins Aerospace</span><span class="edge">—SUBSIDIARY_OF→</span><span class="node">RTX</span>
+          </div>
+          <div class="mono push">(:Agency)&lt;-[:ISSUED_BY]-(:Contract {award_id, amount})-[:AWARDED_TO]-&gt;(:Org)-[:SUBSIDIARY_OF]-&gt;(:Org)
+(:Person)-[:CEO_OF|BOARD_MEMBER_OF|EMPLOYEE_OF]-&gt;(:Org)      (:Person)-[:ADMINISTRATOR_OF {since}]-&gt;(:Agency)
+(:Person)-[:COMMANDED]-&gt;(:Mission)-[:OPERATED_BY]-&gt;(:Org)
+every fact relationship carries {exhibit, id, text, source_url, provenance}   — USAspending · Wikidata · nasa.gov</div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 04/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="05 Paths">
+        <div class="frame">
+          <p class="label">Layer 2 · the charges — conflict paths found by traversal</p>
+          <h2 class="statement" style="font-size:60px">A conflict is a closed loop: the paying agency's money reaches a person who sits on the other side.</h2>
+          <div class="mono">MATCH p = (a:Agency)&lt;-[:ISSUED_BY]-(:Contract)-[:AWARDED_TO]-&gt;(o:Org)
+          -[:SUBSIDIARY_OF]-&gt;{0,3}(top)&lt;-[:CEO_OF|BOARD_MEMBER_OF|EMPLOYEE_OF]-(x:Person)
+// …closes back on the same agency (ADMINISTRATOR_OF), or on another recipient of it
+WHERE none(r IN relationships(p) WHERE r.id IN $struck)</div>
+          <div class="two push">
+            <p class="lead"><span class="num">2</span> paths for Boeing × RTX<br><span class="muted" style="font-size:24px">direct board seat · Rockwell Collins → Collins Aerospace → RTX</span></p>
+            <p class="lead"><span class="num">8</span> paths for SpaceX × NASA<br><span class="muted" style="font-size:24px">Isaacman ADMINISTRATOR_OF NASA + COMMANDED two SpaceX-flown missions · Shotwell · Aerospace Corp.</span></p>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 05/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="06 Jury">
+        <div class="frame">
+          <p class="label">Layer 3 · the jury — local decision models, not chat</p>
+          <h2 class="statement" style="font-size:60px">Twelve personas. One decision model. The probability is the vote.</h2>
+          <div class="two">
+            <div class="cell"><h3>How a juror scores</h3><p><b>vllm-sr/d3-edge</b> (0.59B, Apache-2.0), <code>system_one</code> with plain-English chain as state.<br><b>p = P(true)</b> for “Does this chain of documented relationships create a conflict of interest?”</p></div>
+            <div class="cell"><h3>Who sits on the jury</h3><p>Skeptic · Ex-Regulator · Engineer · Journalist · Defense Lawyer · Ethicist · Auditor · Economist · Contrarian · Watchdog · Retired Judge · Rookie</p></div>
+          </div>
+          <div class="mono push">(:Juror {persona, model})-[:SCORED {p, model, prompt_hash}]-&gt;(:Path {rel_ids, text})
+scored once (~10 min on CPU) → cached in data/jury-scores-d3.json → judges replay with no model and no key</div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 06/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="07 Court">
+        <div class="frame">
+          <p class="label">Layer 4 · the court — the verdict is computed in Cypher</p>
+          <div class="mono">CALL { /* re-traverse every conflict path of the case (the MATCH on slide 5) */ }
+WITH rels WHERE none(r IN rels WHERE r.id IN $struck)     // a struck fact kills every path through it
+WITH collect(DISTINCT path_key) AS alive
+MATCH (j:Juror) OPTIONAL MATCH (j)-[s:SCORED]-&gt;(pp:Path) WHERE pp.case = $case AND pp.key IN alive
+WITH j, 1 - reduce(q = 1.0, x IN collect(s.p) | q * (1 - x)) AS pj   // noisy-OR over surviving paths
+RETURN size([v IN collect(pj) WHERE v &gt; 0.5]) AS conflict          // ≥9 GUILTY · 6–8 HUNG · ≤5 NOT GUILTY</div>
+          <div class="three push">
+            <div class="cell"><h3>GUILTY</h3><p>≥ 9 of 12 jurors</p></div>
+            <div class="cell"><h3>HUNG</h3><p>6 – 8</p></div>
+            <div class="cell"><h3>NOT GUILTY</h3><p>≤ 5</p></div>
+          </div>
+          <p class="lead muted">Rule fixed before any score was seen. No score edited by hand. <code>make court-verify</code> re-derives every number the UI shows.</p>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 07/16</span></div>
+      </section>
+
+      <section class="slide s-dark" data-screen-label="08 Fragile">
+        <div class="frame">
+          <p class="label">Finding 1 · SpaceX × NASA — 12–0 until one fact falls</p>
+          <div class="jury">
+            <div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div><div class="seat r">CONFLICT</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:48px">
+            <span class="verdict">GUILTY 12–0</span><span class="arrow">→</span><span class="verdict" style="color:#f3e3d3">NOT GUILTY 3–9</span>
+          </div>
+          <p class="lead">OBJECTION! on one exhibit — <b>Shotwell EMPLOYEE_OF SpaceX</b> — and 12–0 falls to 3–9. <span class="muted">Boeing × RTX, by contrast, is NOT GUILTY 3–9 under d3-edge — and any single strike takes it to 0–12 (the older qwen bench said GUILTY 10–2). The court names the hinge fact.</span></p>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 08/16</span></div>
+      </section>
+
+      <section class="slide s-ink" data-screen-label="09 Robust">
+        <div class="frame">
+          <p class="label">Finding 2 · Three arms, same jury</p>
+          <span class="verdict">GUILTY 12–0</span>
+          <h2 class="statement" style="font-size:58px">The same 0.6B model acquits SpaceX 0–12 from names alone, and convicts 12–0 once it reads the 8 graph paths. Strike Shotwell and 9 jurors walk.</h2>
+          <div class="two push">
+            <p class="lead">Model alone: <b>0–12</b> both cases (p 0.19 / 0.24). Graph alone: <b>2 and 8 loops</b>, flagged. Model reading the paths: <b>SpaceX 12–0</b>, <b>Boeing 3–9</b>. Neither half gives these verdicts alone.</p>
+            <p class="lead muted">Of SpaceX's 18 facts, only Shotwell (→ 3–9) and the NASA award (→ 7–5) move it a lot; the others 11–1 or 12–0. The older qwen bench: Boeing 10–2, SpaceX 12–0, no strike moves it.</p>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 09/16</span></div>
+      </section>
+
+
+      <section class="slide" data-screen-label="10 Numbers">
+        <div class="frame">
+          <p class="label">By the numbers · every figure read back from the shipped stores</p>
+          <div class="three">
+            <div class="cell"><span class="num">15,377</span><p>nodes in <b>federal.rl</b> · 30,755 relationships · committed, one file</p></div>
+            <div class="cell"><span class="num">11,956</span><p>federal contract awards · top 1,000 recipients · 56 agencies (USAspending FY24–25)</p></div>
+            <div class="cell"><span class="num">2,366</span><p>people: CEOs, boards, founders · 2,234 dated government posts (Wikidata)</p></div>
+            <div class="cell"><span class="num">178</span><p>conflict loops found live in the browser · 96 interlocks · 82 revolving doors · 65 people</p></div>
+            <div class="cell"><span class="num">29×</span><p>Relate vs SQLite on the loop query (0.86 s vs 25 s), identical results</p></div>
+            <div class="cell"><span class="num">0.59B</span><p>parameters in the juror, <b>vllm-sr/d3-edge</b> (Apache-2.0), scoring loops on trial</p></div>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 10/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="11 Graph vs model">
+        <div class="frame">
+          <p class="label">The measurement · same 0.6B decision model, with and without the graph</p>
+          <table class="t">
+            <tr><th>Case</th><th>Graph alone (Cypher, no model)</th><th>Model alone (names only)</th><th>Model reading the graph's paths</th></tr>
+            <tr><td>SpaceX × NASA · $3.69B</td><td>8 loops · weighted 1.47</td><td>NOT GUILTY 0–12 · p 0.24</td><td class="g">GUILTY 12–0 · p 0.85</td></tr>
+            <tr><td>Boeing × RTX · $556M</td><td>2 loops · weighted 0.29</td><td>NOT GUILTY 0–12 · p 0.19</td><td>NOT GUILTY 3–9 · p 0.41</td></tr>
+          </table>
+          <p class="label" style="margin-top:12px">Strike table · SpaceX × NASA · jurors still convicting after one strike (paths left of 8)</p>
+          <table class="t">
+            <tr><th>Struck fact</th><td>Shotwell → SpaceX</td><td>Shotwell → Aerospace</td><td>award NNK17MA01T</td><td>award 80KSC020C0012</td><td>Isaacman admin. of NASA</td><td>Musk / Alphabet / Swarm</td></tr>
+            <tr><th>Verdict</th><td class="g">3–9 (4)</td><td class="g">3–9 (4)</td><td>7–5 (4)</td><td>11–1 (4)</td><td>12–0 (4)</td><td>12–0 (8)</td></tr>
+          </table>
+          <p class="lead muted push" style="font-size:24px">Path scores alone 0.09–0.39 · the graph changes the decision; with no ground truth we claim <i>changes</i>, not <i>improves</i>. A second bench (qwen3.5:2b, 12 personas) disagrees on Boeing: 10–2.</p>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 11/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="12 UI">
+        <div class="frame" style="gap:28px">
+          <p class="label">The courtroom · web/court.html — static, offline, every number from the store</p>
+          <img class="shot" src="court.png" alt="Courtroom UI">
+          <p class="lead muted" style="font-size:26px">Graph · exhibits with OBJECTION! · 12 seats · verdict band · “Which fact does this verdict hang on?” · deep links: <code>?case=boeing-rtx-dod&amp;strike=e-ortberg-rtx</code></p>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 12/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="13 Agent">
+        <div class="frame">
+          <p class="label">An agent cross-examines the court · Relate MCP, read-only</p>
+          <div class="mono">relate serve --database store/court.rl --read-only --mcp stdio
+  → initialize · tools/list → get_schema, read_cypher
+  → get_schema          derive labels &amp; relationship types (nothing hard-coded)
+  → read_cypher         enumerate conflict paths · verdict with $struck = []
+  → read_cypher × 18    strike each fact, find the hinge
+  → CREATE …            rejected: the store is read-only
+  → cross-examination   every sentence cites a relationship id and its source_url</div>
+          <p class="lead push">Output: <code>docs/agent-transcript-court.md</code> — 903 lines, byte-identical across runs. <span class="muted">The graph is the agent's memory <i>and</i> its referee.</span></p>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 13/16</span></div>
+      </section>
+
+      <section class="slide" data-screen-label="14 Why Relate">
+        <div class="frame">
+          <p class="label">Why Relate — and why a single file</p>
+          <table class="t">
+            <tr><th>Relate capability</th><th>What it does here</th></tr>
+            <tr><td>Single-file <code>.rl</code> store, committed</td><td>The verdict <i>is</i> the stored state: facts, paths, 12×SCORED edges — judges open it with <code>relate info</code> / <code>relate query</code></td></tr>
+            <tr><td>Cypher 25 quantified paths</td><td><code>-[:SUBSIDIARY_OF]-&gt;{0,3}</code> walks corporate chains to the person</td></tr>
+            <tr><td>Parameters</td><td><code>$struck</code> turns “what if this fact were false?” into one query</td></tr>
+            <tr><td>Embedded, no server</td><td>Python <code>relate-db</code> builds and verifies; read-only opens keep the file clean</td></tr>
+            <tr><td>MCP server <code>--read-only</code></td><td>An agent investigates without being able to tamper with the evidence</td></tr>
+          </table>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 14/16</span></div>
+      </section>
+
+      <section class="slide s-dark" data-screen-label="15 Cypher vs SQL">
+        <div class="frame" style="gap:26px">
+          <p class="label">Same question, two databases · “which agency pays two companies that share a person?”</p>
+          <div style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:36px;min-height:0">
+            <div style="display:flex;flex-direction:column;gap:14px"><span class="label">Relate · Cypher · 9 lines</span><div class="mono" style="font-size:17px;white-space:pre-wrap">MATCH loop = (a:Agency)&lt;-[:ISSUED_BY]-(c1:Contract)-[:AWARDED_TO]-&gt;(x:Org)
+      -[:SUBSIDIARY_OF]-&gt;{0,3}(x2:Org)
+      &lt;-[:CEO_OF|BOARD_MEMBER_OF|EMPLOYEE_OF|FOUNDED]-(p:Person)
+      -[:CEO_OF|BOARD_MEMBER_OF|EMPLOYEE_OF|FOUNDED]-&gt;(o:Org)
+      -[:SUBSIDIARY_OF]-&gt;{0,3}(y:Org)
+      &lt;-[:AWARDED_TO]-(c2:Contract)-[:ISSUED_BY]-&gt;(a)
+WHERE c1 &lt;&gt; c2 AND x &lt;&gt; y
+RETURN a.name AS agency, p.name AS person, x.name AS x, y.name AS y,
+       [r IN relationships(loop) | id(r)] AS path_ids;</div></div>
+            <div style="display:flex;flex-direction:column;gap:14px"><span class="label">SQLite · recursive SQL · 31 lines · 12 joins</span><div class="mono" style="font-size:10.5px;line-height:1.3;white-space:pre-wrap">WITH RECURSIVE ladder(src, dst, hops, path) AS (
+  SELECT id, id, 0, &#x27;,&#x27; FROM node WHERE kind = &#x27;Org&#x27;
+  UNION ALL
+  SELECT l.src, e.dst, l.hops + 1, l.path || e.id || &#x27;,&#x27;
+  FROM ladder l
+  JOIN edge e ON e.src = l.dst AND e.type = &#x27;SUBSIDIARY_OF&#x27;
+  WHERE l.hops &lt; 3 AND instr(l.path, &#x27;,&#x27; || e.id || &#x27;,&#x27;) = 0
+)
+SELECT ag.name AS agency, per.name AS person, ox.name AS x, oy.name AS y,
+       iss1.id || &#x27;,&#x27; || aw1.id || l1.path || r1.id || &#x27;,&#x27; || r2.id || l2.path
+         || aw2.id || &#x27;,&#x27; || iss2.id AS path_ids
+FROM edge iss1
+CROSS JOIN node ag   ON ag.id = iss1.dst AND ag.kind = &#x27;Agency&#x27;
+CROSS JOIN edge aw1  ON aw1.src = iss1.src AND aw1.type = &#x27;AWARDED_TO&#x27;
+CROSS JOIN node ox   ON ox.id = aw1.dst
+CROSS JOIN ladder l1 ON l1.src = ox.id
+CROSS JOIN edge r1   ON r1.dst = l1.dst
+              AND r1.type IN (&#x27;CEO_OF&#x27;,&#x27;BOARD_MEMBER_OF&#x27;,&#x27;EMPLOYEE_OF&#x27;,&#x27;FOUNDED&#x27;)
+CROSS JOIN node per  ON per.id = r1.src AND per.kind = &#x27;Person&#x27;
+CROSS JOIN edge r2   ON r2.src = per.id AND r2.id &lt;&gt; r1.id
+              AND r2.type IN (&#x27;CEO_OF&#x27;,&#x27;BOARD_MEMBER_OF&#x27;,&#x27;EMPLOYEE_OF&#x27;,&#x27;FOUNDED&#x27;)
+CROSS JOIN ladder l2 ON l2.src = r2.dst
+CROSS JOIN node oy   ON oy.id = l2.dst
+CROSS JOIN edge aw2  ON aw2.dst = oy.id AND aw2.type = &#x27;AWARDED_TO&#x27; AND aw2.src &lt;&gt; aw1.src
+CROSS JOIN edge iss2 ON iss2.src = aw2.src AND iss2.type = &#x27;ISSUED_BY&#x27; AND iss2.dst = ag.id
+WHERE iss1.type = &#x27;ISSUED_BY&#x27; AND ox.id &lt;&gt; oy.id
+  -- Cypher&#x27;s relationship-uniqueness: the two ladders may not share an edge
+  AND (l1.hops = 0 OR l2.hops = 0 OR NOT EXISTS (
+    SELECT 1 FROM edge s
+    WHERE s.type = &#x27;SUBSIDIARY_OF&#x27;
+      AND instr(l1.path, &#x27;,&#x27; || s.id || &#x27;,&#x27;) &gt; 0
+      AND instr(l2.path, &#x27;,&#x27; || s.id || &#x27;,&#x27;) &gt; 0));</div></div>
+          </div>
+          <div class="three">
+            <div class="cell"><span class="big" style="font-size:84px">&gt;300 s</span><p>SQLite, as first written: its planner picked a bad join order. Fixed only by hand-pinning every join (CROSS JOIN).</p></div>
+            <div class="cell"><span class="big" style="font-size:84px">29×</span><p><b>0.86 s vs 25 s</b>: Relate vs tuned SQLite on the 15k-node federal graph, identical 39,098 paths (median of 5); revolving door 6 ms vs 408 ms (69×).</p></div>
+            <div class="cell"><span class="big" style="font-size:84px">0</span><p>Servers. Relate is embedded — a Python library, a CLI, and WebAssembly in the judge's browser tab.</p></div>
+          </div>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 15/16</span></div>
+      </section>
+
+      
+
+      <section class="slide s-cover" data-screen-label="16 Try it">
+        <div class="frame">
+          <p class="label">Try it · no keys, no server, no model needed</p>
+          <div class="mono" style="background:rgba(0,0,0,.35)">git clone https://github.com/addadi/twelve-angry-models && cd twelve-angry-models
+make setup && make court && make court-verify
+python3 -m http.server -d web 8000
+#  → localhost:8000/explorer.html   15k-node graph, Relate running in WebAssembly
+#  → localhost:8000/court.html      the jury: open-weight decision model, verdict in Cypher</div>
+          <h2 class="statement push">What this is not: a finding of wrongdoing. It is a map of what the record would have to support — and how fragile that support is.</h2>
+        </div>
+        <div class="foot"><span>Twelve Angry Models</span><span>№ 16/16</span></div>
+      </section>
+    </div>
+  </div>
+
+
+  <!-- Framework chrome — DO NOT EDIT below this line. -->
+  <nav class="deck-counter" role="navigation" aria-label="Deck navigation">
+    <button type="button" id="deck-prev" aria-label="Previous slide">‹</button>
+    <span class="deck-count"><span id="deck-cur">01</span> <span class="total">/ <span id="deck-total">01</span></span></span>
+    <button type="button" id="deck-next" aria-label="Next slide">›</button>
+  </nav>
+  <div class="deck-hint">← / → · space · R reset</div>
+
+  <script>
+    (function () {
+      var stage = document.getElementById('deck-stage');
+      var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+      var prev = document.getElementById('deck-prev');
+      var next = document.getElementById('deck-next');
+      var cur = document.getElementById('deck-cur');
+      var total = document.getElementById('deck-total');
+      var STORE = 'deck:idx:' + (location.pathname || '/');
+      var idx = 0;
+
+      // ---- scale-to-fit ---------------------------------------------------
+      // The stage is 1920×1080 and sits at .deck-shell's (0, 0) in normal
+      // block flow — the shell is intentionally NOT a grid/flex container,
+      // so the stage's natural top-left is (0, 0). We scale via transform
+      // with transform-origin:top-left, then translate by the remainder to
+      // center the scaled box in the viewport. This survives nested
+      // transforms (e.g. when the OD viewer wraps the iframe in its own
+      // scale wrapper at zoom != 100%).
+      function fit() {
+        var sw = window.innerWidth;
+        var sh = window.innerHeight;
+        var pad = 32;
+        var s = Math.min((sw - pad) / 1920, (sh - pad) / 1080);
+        if (!isFinite(s) || s <= 0) s = 1;
+        var tx = (sw - 1920 * s) / 2;
+        var ty = (sh - 1080 * s) / 2;
+        stage.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')';
+      }
+
+      // ---- navigation -----------------------------------------------------
+      function pad2(n) { return (n < 10 ? '0' : '') + n; }
+      function paint() {
+        slides.forEach(function (el, i) { el.classList.toggle('active', i === idx); });
+        if (cur) cur.textContent = pad2(idx + 1);
+        if (total) total.textContent = pad2(slides.length);
+        if (prev) prev.toggleAttribute('disabled', idx <= 0);
+        if (next) next.toggleAttribute('disabled', idx >= slides.length - 1);
+        postDeckState();
+      }
+      function go(i) {
+        idx = Math.max(0, Math.min(slides.length - 1, i));
+        paint();
+        try { localStorage.setItem(STORE, String(idx)); } catch (_) {}
+      }
+      var OD_DECK_PROTOCOL_VERSION = 1;
+      function postDeckState() {
+        try {
+          window.parent.postMessage({
+            type: 'od:slide-state',
+            protocolVersion: OD_DECK_PROTOCOL_VERSION,
+            active: idx,
+            count: slides.length
+          }, '*');
+        } catch (_) {}
+      }
+      function announceDeckProtocol() {
+        try {
+          window.parent.postMessage({
+            type: 'od:deck-ready',
+            protocolVersion: OD_DECK_PROTOCOL_VERSION,
+            capabilities: ["absolute-navigation","state-events"]
+          }, '*');
+        } catch (_) {}
+      }
+      window.addEventListener('message', function (event) {
+        var data = event && event.data;
+        if (!data || data.type !== 'od:slide') return;
+        if (data.protocolVersion != null && data.protocolVersion !== OD_DECK_PROTOCOL_VERSION) return;
+        var target = idx;
+        if (data.action === 'go') {
+          if (typeof data.index !== 'number' || !isFinite(data.index)) return;
+          target = Math.floor(data.index);
+        } else if (data.action === 'next') target = idx + 1;
+        else if (data.action === 'prev') target = idx - 1;
+        else if (data.action === 'first') target = 0;
+        else if (data.action === 'last') target = slides.length - 1;
+        else return;
+        go(target);
+      });
+      function onKey(e) {
+        if (e.__odDeckKeyHandled) return;
+        var t = e.target;
+        if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+        if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+        if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.__odDeckKeyHandled = true; e.preventDefault(); go(idx + 1); }
+        else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.__odDeckKeyHandled = true; e.preventDefault(); go(idx - 1); }
+        else if (e.key === 'Home' || String(e.key).toLowerCase() === 'r') { e.__odDeckKeyHandled = true; e.preventDefault(); go(0); }
+        else if (e.key === 'End') { e.__odDeckKeyHandled = true; e.preventDefault(); go(slides.length - 1); }
+      }
+      // Capture phase + listen on both targets — inside the OD iframe,
+      // focus may be on window OR document; a single non-capture listener
+      // silently misses presses.
+      window.addEventListener('keydown', onKey, true);
+      document.addEventListener('keydown', onKey, true);
+      if (prev) prev.addEventListener('click', function () { go(idx - 1); });
+      if (next) next.addEventListener('click', function () { go(idx + 1); });
+      document.addEventListener('click', function (e) {
+        if (e.defaultPrevented) return;
+        if (e.button !== undefined && e.button !== 0) return;
+        if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+        var t = e.target;
+        while (t && t !== document.body && t !== document.documentElement) {
+          var tag = String(t.tagName || '').toUpperCase();
+          if (
+            tag === 'A' ||
+            tag === 'BUTTON' ||
+            tag === 'INPUT' ||
+            tag === 'TEXTAREA' ||
+            tag === 'SELECT' ||
+            t.isContentEditable ||
+            t.getAttribute('role') === 'button' ||
+            t.getAttribute('role') === 'link'
+          ) return;
+          t = t.parentElement;
+        }
+        focusDeck();
+        if (e.clientX < window.innerWidth / 2) go(idx - 1);
+        else go(idx + 1);
+      }, true);
+
+      // Auto-focus body so arrow keys work without an initial click.
+      document.body.setAttribute('tabindex', '-1');
+      document.body.style.outline = 'none';
+      function focusDeck() { try { window.focus(); document.body.focus({ preventScroll: true }); } catch (_) {} }
+      document.addEventListener('mousedown', focusDeck);
+      window.addEventListener('load', focusDeck);
+
+      // Restore last position.
+      try {
+        var saved = parseInt(localStorage.getItem(STORE) || '0', 10);
+        if (!isNaN(saved) && saved >= 0 && saved < slides.length) idx = saved;
+      } catch (_) {}
+
+      window.addEventListener('resize', fit);
+      announceDeckProtocol();
+      fit();
+      paint();
+      focusDeck();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+== usaspending
+recipients: 1000
+  awards 0/1000 -> 5
+  awards 100/1000 -> 1164
+  awards 200/1000 -> 2527
+  awards 300/1000 -> 3818
+  awards 400/1000 -> 4999
+  awards 500/1000 -> 6110
+  awards 600/1000 -> 7315
+  awards 700/1000 -> 8456
+  awards 800/1000 -> 9633
+  awards 900/1000 -> 10771
+awards: 11956  agencies: 56
